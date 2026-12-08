@@ -1,0 +1,377 @@
+{
+  "02-berkshire-shareholder-letters/1978_Letter_19790326.md": {
+    "summary": "这是巴菲特在收购Diversified Retailing后发布的第一份年报，年报开头专门解释了因Blue Chip Stamps并表带来的会计复杂性。全文详细披露各业务板块（纺织、保险承保与投资、糖果、报业、银行、储贷等）的盈利构成。巴菲特表达了对保险承保周期见顶、行情将回落的谨慎预期，同时对保险公司股票组合的长期增值充满信心，并首次完整阐述了“保险资金买入低估值优质公司股票”的投资逻辑。",
+    "core": [
+      "评价单一年度经营业绩时，应以经营利润占期初净资产（证券按成本计价）的比例为准，而非每股收益；资本利得单独归入长期业绩",
+      "保险业界面对的是供过于求、商品差异化低的行业环境，盈利能力只能维持在很薄的水平",
+      "巴菲特对保险公司股票投资设定四条标准：能理解的生意、长期前景良好、由诚实能干的人经营、且价格极具吸引力",
+      "通过股市这座‘拍卖机制’买入优质公司的小额股份，其价格远低于谈判收购整家公司的价格"
+    ],
+    "phrases": [
+      {"en": "improper to include capital gains or losses in evaluating the performance of a single year", "cn": "在评估单一年度的经营业绩时，把资本利得或损失算进去是不恰当的"},
+      {"en": "producers of relatively undifferentiated goods in capital intensive businesses must earn inadequate returns", "cn": "在资本密集型行业中生产差异化程度较低商品的企业必然只能获得不充分的回报"},
+      {"en": "Self-delusion in company reserving almost always leads to inadequate industry rate levels", "cn": "公司在准备金计提上的自我欺骗几乎总会导致行业费率水平过低"},
+      {"en": "priced very attractively", "cn": "价格非常有吸引力"},
+      {"en": "the auction pricing mechanism of security markets", "cn": "证券市场的拍卖式定价机制"},
+      {"en": "negotiated transactions and takeover bids", "cn": "通过谈判进行的交易和收购要约"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/1979_Letter_19800303.md": {
+    "summary": "1979年保险行业综合成本率大幅恶化，巴菲特准确预判了这一点并证明其承保管理相对行业表现更好。年报首次提出著名的“投资者痛苦指数”概念：通胀率加上显性税负的组合，可能吞噬股东全部实际收益。巴菲特用金价比喻说明通胀如何侵蚀账面财富，并坦承Waumbec纺织厂收购是个错误——“扭亏为盈的希望渺茫，大多数情况下扭亏不会成功”。",
+    "core": [
+      "“每股收益持续增长”可能是虚假的信号——固定收益产品复利也会如此；真正的管理业绩是股权资本上的高回报率",
+      "提出“投资者痛苦指数”：通胀率与所有者承担的税负之和超过企业净资产回报率时，股东购买力就会缩水",
+      "通胀环境下20%的名义净资产回报可能无法带来任何真实收益；通胀是真正决定投资结果的外部因素",
+      "在真正好公司公允价购入远胜于在差公司廉价买入（good business at a fair price beats a poor business at a bargain price）"
+    ],
+    "phrases": [
+      {"en": "even a “stopped clock” can look like a growth stock", "cn": "就算是停摆的钟，看起来也像一只成长股"},
+      {"en": "The primary test of managerial economic performance is the achievement of a high earnings rate on equity capital employed", "cn": "衡量管理层经济业绩的首要标准，是在所用股权资本上取得高回报率"},
+      {"en": "an “investor’s misery index”", "cn": "“投资者痛苦指数”"},
+      {"en": "chewing up their real capital, not enhancing it", "cn": "正在蚕食他们的实际资本，而非增加它"},
+      {"en": "“turnarounds” seldom turn", "cn": "“扭亏为盈”很少真正成功"},
+      {"en": "the same energies and talent are much better employed in a good business purchased at a fair price", "cn": "同样的精力和才干用在公允价格买入好生意上要好得多"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/1980_Letter_19810227.md": {
+    "summary": "这封信深入探讨了“非控股股权盈利”的概念：巴菲特保险公司持有的大量20%以下股权，其留存收益不计入报表，但对股东的真实价值甚至超过已报告的全部经营利润。他同时警告，高通胀加高税率构成了对资本的双重征税，普通美国企业已无法为个人股东创造任何真实回报，并把自家股东回报率提升至22.5%对比基准。",
+    "core": [
+      "报表收益被“收益山”的水下部分遮蔽：被投资公司留存的利润不计入巴菲克斯的报表利润，却是真正的经济收益来源",
+      "留存收益的价值取决于其用途和后续盈利，而非股权比例大小——“树在我们部分拥有的森林里长大，即使没记进报表也仍是我们的”",
+      "高通胀下多数企业对个人股东产生负真实回报；真正的回报门槛已大幅抬高",
+      "回购自身股票是少见的确定性资本配置方式：在市价远低于内在价值时，企业回购相当于用一美元买两美元价值"
+    ],
+    "phrases": [
+      {"en": "only a small proportion of their current earning power is recorded in our own current operating earnings", "cn": "它们当期盈利能力的只有很小一部分被计入我们自身当期的经营利润"},
+      {"en": "conventional accounting only allows less than half of our earnings “iceberg” to appear above the surface", "cn": "传统会计准则只允许我们的利润“冰山”不到一半露出水面"},
+      {"en": "it's the act that counts, not the actors", "cn": "重要的是行为，而不是行为人"},
+      {"en": "a “hurdle rate” the return on equity that must be achieved", "cn": "“门槛回报率”，即必须达到的净资产回报率"},
+      {"en": "running up a down escalator", "cn": "在下行扶梯上逆行"},
+      {"en": "Indexing is the insulation that all seek against inflation", "cn": "指数化是所有人寻求的对抗通胀的隔热层"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/1981_Letter_19820226.md": {
+    "summary": "1981年巴菲特首次系统阐述“非控股股权盈利”概念，并对企业并购行为发起著名的“青蛙王子”讽刺——管理层倾向于高溢价收购整家企业，而股东本可直接在市场上买到同样生意的一小部分。信中提出“价值增值”检验：当无风险债券收益率高企时，多数美国企业已无法为个人股东创造超额回报。GEICO股票一年内贡献了净资产增值的一半以上。",
+    "core": [
+      "相同生意，巴菲克斯宁愿用X元买入10%，也不愿用2X元买入100%——大多数管理层恰好相反",
+      "企业并购的三个真实动机：领袖的冒险精神、按规模衡量自己的组织文化、以及童年“青蛙变王子”故事的误导",
+      "被控股公司和非控股持股的优劣不在报告数字，而在经济实质；管理层应优先考虑真实经济利益而非会计呈现",
+      "高利率环境下多数企业的净资产回报率已低于债券收益，股权投资对个人股东不再具备“价值增值”",
+      "“公平价格买好生意”原则：可预测性来自经营本身，而非管理层带来的魔法"
+    ],
+    "phrases": [
+      {"en": "If something's not worth doing at all, it's not worth doing well", "cn": "如果一件事根本不值得做，那就谈不上把它做得好"},
+      {"en": "predicting rain doesn't count, building arks does", "cn": "预测下雨不算本事，建造方舟才算"},
+      {"en": "investors can always buy toads at the going price for toads", "cn": "投资者总能以青蛙的市价买到青蛙"},
+      {"en": "they are certain their managerial kiss will do wonders for the profitability of Company T", "cn": "他们确信自己的管理层之吻能让T公司盈利奇迹般改善"},
+      {"en": "facts do not cease to exist, either because they are unpleasant or because they are ignored", "cn": "事实不会因为令人不快或被忽视就不复存在"},
+      {"en": "The returns from passive capital outstrip the returns from active capital", "cn": "被动资本的回报超过了主动资本的回报"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/1982_Letter_19830303.md": {
+    "summary": "1982年保险承保业绩恶化导致报表经营利润率跌至9.8%，巴菲特为此正式放弃了“经营利润/净资产”这个传统绩效标尺，改用“经济利润”概念——计入所有留存收益而不论持股比例。信中再次讽刺并购狂热（“管理层肾上腺素”），并给出著名的巴斯卡引言。GEICO股价一年上涨使巴菲克斯净资产增长40%，但管理层清醒地指出这种市场溢价终将回归理性。",
+    "core": [
+      "当公司规模扩大、非控股投资占比提升时，传统会计利润指标已失去意义，应采用“经济利润”——计入所有未分配留存收益",
+      "报表利润只是估值的起点而非终点；一美元留存收益的价值取决于其使用效果，而非股权比例",
+      "拍卖市场（股票市场）提供了绝佳机会：可用极低价格买入美国最优秀企业的一小部分",
+      "并购狂热源于管理者的虚荣与肾上腺素，而非股东利益；巴斯卡名言“人之不幸皆因无法安于一室”",
+      "若股票市场大幅上涨，巴菲克斯的长期投资能力将受损——机会成本上升"
+    ],
+    "phrases": [
+      {"en": "shoot the arrow of business performance into a blank canvas and then carefully draw the bullseye around the implanted arrow", "cn": "先把业绩之箭射向空白画布，再小心地把靶心画在箭上"},
+      {"en": "managerial intellect wilted in competition with managerial adrenaline", "cn": "管理才智在与管理肾上腺素素的竞争中枯萎了"},
+      {"en": "managers and investors alike must understand that accounting numbers are the beginning, not the end, of business valuation", "cn": "管理者和投资者都必须明白：会计数字是企业估值的起点，而非终点"},
+      {"en": "an army of manic-depressive lemmings", "cn": "一支躁郁症般的旅鼠大军"},
+      {"en": "Geometric progressions eventually forge their own anchors", "cn": "几何级数增长最终会铸造自己的锚"},
+      {"en": "Let Jack Do It", "cn": "“让杰克去做”"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/1983_Letter_19840314.md": {
+    "summary": "巴菲克斯以Blue Chip全资并表、股东增至近2900人，这封信系统列出公司管理哲学的“信条清单”：以合伙人态度对待股东、追求每股内在价值最大化、慎用杠杆、真诚汇报、对证券投资保密等。年报主体是收购内布拉斯加家具城（NFM）——Mrs. B Blumkin女士的传奇故事，巴菲克斯以5555万美元买下其90%股权。同时深入讨论了“账面价值”与“内在价值”的区别，并首次提出经济商誉概念。",
+    "core": [
+      "尽管形式上是公司，态度上却是合伙企业：股东是owner-partners，管理层是managing partners；公司只是一座渠道",
+      "管理层愿意花钱买“报表上不可确认”的2美元盈利，而非可报告的1美元——会计结果不影响资本配置决策",
+      "每股内在价值增长是经济目标；以至少五年滚动期检验留存收益是否创造了每留存1美元至少1美元市值",
+      "内在价值是对未来现金流的折现估计；账面价值只记录投入，内在价值估算能取出的部分",
+      "经济商誉（品牌、护城河、客户忠诚）可以远超会计商誉；巴菲克斯内在价值已显著超过账面价值"
+    ],
+    "phrases": [
+      {"en": "we think of our shareholders as owner-partners, and of ourselves as managing partners", "cn": "我们把股东视为拥有者合伙人，把自己视为管理合伙人"},
+      {"en": "We eat our own cooking", "cn": "我们自己吃自己做的饭（管理层与股东利益一致）"},
+      {"en": "We will only do with your money what we would do with our own", "cn": "我们只会用你们的钱做我们自己也会做的事"},
+      {"en": "intrinsic business value is an economic concept, estimating future cash output discounted to present value", "cn": "内在业务价值是一个经济概念，即对未来现金产出折现到现值的估计"},
+      {"en": "Book value tells you what has been put in; intrinsic business value estimates what can be taken out", "cn": "账面价值告诉你投入了什么；内在业务价值估算能取出什么"},
+      {"en": "The difficulty lies not in the new ideas but in escaping from the old ones", "cn": "困难不在于新观念，而在于摆脱旧观念（凯恩斯）"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/1984_Letter_19850225.md": {
+    "summary": "1984年巴菲克斯净资产增长13.6%（$1.33亿），远低于历史平均22%，巴菲克斯坦言需要“几个大创意”才能维持15%的年回报目标。年报大量篇幅讨论GEICO和通用食品的“比例回购”交易——公司在不改变股东持股比例的情况下回购股票，税务上视同股息。巴菲克斯还借此批判了“greenmail”（敲诈式回购），并系统阐述为何低价回购对所有股东有利。内布拉斯加家具城继续展现惊人效率。",
+    "core": [
+      "经济收益必须与产生它们的资本相比较；13.6%的单年增长相对庞大的资本基数只是平庸",
+      "当股票市价远低于内在价值时，公司回购股票是对非卖出股东最有利的资本运作；能以两美元现值换一美元回购是极佳交易",
+      "“greenmail”敲诈式回购是对无辜第三方股东的剥削，巴菲克斯视之为可憎",
+      "管理层是否真正在意股东财富，看其行为而非口号——“口说无益，市场自会折价”",
+      "NFM的成功秘诀：极低运营成本（约16.5% vs 行业35.6%）带来低价、巨量销量与宽选择"
+    ],
+    "phrases": [
+      {"en": "a few big ideas - small ones just won't do", "cn": "需要几个大创意——小的根本不够用"},
+      {"en": "How's that for a strategic plan?", "cn": "这战略计划怎么样？（反讽语气）"},
+      {"en": "the auction nature of security markets often allows finely-run companies the opportunity to purchase portions of their own businesses at a price under 50%", "cn": "证券市场的拍卖性质使经营良好的公司有机会以不足50%的价格买回自己的股份"},
+      {"en": "proportionate redemptions as substantially equivalent to dividends", "cn": "比例性赎回在实质上等同于股息"},
+      {"en": "the “greenmail” repurchase - a practice we find odious and repugnant", "cn": "“敲诈式回购”——我们认为这种做法可憎且令人反感"},
+      {"en": "His heart is not listening to his mouth - and, after a while, neither will the market", "cn": "他的内心不听他嘴上说的——而过了一段时间，市场也不会再听"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/1985_Letter_19860304.md": {
+    "summary": "1985年巴菲克斯净资产暴增48.2%（$6.136亿），部分源于出售通用食品股票的巨额资本利得。但年报重点并非喜报，而是警告：随着资本基数膨胀和股票市场变贵，未来很难再复制过去的23.2%年回报率。巴菲克斯关闭了运营21年的纺织业务，承认当年判断错误。同时完成了对Capital Cities/ABC大股权、Scott & Fetzer的收购，并以“利息尖塔”故事讽刺华尔街从众心理。",
+    "core": [
+      "“铁律”：企业增长最终会拖累卓越的经济回报——规模达到一定程度后，留存收益找不到足够高回报的投向",
+      "报告年度的已实现证券收益类似毕业典礼：持有多年积累的价值在卖出当年才一次性确认，单年数字毫无意义",
+      "关闭纺织业务：管理层说过“我们不会因为增加零点几个百分点的回报率而关闭低利润业务”，但当亏损变成无尽消耗现金时必须关停",
+      "投资者应关注“本杰明·格雷厄姆式的安全边际”，而非追逐华尔街热炒的热门概念",
+      "所有股东分享同一份成果：若市场价长期偏离内在价值，收益将在不同股东间不公平分配"
+    ],
+    "phrases": [
+      {"en": "an iron law of business is that growth eventually dampens exceptional economics", "cn": "商业界的一条铁律是：增长最终会削弱卓越的经济回报"},
+      {"en": "Security profits in a given year bear similarities to a college graduation ceremony", "cn": "某一年的证券收益类似于大学毕业典礼——多年的积累在那一天才被认可"},
+      {"en": "“Oil discovered in hell.”", "cn": "“地狱里发现石油了。”（格雷厄姆讲的石油探险家笑话）"},
+      {"en": "This is a strategy that is far easier for historians to commend than for participants to follow", "cn": "这种策略历史学家赞赏起来容易，参与者执行起来却很难"},
+      {"en": "You can get much further with a kind word and a gun than you can with a kind word alone", "cn": "好言加枪支比单靠好言走得更远（阿尔·卡彭语）"},
+      {"en": "I won't close down businesses of sub-normal profitability merely to add a fraction of a point", "cn": "我不会仅仅为了多贡献零点几个百分点的回报率就关闭利润率低于正常水平的业务"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/1986_Letter_19870227.md": {
+    "summary": "1986年巴菲克斯净资产增长26.1%，但巴菲克斯坦承自己表现不如旗下管理团队。年报重申巴菲克斯只有两项工作：吸引并留住优秀管理者、以及资本配置。后者是巴菲克斯面临的最大挑战——当公司年复利增长23%时，资本配置错误的代价被极度放大。他收购了Fechheimer（军服制造商）和Scott Fetzer，后者包含World Book、Kirby等17家企业。巴菲克斯还首次系统说明了“购买价格会计调整”不影响真实经营业绩的看法。",
+    "core": [
+      "巴菲克斯只有两项工作：找到并留住杰出管理者，以及合理配置资本；前者已解决，后者是核心挑战",
+      "在年回报23%、全部留存收益的公司里，今天的资本配置决定远比低回报公司重要得多",
+      "好经理自带激情和主人翁意识；巴菲克斯的贡献是“不挡他们的路”以及鼓掌",
+      "大卫·奥格威的理念：每个人都雇比自己强的人，才会成为巨人公司",
+      "即使连续几年找不到好投资标的，巴菲克斯也宁可持有现金等待——“手里拿着球棒不挥舞不如乱挥”"
+    ],
+    "phrases": [
+      {"en": "we have only two jobs", "cn": "我们只有两项工作"},
+      {"en": "our main contribution has been to not get in their way", "cn": "我们的主要贡献是没有挡他们的路"},
+      {"en": "If each of us hires people who are smaller than we are, we shall become a company of dwarfs", "cn": "如果我们每个人都雇比自己矮的人，我们就会成为一个侏儒公司（大卫·奥格威）"},
+      {"en": "they unfailingly think like owners", "cn": "他们始终如一地像所有者一样思考"},
+      {"en": "get our turn at bat", "cn": "轮到我们上场击球（比喻投资机会回归）"},
+      {"en": "Neither is a fate worse than death", "cn": "两者都不算什么大不了的命运（调侃偿还债务和囤积资金）"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/1987_Letter_19880229.md": {
+    "summary": "1987年巴菲克斯净资产增长19.5%，账面价值23年复合增长23.1%。年报重点展示“圣徒七人”——七家非保险业务合计在2.22亿美元权益资本上实现1.78亿美元税前利润，净资产回报率高达57%，远超全美500强企业中仅6家能达到30%以上的纪录。巴菲克斯还系统批评了会计操纵现象，提出CEO应提供超越GAAP最低要求的信息，并详细介绍了各业务单元的最新经营情况。",
+    "core": [
+      "七家核心业务（Buffalo News、Fechheimer、Kirby、NFM、Scott Fetzer、See's、World Book）合计净资产回报率57%，证明卓越管理远比行业景气重要",
+      "最佳商业回报来自“今天做的事和五年前、十年前差不多”的平凡企业，而非追逐时髦概念",
+      "CEO不应满足于GAAP最低披露要求；财务报表应回答三个问题：公司值多少钱、能否履行义务、管理层干得怎么样",
+      "利用会计规则作假比抢银行安全得多——“用笔偷大钱比用枪偷小钱安全得多”",
+      "市场对“平凡但执行卓越”的企业往往给出过低估值，这是长期复利的来源"
+    ],
+    "phrases": [
+      {"en": "a return of about 57% on equity capital", "cn": "净资产回报率约57%"},
+      {"en": "the best business returns are usually achieved by companies that are doing something quite similar today to what they were doing five or ten years ago", "cn": "最佳商业回报通常来自那些今天做的事情与五年前、十年前大致相同的公司"},
+      {"en": "our major contribution to the operations of our subsidiaries is applause", "cn": "我们对子公司运营的主要贡献是鼓掌"},
+      {"en": "a trivial task is trivial", "cn": "琐碎的任务就是琐碎的"},
+      {"en": "charlatans interpret the rules “imaginatively”", "cn": "骗子们“创造性地”解释规则"},
+      {"en": "It has been far safer to steal large sums with a pen than small sums with a gun", "cn": "用钢笔偷大钱比用枪偷小钱安全得多"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/1988_Letter_19890228.md": {
+    "summary": "1988年巴菲克斯净资产增长20%，但年报把更多笔墨花在警告上：股票市场不再便宜、税率更高、收购价格更贵、三大永久投资（Capital Cities、GEICO、华盛顿邮报）的行业环境恶化。巴菲克斯预测未来十年实现15%回报需要100亿美元利润，坦承“几何级数终将铸造自己的锚”。年报还推行了全新的四板块财务披露方式以替代GAAP合并报表，并预告1990年将计提递延税项。",
+    "core": [
+      "过去24年的高回报不能用来预测未来——就像不能用生涯打击率预测42岁中外野手的前景",
+      "资本基数膨胀是最大的负面因素；15%的目标需要百亿美元利润，几何增长自我设限",
+      "GAAP报表对多元化企业几乎无用；CEO有义务提供超越最低要求的信息",
+      "我们不做“弹性预算”——不会因为利润下滑就裁掉新闻版面，也不会因为利润好就乱花钱",
+      "优秀管理者不因年龄而被退休；给65岁以上的CEO发工资比给MBA更划算"
+    ],
+    "phrases": [
+      {"en": "this problem, like age, grows in significance each year", "cn": "这个问题就像年龄一样，每年都变得更加重要"},
+      {"en": "it’s better to have this problem continue to grow rather than to have it “solved.”", "cn": "最好是让这个问题继续增长，而不是让它被“解决”"},
+      {"en": "Superb managers are too scarce a resource to be discarded simply because a cake gets crowded with candles", "cn": "卓越的管理者是太稀缺的资源，不应仅因为蛋糕上蜡烛太多就被丢弃"},
+      {"en": "It’s difficult to teach a new dog old tricks", "cn": "很难教会一条新狗老把戏"},
+      {"en": "a measurement is a means, not an end", "cn": "衡量是手段，而非目的"},
+      {"en": "the portion of the paper devoted to news", "cn": "报纸上用于新闻的版面比例（news hole）"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/1989_Letter_19900302.md": {
+    "summary": "1989年巴菲克斯净资产暴增44.4%（$15.15亿），但巴菲克斯警告这是“双重红利”的最后一次——既赚了企业内在价值增长，又赚了市场对其低估的修正。年报收购了Borsheim's珠宝店（“圣徒七人加一”），并系统阐述了长期持有的税收优势：与频繁交易相比，把收益留到最后一次性纳税可带来惊人的复利差异。同时用“细菌分裂”比喻指数增长必然遇到天花板。",
+    "core": [
+      "巴菲克斯的历史超额收益来自“双重红利”：内在价值增长+市场估值修正；前者可持续，后者不可复制",
+      "有限世界中高增长必然自我毁灭——指数增长终将撞上资源或竞争壁垒",
+      "递延税负的本质是美国财政部提供的免息贷款，巴菲克斯倾向于长期持有以延迟纳税",
+      "“穿透收益”（look-through earnings）概念：将被投资公司留存收益加回，自行扣税后衡量真实盈利能力",
+      "Borsheim's珠宝店以极低成本结构（运营费用约占销售18% vs 同行40%）实现高周转，印证“低成本+高效率”模式"
+    ],
+    "phrases": [
+      {"en": "we'll have to settle for a single-dip in the future", "cn": "未来我们只能满足于单重红利"},
+      {"en": "a high growth rate eventually forges its own anchor", "cn": "高增长率最终会铸造自己的锚"},
+      {"en": "a very large transfer tax that is payable only if we elect to move from one asset to another", "cn": "一笔只有当我们选择从一种资产转换到另一种时才需支付的巨额过户税"},
+      {"en": "the Rip Van Winkle style of investing", "cn": "“瑞普·凡·温克尔”式的投资（长期持有、睡大觉式）"},
+      {"en": "look-through earnings", "cn": "“穿透收益”——把被投公司留存收益加回后的真实盈利"},
+      {"en": "a bird in the bush may be worth two in the hand", "cn": "一鸟在林不如二鸟在手（此处巴菲克斯反其意：林中之鸟可能更值钱）"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/1990_Letter_19910301.md": {
+    "summary": "1990年巴菲克斯净资产仅增长7.3%，因四大核心持股（可口可乐、GEICO、Capital Cities、华盛顿邮报）市值几乎持平。年报首次附录了本杰明·格雷厄姆1936年讽刺会计造假的文章，并提出“穿透收益”概念——把被投资公司留存收益按14%税率折算后加到自身利润上，得出1990年约5.9亿美元的真实盈利能力。非保险业务税后净资产回报率高达51%，超过财富500强第20名。",
+    "core": [
+      "“穿透收益” = 报告经营利润 + 被投公司留存收益（扣税后）——比GAAP利润更能反映真实盈利能力",
+      "非保险业务51%的净资产回报率来自杰出管理者，而非行业经济特性；成本结构和客户导向是核心",
+      "Borsheim's珠宝店通过全国性邮购和极低运营成本（18% vs 同行40%）建立了全国性商业奇迹",
+      "管理层应像表演魔术的助理一样只负责“挥动魔法棒”——真正的功劳属于业务天才们",
+      "媒体行业正从“特许经营权”退化为“普通生意”，估值倍数必须大幅下修"
+    ],
+    "phrases": [
+      {"en": "earnings can be as pliable as putty when a charlatan heads the company reporting them", "cn": "当骗子执掌一家公司时，盈利数字可以像油灰一样被随意捏塑"},
+      {"en": "a “look-through” approach", "cn": "“穿透法”——把被投资公司留存收益纳入自身盈利"},
+      {"en": "forgotten-but-not-gone earnings", "cn": "“被遗忘但未消失的收益”——被投公司留存、未计入报表的利润"},
+      {"en": "the last refuge of scoundrels", "cn": "恶棍们最后的避难所（讽刺协同效应借口）"},
+      {"en": "What works with diapers works with diamonds", "cn": "尿布的打法对钻石同样有效（低成本+低价策略）"},
+      {"en": "we practice exactly what we preach", "cn": "我们在购买广告时恰恰践行了自己在销售广告时宣扬的理念"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/1991_Letter_19920228.md": {
+    "summary": "1991年巴菲克斯净资产增长39.6%，但增长几乎全部来自可口可乐和吉列的市盈率重估——这是“不可重复的双重红利”。巴菲克斯披露了他出任Salomon临时董事长的经历，解释了为何能放心离开：因为旗下管理团队已是“全明星阵容”。信中首次系统阐述“特许经营权（franchise）”与“普通生意（business）”的区别，预言媒体行业的长期衰落，并回顾了See's糖果收购20周年的惊人回报。",
+    "core": [
+      "股权规模膨胀使增长率必然下降：20亿美元的资本需要3.7亿美元利润才能贡献5个百分点回报",
+      "“特许经营权”三要素：产品被需要、无近似替代品、不受价格管制；可容忍管理不善而不致命",
+      "“普通生意”则需要持续精细管理，稍有不慎就会被竞争击败——媒体行业正从前者退化为后者",
+      "与其看记分牌，不如看球场——长期来看股价由未来盈利决定",
+      "See's糖果20年间利润从420万美元增至4240万美元，几乎无需新增资本，证明“经济特许经营权”的复利威力"
+    ],
+    "phrases": [
+      {"en": "I put my mouth where our money was", "cn": "我把嘴放在了我们的钱所在的位置（与1989年“把钱放在嘴所在的位置”相对）"},
+      {"en": "the only value of stock forecasters is to make fortune tellers look good", "cn": "股票预测者的唯一价值是让算命先生显得很准"},
+      {"en": "to put runs on the scoreboard one must watch the playing field, not the scoreboard", "cn": "要想得分，必须看球场而不是记分牌（投资谚语）"},
+      {"en": "an economic franchise arises from a product or service that is needed or desired", "cn": "经济特许经营权源于一种被需要或渴望的产品或服务"},
+      {"en": "the rear-view mirror is always clearer than the windshield", "cn": "后视镜总是比挡风玻璃看得更清楚"},
+      {"en": "gone are the days of bullet-proof franchises and cornucopian economics", "cn": "防弹特许经营权和丰饶经济的时代已经一去不复返"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/1992_Letter_19930301.md": {
+    "summary": "1992年巴菲克斯每股账面价值增长20.3%，净资产增加15.2亿美元，其中98%来自利润和证券升值。年报披露收购Central States Indemnity（信用保险）和H.H. Brown鞋业等，并以“青蛙王子”的比喻继续讽刺盲目并购——“实践不能使人完美，实践只能使人的行为固化”。巴菲克斯预测未来十年标普指数回报将远低于过去，并坦承自身增速因资本基数扩大而放缓。穿透收益首次突破6亿美元。",
+    "core": [
+      "巴菲克斯只在股价足够高时才发行新股——我们希望扩张规模，但前提是扩张能增加股东财富",
+      "“好生意公允价”优于“公允生意好价”——多次失败的教训让巴菲克斯修正了策略",
+      "任何投资者都应像观察棒球一样关注“比赛场地”而非“记分牌”",
+      "巴菲克斯的年度业绩波动大是自愿的——对短期波动的容忍度改善了长期前景；棒球比喻：我们关注长打率而非击球率",
+      "穿透收益目标：到2000年需达到18亿美元，若达不到说明资本配置或子公司经营出了问题"
+    ],
+    "phrases": [
+      {"en": "we do so only when we receive as much value as we give", "cn": "我们只在获得的价值与付出的价值相等时才发行股票"},
+      {"en": "good businesses at fair prices rather than fair businesses at good prices", "cn": "以公允价格买好生意，而非以好价格买公允生意"},
+      {"en": "Practice doesn't make perfect; practice makes permanent", "cn": "练习不能使人完美；练习只能使人的行为固化"},
+      {"en": "our performance yardstick is slugging percentage, not batting average", "cn": "我们的业绩标尺是长打率，而非击球率"},
+      {"en": "short-term market forecasts are poison and should be kept locked up in a safe place", "cn": "短期市场预测是毒药，应锁在保险柜里，远离儿童和行为像儿童的大人"},
+      {"en": "It must come sometimes to jam today", "cn": "果酱总得有一天落到今天（反驳“只谈明天的果酱”式拖延）"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/1993_Letter_19940301.md": {
+    "summary": "1993年巴菲克斯净资产增长14.3%，但GAAP会计变更带来多项非经营性影响。年报披露收购鞋业公司Dexter Shoe，完成鞋业版图（H.H. Brown+Lowell+Dexter），1994年预期鞋业销售超5.5亿美元。巴菲克斯重申不预测宏观、专注寻找“好经济特性+好管理者”的组合，并首次系统阐述为何不应根据并购是否摊薄当期每股收益来判断交易优劣。穿透收益达8.56亿美元。",
+    "core": [
+      "不要根据“是否摊薄当期每股收益”来评判并购——应看是否增加每股内在价值；MBA学生与苦力合并的例子说明短期收益可能完全误导",
+      "巴菲克斯不预测宏观经济事件；恐惧是“追热点者”的敌人，却是“基本面投资者”的朋友",
+      "收购Dexter Shoe体现“碰巧好运”的哲学：不预设行业方向，只找对经济特性和管理者的组合",
+      "巴菲克斯向私营企业主承诺：卖股换巴菲克斯股票可免税、可灵活变现、管理层保持自主权",
+      "目标先行、然后射击——巴菲克斯公开承诺15%的穿透收益目标，让股东监督而非事后找借口"
+    ],
+    "phrases": [
+      {"en": "it's not easy to find new businesses and managers comparable to those we have", "cn": "找到与我们现有管理者相当的新企业和管理者并不容易"},
+      {"en": "we will instead risk embarrassment by painting first and shooting later", "cn": "我们将冒着尴尬的风险，先画靶子再射击"},
+      {"en": "if you wish to brush up on “intrinsic value,” see pages 64 and 65", "cn": "如想温习“内在价值”的含义，请参阅第64、65页"},
+      {"en": "we do not tell .400 hitters how to swing", "cn": "我们不会告诉打击率.400的击球手该怎么挥棒"},
+      {"en": "we prefer instead to focus on the economic characteristics of businesses that we wish to own and the personal characteristics of managers", "cn": "我们宁愿专注于我们希望拥有的企业的经济特性，以及我们希望合作的管理者的个人品质"},
+      {"en": "There's no use running if you're on the wrong road", "cn": "如果走错了路，跑得再快也没用"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/1994_Letter_19950307.md": {
+    "summary": "1994年巴菲克斯净资产增长13.9%（$14.5亿），30年复合年增长率23%。年报用“大学教育成本vs收益”的比喻深入解释内在价值与账面价值的区别，并以Scott Fetzer收购为例展示账面价值如何被商誉摊销持续侵蚀而内在价值持续增长。巴菲克斯警告“胖钱包是卓越投资回报的敌人”，并引用泰德·威廉姆斯的击球理论——只打“甜区”里的球。资本配置章节批判了多数CEO热衷并购的“生物学偏差”。",
+    "core": [
+      "巴菲克斯承诺未来业绩不会接近历史——不是因为方法失效，而是因为资本基数太大能容纳的机会太少",
+      "内在价值是未来现金流折现；账面价值只记录投入，两者可能背道而驰（Scott Fetzer账面价值下降而内在价值翻倍）",
+      "并购评判标准应是是否增加每股内在价值，而非是否摊薄当期EPS；多数大并购是收购方股东的财富毁灭",
+      "CEO的“动物精神”和自我膨胀导致盲目扩张；问室内设计师是否需要5万美元地毯是荒谬的",
+      "“如果一件事不值得做，那就谈不上把它做好”——巴菲克斯现在只考虑能部署至少1亿美元的投资"
+    ],
+    "phrases": [
+      {"en": "A fat wallet, however, is the enemy of superior investment results", "cn": "然而，臃肿的钱包是卓越投资回报的敌人"},
+      {"en": "to be a good hitter, you've got to get a good ball to hit", "cn": "要想成为好击球手，必须等到好球来打（泰德·威廉姆斯）"},
+      {"en": "Fear is the foe of the faddist, but the friend of the fundamentalist", "cn": "恐惧是追热点者的敌人，却是基本面投资者的朋友"},
+      {"en": "you are running a chain letter in reverse", "cn": "你在玩反向传销游戏（比喻毁灭性并购）"},
+      {"en": "That's like asking your interior decorator whether you need a $50,000 rug", "cn": "这就像问你的室内设计师你需不需要一块5万美元的地毯"},
+      {"en": "Go to where the puck is going to be, not to where it is", "cn": "去冰球即将到达的地方，而不是它现在所在的地方（韦恩·格雷茨基）"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/1995_Letter_19960301.md": {
+    "summary": "1995年巴菲克斯净资产增长45%（$53亿），看似辉煌实则只是“涨潮抬船”。年报完成三项重大收购：Helzberg's珠宝（股票交换）、R.C. Willey家居（谈判收购）和GEICO全资收购。巴菲克斯解释了为何自己能成功做并购：没有战略计划、用巴菲克斯股票支付可递延税、对管理层信任。信中区分了“有钱赚一次的生意”（零售）和“只需聪明一次的生意”（媒体特许权），并回顾了1951年首次买入GEICO的往事。",
+    "core": [
+      "巴菲克斯的并购优势：没有战略计划束缚、可用优质股票支付、买家与卖家利益天然一致",
+      "卖方永远比买方更了解生意且选择在“走得正好”的时候出售——这解释了为何要警惕一切并购方案",
+      "零售业是“每天都要聪明”的生意，一旦懈怠就会破产；媒体曾是“只需聪明一次”的生意，但这个时代已经结束",
+      "GEICO的收购是45年情谊的终点：从1951年大学生买入35股开始，到1996年全资收购",
+      "“涨潮抬船”——1995年任何傻瓜都能在股市赚钱，不能据此判断能力"
+    ],
+    "phrases": [
+      {"en": "a rising tide lifts all yachts", "cn": "涨潮抬高所有游艇（比喻普涨行情掩盖个体能力）"},
+      {"en": "Dealmaking beats working", "cn": "做交易比干活有意思（彼得·德鲁克）"},
+      {"en": "skim milk masquerades as cream", "cn": "脱脂奶粉冒充奶油（ HMS Pinafore 歌词，讽刺表象）"},
+      {"en": "In the world of mergers and acquisitions, that horse would be peddled as Secretariat", "cn": "在并购世界里，那匹马会被包装成“秘境”级的种马出售"},
+      {"en": "it's not what you've got - it's what you do with what you've got", "cn": "重要的不是你拥有什么，而是你如何利用你拥有的（梅·韦斯特）"},
+      {"en": "In retailing, to coast is to fail", "cn": "在零售业，松懈就是失败"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/1996_Letter_19970228.md": {
+    "summary": "1996年巴菲克斯净资产增长36.1%，完成GEICO全资收购和FlightSafety国际飞行员培训公司收购，并发行B股。年报重印了《股东手册》，系统定义内在价值等核心概念。巴菲克斯首次完整解释保险“浮存金”（float）机制：保费先收、赔款后付产生的无息资金，成本为负时就是免费的杠杆。信中还预警超巨灾再保险业务“灾难性亏损不是可能性而是必然”，只是时间问题。",
+    "core": [
+      "浮存金是巴菲克斯内在价值的重要组成但不体现在账面价值中；成本低于零的浮存金等于免费杠杆",
+      "保险浮存金的成本由承保利润/亏损决定；连续多年承保盈利意味着我们被付费去持有别人的钱",
+      "超巨灾再保险业务大多数年份盈利、偶尔巨亏——真正的灾难性亏损是必然事件，只是时间问题",
+      "发行新股时巴菲克斯股价通常高于账面价值，发行股票会自动抬高每股账面价值但不增加内在价值",
+      "总公司行政开支仅占净资产万分之二以下——规模越大越要控制管理费用"
+    ],
+    "phrases": [
+      {"en": "float is money we hold but don't own", "cn": "浮存金是我们持有但不拥有的钱"},
+      {"en": "an insurance business has value if its cost of float over time is less than the cost the company would otherwise incur to obtain funds", "cn": "如果保险业务的浮存金成本低于公司其他融资成本，这门生意就有价值"},
+      {"en": "the attractiveness of our super-cat business will take a great many years to measure", "cn": "我们超巨灾业务的吸引力需要很多年才能被充分衡量"},
+      {"en": "a truly terrible year in the super-cat business is not a possibility - it's a certainty", "cn": "超巨灾业务中真正糟糕的一年不是可能性——而是必然性"},
+      {"en": "We are here to make money with you, not off you", "cn": "我们在这里是与你们一起赚钱，而不是从你们身上赚钱"},
+      {"en": "a manager - by his policies and communications - can do much to foster equity", "cn": "管理者通过其政策和沟通可以极大促进公平"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/1997_Letter_19980227.md": {
+    "summary": "1997年巴菲克斯净资产增长34.1%，但巴菲克斯自嘲为“嘎嘎叫的鸭子”——牛市中标普指数几乎同样涨。年报详细解释浮存金成本机制，披露了石油、白银和美国国债零息债券三项非常规投资（合计46亿美元面值），并用“汉堡包”比喻阐明长期储蓄者应在股市下跌时欢呼。GEICO业绩爆棚，浮存金首次突破70亿美元。",
+    "core": [
+      "牛市中跑赢指数很难，因为指数无税负；真正的比较基准是扣除公司税收后的长期超额回报",
+      "长期储蓄者应该在股市下跌时高兴——别人恐慌抛售时你能用更低价格买入",
+      "浮存金成本由承保利润决定；连续五年承保盈利意味着成本为负，即被付费持有资金",
+      "非常规投资（石油、白银、国债零息债券）可以在好生意稀缺时提供替代机会，但承认可能犯错",
+      "保费收入先于赔款支出产生的时间差创造了“免费”资金，这是保险商业模式的核心优势"
+    ],
+    "phrases": [
+      {"en": "the preening duck that quacks boastfully after a torrential rainstorm", "cn": "在倾盆大雨后得意地嘎嘎叫的爱美鸭子（讽刺牛市中自鸣得意）"},
+      {"en": "Quack", "cn": "“嘎嘎”（自嘲1997年业绩平庸）"},
+      {"en": "float is money we hold but don't own", "cn": "浮存金是我们持有但不拥有的钱"},
+      {"en": "prospective purchasers should much prefer sinking prices", "cn": "未来的买家应该更喜欢下跌的价格"},
+      {"en": "Every putt makes someone happy", "cn": "每一杆推杆都让某人高兴（高尔夫比喻交易双赢）"},
+      {"en": "we will occasionally make an unconventional move when we believe the odds favor it", "cn": "当我们认为胜算占优时，我们会偶尔采取非常规行动"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/1998_Letter_19990301.md": {
+    "summary": "1998年巴菲克斯账面价值暴增48.3%（$259亿），但大部分增幅来自收购General Re和Executive Jet时发行股票的会计效应，而非内在价值同比增长。年报披露GEICO的爆发式增长（保费收入激增、市场份额从3%升至3.5%），并向管理者提出革命性理念：不必关注季度盈利，只需像“独占资产100年不能卖”一样经营。浮存金达67亿美元，承保利润连续六年为正。",
+    "core": [
+      "账面价值增长48.3%具有误导性——收购时发行高溢价股票会自动抬高每股账面价值，但内在价值并未同比增长",
+      "GEICO的成功在于“好创意+好管理者”：直接营销的成本优势+托尼·尼斯利的卓越执行力",
+      "巴菲克斯给管理者的使命：像拥有100%股权、且100年不能出售一样经营企业，完全不考虑会计影响",
+      "GEICO首年业务亏损是获客成本，巴菲克斯不把它计入管理者薪酬——成长才是回报的关键",
+      "巴菲克斯承诺至少99%的净资产永远留在公司——用实际行动证明与股东共进退"
+    ],
+    "phrases": [
+      {"en": "it's the per-share gain in intrinsic value that counts rather than the per-share gain in book value", "cn": "每股内在价值的增长才是关键，而非每股账面价值的增长"},
+      {"en": "Better yet, it has cost us nothing, and in fact has made us money", "cn": "更妙的是，它没花我们一分钱，反而让我们赚钱"},
+      {"en": "what counts, rather than how it will be counted", "cn": "关注实质内容，而非它将如何被核算"},
+      {"en": "run your business as if you own 100% of it; it is the only asset in the world that you and your family have or will ever have; and you can't sell or merge it for at least a century", "cn": "经营你的企业就好像你拥有100%股权；它是你和家人拥有的世界上唯一资产；至少一个世纪内不能出售或合并"},
+      {"en": "we measure whether we are creating more than a dollar of value per dollar spent", "cn": "我们衡量的是每花一美元能否创造超过一美元的价值"},
+      {"en": "the financial strength of super-cat writers will be tested, and Berkshire has no peer in this respect", "cn": "巨灾再保承保人的财务实力将经受考验，而巴菲克斯在这方面没有对手"}
+    ]
+  }
+}

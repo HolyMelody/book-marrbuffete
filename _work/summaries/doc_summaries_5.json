@@ -1,0 +1,362 @@
+{
+  "04-annual-meeting-transcripts/2007-annual-meeting.md": {
+    "summary": "2007年股东大会前夕，巴菲特称一季度盈利良好，认为美国经济整体向好但对次级抵押贷款贷款拖欠不会构成重大冲击。他回应外界对私募股权泡沫的担忧，认为尚不存在泡沫；同时批评美国CEO薪酬制度是个笑话，认为企业董事会监管不力。他重申长期看好股票胜过债券，但提醒投资者不要对回报抱不切实际的期望，并介绍了巴菲特多年前买卖白银的早期交易经历。",
+    "core": [
+      "经济前景总体向好，次级贷款问题影响有限，不会成为拖累经济的锚",
+      "CEO薪酬和企业治理存在严重缺陷，股东利益未被真正保护",
+      "股票长期优于债券，但要控制对回报的预期",
+      "否认私募股权泡沫即将破裂的说法"
+    ],
+    "phrases": [
+      {"en": "Extraordinary things can happen when people panic", "cn": "当人们恐慌时，非同寻常的机会可能出现"},
+      {"en": "Volatility is not a measure of risk", "cn": "波动率并不是衡量风险的标准"},
+      {"en": "Pay attention to opportunity costs", "cn": "关注机会成本"},
+      {"en": "Gambling is a tax on ignorance", "cn": "赌博是对无知者征收的一种税"},
+      {"en": "How to be a better investor", "cn": "如何成为更好的投资者"},
+      {"en": "Areas don't make opportunities, brains make opportunities", "cn": "创造机会的是头脑，而不是地区"}
+    ]
+  },
+  "04-annual-meeting-transcripts/2008-annual-meeting.md": {
+    "summary": "2008年会议在金融危机酝酿期举行，巴菲特承诺GEICO等保险业务将从中受益。他警告说随着市场动荡，'太大而不能倒'的银行不能承担过多风险；还谈到公司债务保险业务前景看好，认为美元长期将走弱、通胀压力上升需要提高对富人的税收。他再次强调多元化只适合'什么都不懂'的投资者，并讨论了巴菲特去世后的继任安排问题。",
+    "core": [
+      "大型银行的风险管理不力，'太大而不能倒'不等于可以不受约束",
+      "保险业务（尤其GEICO和债务保险）将在危机中受益",
+      "分散投资是给无知者用的，集中持有优质企业才是正道",
+      "美元长期看将走弱，需警惕通胀对现金的侵蚀"
+    ],
+    "phrases": [
+      {"en": "Forget about the word stock", "cn": "忘掉'股票'这个词（巴菲特劝投资者把股票看作企业份额）"},
+      {"en": "If we can't make a decision in five minutes, we can't make it in five months", "cn": "如果我们五分钟内做不了决定，就不可能五个月后做得更好"},
+      {"en": "Diversification is for the know-nothing investor", "cn": "分散投资是为不懂投资的人准备的"},
+      {"en": "We prefer the business which drowns in cash", "cn": "我们喜欢现金淹没的企业（自由现金流充裕的生意）"},
+      {"en": "Avoid low-probability problems that could destroy the company", "cn": "避开那些虽然概率低但可能毁掉公司的问题"},
+      {"en": "Eat what you want and love what you're doing", "cn": "做你想做的事，并热爱你所做的事"}
+    ]
+  },
+  "04-annual-meeting-transcripts/2009-annual-meeting.md": {
+    "summary": "2009年会议处于金融危机最深处，巴菲特回顾了2008年的艰难年份但强调伯克希尔仍保持了良好财务状况。他认为伯克希尔在年底的股价比危机前更'便宜'，GEICO等业务从危机中获益，巴克莱斯银行（Wells Fargo）股价大跌不应引发抛售。他对美国经济复苏持谨慎乐观态度，同时承认刺激计划会带来一些浪费，并强烈反对为政府债务兜底过度干预私人债权人。",
+    "core": [
+      "2008年虽艰难但伯克希尔财务依然稳健，危机使其股票更便宜",
+      "GEICO从金融危机中获益，保险浮存金价值凸显",
+      "美国经济将复苏但消费者支出还需一段时间，刺激计划会有浪费",
+      "救助不应损害私人债权人利益，政府兜底过度会扭曲市场"
+    ],
+    "phrases": [
+      {"en": "Money under your mattress beats Treasuries", "cn": "枕头底下的钱比国债更划算（讽刺低利率环境）"},
+      {"en": "Ignore original cost when reviewing your portfolio", "cn": "审视投资组合时不要理会原始成本"},
+      {"en": "We run Berkshire as if we owned all of it", "cn": "我们像拥有伯克希尔100%一样经营它"},
+      {"en": "Don't try to time the market", "cn": "不要试图择时"},
+      {"en": "Nobody gets any joy from layoffs", "cn": "裁员不会给任何人带来快乐"},
+      {"en": "Fight egregious CEO pay with embarrassment, not legislation", "cn": "用羞耻感而非立法来遏制离谱的CEO薪酬"}
+    ]
+  },
+  "04-annual-meeting-transcripts/2010-annual-meeting.md": {
+    "summary": "2010年会议讨论经济'磕磕绊绊'的复苏，高度集中在巴菲特为高盛辩护的问题上——他认为高盛的做法是理性商业决策的结果。他直言对希腊债务危机'不知道这部电影怎么结局'，并承认自己押注对冲基金的赌局正在落败。他强调通胀前景已经上升，认为现金储备是最好的抗通胀手段，同时批评NetJets业务存在问题、解释了给慈善捐赠全部财富为何也是一种有效避税安排。",
+    "core": [
+      "力挺高盛，认为其在危机中做法符合商业逻辑",
+      "对希腊债务危机走向表示不确定，对短期宏观预测保持谦逊",
+      "通胀风险上升，持有大量现金和优质企业是最好的防御",
+      "对冲基金的长期回报被高额费用侵蚀，巴菲特的赌注正在印证这一点"
+    ],
+    "phrases": [
+      {"en": "Creating a good corporate culture is easier than changing a bad one", "cn": "建立好的企业文化比改变坏文化容易得多"},
+      {"en": "We won't trade reputation for money", "cn": "我们不会拿声誉换钱"},
+      {"en": "Prospects for significant inflation have increased", "cn": "显著通胀的可能性已经上升"},
+      {"en": "Find your passion, and then don't let anything stop you", "cn": "找到你的热情，然后不要让任何事阻挡你"},
+      {"en": "Act as if you were an owner of the place", "cn": "像真正的主人一样对待这家公司"},
+      {"en": "Lumpy earnings as competitive advantage", "cn": "不均匀的盈利反而可以成为竞争优势"}
+    ]
+  },
+  "04-annual-meeting-transcripts/2011-annual-meeting.md": {
+    "summary": "2011年会议的头号新闻是David Sokol受聘Lubrizol并在买入股票期间未披露的丑闻，巴菲特称其行为'不可原谅且令人费解'，称这是伯克希尔历史上最大的治理失误之一。一季度盈利受日本地震海啸影响而下滑；会议还讨论了美联储退出刺激后的市场反应、巴菲特对下一任董事长的期望，以及伯克希尔保险业务被称为'不可思议'的竞争优势。巴菲特重申规则不容钻空子，并以'愿你活到A股拆分'来调侃股票分拆。",
+    "core": [
+      "David Sokol/Lubrizol事件是伯克希尔治理史上的重大污点",
+      "保险业务是伯克希尔最深的护城河，Ajit Jain不可替代",
+      "日本灾害冲击一季度盈利，但美国经济韧性仍在",
+      "道德和规则底线不能为交易让步"
+    ],
+    "phrases": [
+      {"en": "Rules are not meant to be danced around", "cn": "规则不是用来钻空子的"},
+      {"en": "Forget about goodwill when evaluating a business", "cn": "评估企业时忘掉商誉这个概念"},
+      {"en": "We have an unbelievable insurance operation", "cn": "我们的保险业务是不可思议的"},
+      {"en": "A CEO should be left dead broke after a bailout", "cn": "救助之后CEO应该身无分文（巴菲特对金融危机的观点）"},
+      {"en": "You don't have to read quickly, but you should read", "cn": "你不必读得快，但你必须读"},
+      {"en": "May you live until the A stock splits", "cn": "愿你活到A股拆分那天（巴菲特的幽默祝福）"}
+    ]
+  },
+  "04-annual-meeting-transcripts/2012-annual-meeting.md": {
+    "summary": "2012年会议被继任问题主导：巴菲特表示自己身后的继任者还将担任'首席风险官'，且'几乎不可能'有人复制伯克希尔的模式。他建议投资者在'市场先生'像醉汉一样行为时抓住机会，伯克希尔将继续买入显著低估的自家股票。一季度盈利受到飓风桑迪影响；会议讨论了铁路业务经济学、天然气替代煤炭的'愚蠢'之处、商业保险扩张，以及巴菲特为何不预测宏观经济和商品价格。",
+    "core": [
+      "继任者将同时是首席风险官，伯克希尔模式难以复制",
+      "在市场先生情绪化时买入是巴菲特最经典的投资建议",
+      "铁路运输的经济优势将战胜政治因素，BNSF前景乐观",
+      "不预测宏观、不赌商品价格，专注微观层面的企业分析"
+    ],
+    "phrases": [
+      {"en": "Take advantage when Mr. Market acts like a psychotic drunk", "cn": "当市场先生像精神病醉汉一样行事时，要抓住机会"},
+      {"en": "My successor will also be the chief risk officer", "cn": "我的继任者同时还将是首席风险官"},
+      {"en": "We don't even try to coordinate our subsidiaries", "cn": "我们甚至不试图协调各子公司的运营"},
+      {"en": "Almost impossible to copy Berkshire", "cn": "几乎不可能复制伯克希尔"},
+      {"en": "No magic formula for calculating risk", "cn": "计算风险没有神奇公式"},
+      {"en": "Learning and learning and learning", "cn": "学习、学习、再学习"}
+    ]
+  },
+  "04-annual-meeting-transcripts/2013-annual-meeting.md": {
+    "summary": "2013年会议披露了伯克希尔收购伊斯卡（ISCAR）剩余股份及与3G资本联手230亿美元收购亨氏食品的重大交易。巴菲特反复强调'我们只从自愿卖家手中购买'，并讨论了如何在巴菲特离开后保持伯克希尔文化。他认为伯克希尔目前落后于标普500是因为市场整体上涨，但这不影响长期价值投资逻辑。会议还涉及奥巴马医改对保险业务的影响、比特币不会成为主要货币、以及巴菲特建议成年人读遗嘱给子女的忠告。",
+    "core": [
+      "完成ISCAR收购和亨氏交易，显示与3G资本的合作模式成功",
+      "继任焦虑下强调保护伯克希尔文化比任何制度安排都重要",
+      "只从自愿卖家手中买入，坚持价值原则",
+      "健康成本高企损害美国企业竞争力，医改影响有限"
+    ],
+    "phrases": [
+      {"en": "Luck, timing, and success", "cn": "运气、时机与成功"},
+      {"en": "We only buy from willing sellers", "cn": "我们只从自愿卖家手中买入"},
+      {"en": "Read over your will with your adult children", "cn": "把遗嘱拿给成年子女一起看"},
+      {"en": "Berkshire is not too big to fail", "cn": "伯克希尔不是大而不能倒的机构"},
+      {"en": "Don't invest in countries or categories", "cn": "不要按国家或行业类别来投资"},
+      {"en": "Follow Henry Singleton's lead", "cn": "效仿亨利·辛格尔顿（Teledyne创始人）的做法"}
+    ]
+  },
+  "04-annual-meeting-transcripts/2014-annual-meeting.md": {
+    "summary": "2014年会议创下历史最高出席人数纪录，核心话题包括伯克希尔乐于以账面价值120%回购股票，以及从布卢姆金家族手中收购内布拉斯加家具商城。巴菲特解释了为何维持200亿美元现金储备、为何拒绝分红、以及与3G资本再次合作的可能性。他直言董事会监督因'社会动态'而削弱，所有人对资本成本的看法都是错的，并推荐指数基金给妻子作为遗产安排。",
+    "core": [
+      "愿以账面价值120%回购伯克希尔股票，创纪录的股东出席",
+      "200亿美元现金储备是防御性底线，不急于出手",
+      "建议普通投资者买指数基金，不要迷信选股",
+      "与3G资本风格迥异但合作愉快，可能再次联手"
+    ],
+    "phrases": [
+      {"en": "Social dynamics weaken oversight by corporate boards", "cn": "社会动态削弱了董事会的监督作用"},
+      {"en": "Everyone else is wrong on cost of capital", "cn": "其他人对资本成本的看法都是错的"},
+      {"en": "Know your circle of competence", "cn": "了解自己的能力圈"},
+      {"en": "There's no advantage to breaking Berkshire into pieces", "cn": "把伯克希尔拆分成几块没有任何好处"},
+      {"en": "Two heads running Berkshire are better than one", "cn": "两个人共同管理伯克希尔比一个人好"},
+      {"en": "How to find what you love and do it", "cn": "如何找到你热爱的事情并去做"}
+    ]
+  },
+  "04-annual-meeting-transcripts/2015-annual-meeting.md": {
+    "summary": "2015年会议回答了对克莱顿住房（Clayton Homes）和3G裁员的质疑，巴菲特强调伯克希尔的运营几乎和3G一样严格。他分享了保险业务'三大非凡运气'、自己最难忘的失败经历，以及'幸运地避开了商学院'的自嘲。一季度盈利强劲，巴菲特押注对冲基金的赌局继续扩大优势；他还谈到伯克希尔的文化渗透很深、美元50年后仍是世界储备货币，以及年轻人不买房是否是永久性现象。",
+    "core": [
+      "伯克希尔的运营纪律不输3G资本，成本控制严格",
+      "保险业务的成功部分来自运气，但前提是理性定价",
+      "对冲基金长期跑不赢指数，赌约优势扩大",
+      "避免商学院反而是幸事，实践胜过教条"
+    ],
+    "phrases": [
+      {"en": "We run Berkshire almost as tightly as 3G would", "cn": "我们经营伯克希尔几乎和3G一样严格"},
+      {"en": "Lucky to have avoided business school", "cn": "幸运地避开了商学院"},
+      {"en": "We just kept reading and went with our instincts", "cn": "我们只是不断阅读，然后凭直觉行事"},
+      {"en": "Three extraordinary pieces of luck", "cn": "三次非凡的好运"},
+      {"en": "Great brands will survive and the great retailers will do well", "cn": "伟大的品牌会存活下去，伟大的零售商也会做得很好"},
+      {"en": "Rationality is a moral virtue", "cn": "理性是一种道德美德（芒格）"}
+    ]
+  },
+  "04-annual-meeting-transcripts/2016-annual-meeting.md": {
+    "summary": "2016年会议披露了收购精密铸件（Precision Castparts）的重大交易，巴菲特称自己'想象不出更开心的人'。他分析了再保险业务前景促成瑞士再保险和慕尼黑再保险股份出售，称亚马逊已'颠覆了许多人'但仍看好其商业模式。一季度盈利强劲；会议讨论了文化将延续'数十年'、特朗普或希拉里当选都不影响伯克希尔前景、IBM在应对重大变革，以及对冲基金赌约巴菲特大幅领先。",
+    "core": [
+      "收购精密铸件是伯克希尔历史上最大交易之一",
+      "再保险周期判断促使减持同业，锁定利润",
+      "亚马逊式颠覆是风险也是机会，伯克希尔不会盲目排斥科技",
+      "伯克希尔文化和保险浮存金优势将长期持续"
+    ],
+    "phrases": [
+      {"en": "We like to look at micro factors", "cn": "我们喜欢关注微观因素"},
+      {"en": "Our culture will endure for many, many decades", "cn": "我们的文化将延续数十年"},
+      {"en": "We don't pay any attention to titles", "cn": "我们不在乎头衔"},
+      {"en": "Very cheap money makes me pay a little more", "cn": "非常便宜的资金会让我多付一点钱"},
+      {"en": "I'd much rather make money for Berkshire than for myself", "cn": "我宁愿为伯克希尔赚钱，而不是为我自己"},
+      {"en": "Don't expect efficiency in higher education", "cn": "不要指望高等教育有高效率"}
+    ]
+  },
+  "04-annual-meeting-transcripts/2017-annual-meeting.md": {
+    "summary": "2017年会议向指数基金之父约翰·博格尔致敬，并披露了与亚马逊、摩根大通合建医疗保健公司的计划。巴菲特坦言自己低估了杰夫·贝索斯的才华，承认'如果我今晚死了，股价明天还会涨'，并表示遗憾没更早认识芒格。他强调内在价值无法用公式计算、估值取决于利率，讨论了管理层'放权式管理'的优势、伯克希尔现金逼近1000亿美元的部署压力，以及美国税改对各行业的不同影响。",
+    "core": [
+      "与亚马逊、摩根大通合作进军医疗保健，瞄准巨大的行业护城河",
+      "承认在IBM、谷歌、亚马逊上的投资失误，公开反思",
+      "内在价值无法简化为公式，利率是估值的关键变量",
+      "放权式管理和文化是伯克希尔的核心竞争力"
+    ],
+    "phrases": [
+      {"en": "If I died tonight, I think the stock would go up tomorrow", "cn": "如果我今晚去世，股价明天还会涨"},
+      {"en": "A life properly lived is just learn, learn, learn", "cn": "正确度过的一生就是学习、学习、学习"},
+      {"en": "Valuation is not reducible to any formula", "cn": "估值无法被简化为任何公式"},
+      {"en": "I underestimated the brilliance of Jeff Bezos at Amazon", "cn": "我低估了杰夫·贝索斯在亚马逊的才华"},
+      {"en": "Management by abdication", "cn": "放权式管理（把决策权下放给子公司经理）"},
+      {"en": "Don't wait till you're 93", "cn": "不要等到93岁才开始（行动起来）"}
+    ]
+  },
+  "04-annual-meeting-transcripts/2018-annual-meeting.md": {
+    "summary": "2018年会议主题是'投资大师课'，巴菲特解释了为何持续'半退休'状态不变、伯克希尔的声誉已属于公司而非个人。他讨论了买入苹果股票的逻辑、与亚马逊和摩根大通合建医疗保健公司进攻巨大的行业护城河、Weschler和Combs的投资业绩略超标普。巴菲特承认会计规则变更使伯克希尔出现账面亏损'不能代表'真实经营，称长期债券在当前利率下'几乎荒谬'，并警告加密货币炒作将'以坏结局收场'。",
+    "core": [
+      "伯克希尔声誉已属于公司，交易不依赖巴菲特个人",
+      "苹果是罕见的科技股例外，因为其生态系统构筑了强大护城河",
+      "医疗保健合资企业瞄准美国医疗体系这个巨大低效领域",
+      "警惕加密货币泡沫、看好美国在自动化时代仍将繁荣"
+    ],
+    "phrases": [
+      {"en": "A bureaucracy is sort of like a cancer", "cn": "官僚机构有点像癌症"},
+      {"en": "We really want products where people feel like kissing you", "cn": "我们真正想要的是人们愿意亲吻的产品"},
+      {"en": "Investing doesn't require advanced learning", "cn": "投资不需要高深的学问"},
+      {"en": "Through it all, America really, really moves ahead", "cn": "历经一切，美国真的在不断向前"},
+      {"en": "Long-term bonds are almost ridiculous at current rates", "cn": "当前利率下买长期债券几乎是荒谬的"},
+      {"en": "American investors are missing China", "cn": "美国投资者正在错过中国（芒格）"}
+    ]
+  },
+  "04-annual-meeting-transcripts/2019-annual-meeting.md": {
+    "summary": "2019年会议创下约3.8万人出席的纪录，重点讨论了一季度经营盈利（提醒投资者关注经营利润而非GAAP数字）、BNSF铁路的精准调度改革、以及伯克希尔为总部签下20年租约。巴菲特承认对亨氏支付的价格偏高，解释了对苹果持仓'最大问题是股价一直涨'，并预言如果价格合适将大举回购股票。他重申自己是'持证资本主义者'但承认部分监管必要，表示把毕生财富押在伯克希尔文化的延续上。",
+    "core": [
+      "创纪录出席人数，投资者对伯克希尔信心高涨",
+      "关注经营盈利而非会计利润，回购意愿强烈",
+      "承认亨氏交易价格偏高但不后悔，苹果仍是例外持仓",
+      "押注伯克希尔文化的延续，胜过任何个人继任安排"
+    ],
+    "phrases": [
+      {"en": "Don't go overboard on delayed gratification", "cn": "不要过度追求延迟满足（芒格）"},
+      {"en": "We're not in the business of explaining why we own a stock", "cn": "我们不负责解释为什么持有某只股票"},
+      {"en": "I'm a card-carrying capitalist", "cn": "我是一个持证的资本主义者"},
+      {"en": "Expand your circle of competence if you can, but don't force it", "cn": "如果可以就扩大你的能力圈，但不要勉强"},
+      {"en": "I'm betting all my wealth on the survival of Berkshire's culture", "cn": "我把全部财富押在伯克希尔文化的延续上"},
+      {"en": "We will spend a lot of money on buybacks if price is right", "cn": "如果价格合适，我们会在回购上花很多钱"}
+    ]
+  },
+  "04-annual-meeting-transcripts/2020-annual-meeting-virtual.md": {
+    "summary": "2020年会议因新冠疫情改为虚拟举行，芒格未出席，巴菲特用幻灯片做主题演讲，重申'美国奇迹'的韧性论。他回顾了美联储在3月危机中果断行动救市的功劳，并坦承4月卖出约60亿美元证券——主要是此前买入的四大航空公司股票，因为疫情永久性改变了航空业经济。他强调伯克希尔持有1240亿美元现金并非多余，而是'永远不想依赖陌生人的善意'的审慎准备。",
+    "core": [
+      "疫情冲击空前，但美国经济的基本面和制度韧性不变",
+      "美联储3月的救市行动不可或缺，伯克希尔向其致谢",
+      "公开承认航空股投资判断失误并在4月卖出，绝不掩饰错误",
+      "巨额现金储备是防御性准备，伯克希尔永远要为最坏情况做打算"
+    ],
+    "phrases": [
+      {"en": "The American miracle, the American magic has always prevailed", "cn": "美国奇迹、美国魔力始终会战胜困难"},
+      {"en": "Fear is the most contagious disease you can imagine", "cn": "恐惧是你能想象到的最具传染性的疾病"},
+      {"en": "We never want to be dependent on the kindness of strangers", "cn": "我们永远不想依赖陌生人的善意"},
+      {"en": "I don't envy anybody the job of being CEO of an airline", "cn": "我不羡慕任何航空公司CEO的工作"},
+      {"en": "This is quite an experiment", "cn": "这确实是一场前所未有的实验"},
+      {"en": "If you could pick one time and one place to be born, you would pick today, and you would pick America", "cn": "如果能选出生的时间和地点，你会选今天，选美国"}
+    ]
+  },
+  "05-op-eds-articles/A-Letter-to-the-Editor-Real-Estate-Acquisitions-1962.md": {
+    "summary": "1962年巴菲特致信《华尔街日报》编辑，揭露上市房地产公司用售后回租等'高级会计技巧'虚增经营收入的做法。他以Kratter公司为例说明，融资性租赁收入被当作永久性房地产收入来资本化估值，严重误导投资者。他认为此类交易类似购买短命油井的权益，忽视摊销就是欺诈，呼吁媒体持续监督这类'庞氏'操作。",
+    "core": [
+      "上市房地产公司用回租等会计手段把融资收入伪装成经营收入",
+      "忽视摊销和折旧来美化盈利是欺诈性的",
+      "媒体应持续揭露这类操作以保护公众利益",
+      "早期警示：表面收入的质量远比数字重要"
+    ],
+    "phrases": [
+      {"en": "certain known instances which literally shout for disclosure", "cn": "某些已知案例简直在呼吁披露"},
+      {"en": "the dubious quality of the income", "cn": "收入的可疑质量"},
+      {"en": "trading upon the lower level of intelligence in Wall Street", "cn": "利用华尔街智力水平较低的一端"},
+      {"en": "To ignore the concept of amortization or depreciation is dubious, if not fraudulent", "cn": "忽视摊销或折旧概念是可疑的，甚至是欺诈"},
+      {"en": "advanced accounting techniques", "cn": "高级会计手法（讽刺用法）"},
+      {"en": "a chain letter scheme or a Ponzi operation", "cn": "传销骗局或庞氏骗局"}
+    ]
+  },
+  "05-op-eds-articles/Americas-Growing-Trade-Deficit-2003.md": {
+    "summary": "巴菲特2003年撰文警告美国贸易逆差正在以惊人速度'从脚下出卖国家'，外国人对美净持有已达2.5万亿美元，等于负复利。他用'挥霍岛'与'节俭岛'的寓言说明逆差如何导致代际不公，并提出'进口证书'（Import Certificates）方案——出口商凭出口获得可转让凭证，进口商须购买凭证才能进口，以此平衡贸易。他还指出外国人无法抛售美元，因为贸易逆差不断向他们输送美元。",
+    "core": [
+      "贸易逆差正在持续转移美国净财富，情况比多数人意识到的严重",
+      "美国作为最大债务国享有特殊地位，但信用额度不是无限的",
+      "提出用进口证书（相当于另一种关税）平衡贸易的方案",
+      "美元温和贬值无法解决问题，必须采取实质行动"
+    ],
+    "phrases": [
+      {"en": "selling the nation out from under us", "cn": "从脚下出卖国家"},
+      {"en": "crying wolf", "cn": "喊狼来了（指过度悲观的预言家）"},
+      {"en": "we have entered the world of negative compounding", "cn": "我们已经进入负复利的世界"},
+      {"en": "Theft by stealth is preferred to theft by force", "cn": "偷盗得悄无声息总比明目张胆强"},
+      {"en": "wishful thinking—and its usual companion, thumb sucking—is not among them", "cn": "一厢情愿和它的老搭档——吮吸拇指——都不在解决方案之列"},
+      {"en": "comparative advantage", "cn": "比较优势（经济学概念）"}
+    ]
+  },
+  "05-op-eds-articles/Billionaire-Shares-2007.md": {
+    "summary": "这篇访谈式文章汇总了巴菲特关于领导力、投资纪律和个人成长的多条名言。他批评企业高管把股东当'冤大头'而非伙伴，谴责高管在股东巨亏时自己却套现离场的行为。他强调清单不能替代思考、耐心等待机会、把所有身家押在伯克希尔，并引用凯恩斯的话说明集中投资于真正了解的企业、谨防过度分散的风险。他认为能力圈的边界比面积更重要。",
+    "core": [
+      "企业高管应把股东视为伙伴而非冤大头",
+      "清单不能替代思考，犯错是学习的必要代价",
+      "耐心和不过度交易是投资成功的关键",
+      "能力圈的边界清晰比面积大更重要"
+    ],
+    "phrases": [
+      {"en": "A checklist is no substitute for thinking", "cn": "清单不能替代思考"},
+      {"en": "shareholders as patsies, not partners", "cn": "把股东当冤大头，而不是伙伴"},
+      {"en": "rich spending junkies", "cn": "挥金如土的消费者（讽刺现状）"},
+      {"en": "how realistically they define what they don't know", "cn": "如何现实地界定自己不知道什么"},
+      {"en": "how well you've defined the perimeter", "cn": "你把能力圈边界界定得有多清楚"},
+      {"en": "fairly large sums into enterprises which one thinks one knows something about", "cn": "把可观的资金投入自己认为真正了解的企业"}
+    ]
+  },
+  "05-op-eds-articles/Buy-American-I-Am-2008.md": {
+    "summary": "2008年10月金融危机最深时，巴菲特在《纽约时报》发文宣布他正在个人账户中买入美国股票，此前账户里只有国债。他给出经典规则'别人贪婪时我恐惧，别人恐惧时我贪婪'，并指出市场在经济好转之前就会先上涨——如果等'知更鸟'归来，春天已经过去。他列举大萧条和二战时期市场见底早于经济见底的历史，认为坏消息是投资者最好的朋友，让你能以折扣价买入美国未来的一部分。",
+    "core": [
+      "危机时刻勇敢买入优质美国企业，自己的钱已经放进市场",
+      "市场见底总是先于经济见底，等待确认会错失机会",
+      "持有现金等于押注自己能择时，长期必然跑输股票",
+      "长期看美国经济将克服一切困难，股票必胜现金"
+    ],
+    "phrases": [
+      {"en": "Be fearful when others are greedy, and be greedy when others are fearful", "cn": "别人贪婪时要恐惧，别人恐惧时要贪婪"},
+      {"en": "if you wait for the robins, spring will be over", "cn": "如果你等知更鸟回来，春天就过去了"},
+      {"en": "bad news is an investor's best friend", "cn": "坏消息是投资者最好的朋友"},
+      {"en": "a slice of America's future at a marked-down price", "cn": "以折扣价买入美国未来的一小块"},
+      {"en": "Put your mouth where your money was", "cn": "把你的嘴放到你的钱所在的地方（用行动证明观点）"},
+      {"en": "I skate to where the puck is going to be, not to where it has been", "cn": "我滑向冰球将要到达的位置，而不是它已经到达的位置（格雷茨基）"}
+    ]
+  },
+  "05-op-eds-articles/Early-Fears-about-Index-Futures-1987.md": {
+    "summary": "1982年巴菲特致信美国众议院委员会，反对推出股票指数期货合约。这封信在1987年股灾后被重新发表以证明其先见之明。他论证期货交易中至少95%的活动是纯粹赌博，赌徒用小额保证金撬动大额头寸，如同赌场收取'入场费'，构成'负和游戏'；而普通股票投资是'正和游戏'。他担心投机活动会让公众对资本市场产生坏印象，并指出经纪人只关注当月佣金收入而非客户长期利益。",
+    "core": [
+      "指数期货本质上是赌场式赌博，95%以上是投机",
+      "期货是负和游戏，股票投资才是正和游戏",
+      "低保证金撬动大头寸会重演1929年式投机灾难",
+      "经纪人逐利本性使其鼓励过度交易，损害资本市场长远健康"
+    ],
+    "phrases": [
+      {"en": "a very maximum of 50% of the futures transactions can be entered into with the expectancy of risk reduction", "cn": "期货交易中最多只有50%能起到降低风险的作用"},
+      {"en": "the casino gets paid a toll each time", "cn": "赌场每进行一笔交易都要收过路费"},
+      {"en": "a negative sum game", "cn": "负和游戏"},
+      {"en": "a very substantial positive sum game", "cn": "一个相当可观的正和游戏"},
+      {"en": "strictly gambling in nature", "cn": "本质上纯粹是赌博"},
+      {"en": "leveraged market wagers", "cn": "杠杆化的市场赌注"},
+      {"en": "intelligent commitment of investment capital", "cn": "明智地投入投资资本"}
+    ]
+  },
+  "05-op-eds-articles/How-Inflation-Swindles-the-Equity-Investor-1977.md": {
+    "summary": "1977年巴菲特在《福布斯》撰文，提出股票在经济实质上与债券相似：公司净资产收益率长期稳定在12%左右，可视为'股票息票'。他指出股票与债券的关键差异在于股票永续存续、息票部分留存再投资，过去几十年这曾是巨大的优势（'三重红利'），但当通胀抬高利率、估值回落后，12%的权益回报已不再有吸引力。他系统分析了提高股东回报的五种途径，认为通胀下多数路径都走不通。",
+    "core": [
+      "股票实质上类似永续债券，净资产收益率长期稳定在12%",
+      "过去股市的'三重红利'来自高回报、再投资特权和估值重估",
+      "通胀环境下提高公司净资产收益率的五种途径大多行不通",
+      "投资者应以收益率而非故事来评估股票"
+    ],
+    "phrases": [
+      {"en": "the return on capital hasn't risen with inflation", "cn": "资本回报率没有随着通胀上升"},
+      {"en": "a maturity date of infinity", "cn": "到期日是无穷大（形容股票永续）"},
+      {"en": "a triple dip", "cn": "三重红利（连续享受的三重好处）"},
+      {"en": "hocked to its eyeballs", "cn": "抵押到眼球（形容负债累累）"},
+      {"en": "frictional costs", "cn": "摩擦成本（交易费用、佣金等）"},
+      {"en": "there is simply no other way to increase returns on common equity", "cn": "提高普通股回报根本没有其他办法"}
+    ]
+  },
+  "05-op-eds-articles/Mr-Buffett-on-the-Stock-Market-1999.md": {
+    "summary": "1999年互联网泡沫顶峰，巴菲特在《财富》杂志发文警告投资者对股票回报预期过高。他用两个17年期的数据对比说明利率和盈利是估值的核心变量：1982-1999年道指大涨19倍/年，而此前17年几乎零增长。他估算投资者每年支付1300亿美元'摩擦成本'，并指出汽车和航空业这些'改变世界'的行业几乎没给投资者带来回报——关键是企业的竞争优势及其持久性，而非行业影响力。他认为未来17年股票年回报最可能只有6%。",
+    "core": [
+      "投资者对未来股票回报的预期远超现实",
+      "利率和企业盈利才是决定估值的根本变量",
+      "投资者每年支付1300亿美元摩擦成本，严重侵蚀回报",
+      "行业影响力不等于投资回报，要看企业的持久竞争优势（护城河）"
+    ],
+    "phrases": [
+      {"en": "Sooner or later, though, value counts", "cn": "不过，价值迟早会显现"},
+      {"en": "laying out money now to get more money back in the future", "cn": "现在投入资金，以便未来拿回更多的钱"},
+      {"en": "interest rates act on financial valuations the way gravity acts on matter", "cn": "利率对金融估值的作用如同重力对物质的作用"},
+      {"en": "the I-can't-miss-the-party factor", "cn": "怕错过派对心理（FOMO）"},
+      {"en": "looking into the rear-view mirror instead of through the windshield", "cn": "盯着后视镜而不是透过挡风玻璃看路"},
+      {"en": "wide, sustainable moats", "cn": "宽阔且可持续的护城河"},
+      {"en": "the durability of that advantage", "cn": "这种优势的持久性"},
+      {"en": "slim pickings", "cn": "所得寥寥"}
+    ]
+  }
+}

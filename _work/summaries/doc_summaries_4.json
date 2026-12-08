@@ -1,0 +1,378 @@
+{
+  "02-berkshire-shareholder-letters/2019_Letter_20200222.md": {
+    "summary": "2019年信重点讨论了GAAP新规要求把股票未实现盈亏计入利润这件事：巴菲特和芒格强烈反对，主张只看经营利润。信中回顾了1924年Edgar Smith《股票作为长期投资》一书如何发现留存收益复利的力量，并用前十大重仓股说明被投公司留存收益对伯克希尔的巨大价值。收购部分把并购比作婚姻，提醒读者买方往往要面对意外。",
+    "core": [
+      "GAAP强制计入未实现盈亏导致利润表失真，应只关注经营利润，忽略投资盈亏的短期波动",
+      "留存收益加复利是伟大企业积累财富的核心机制，被投公司留存的收益最终会转化为伯克希尔的资本收益",
+      "收购要挑三件事：回报率高、管理层诚实能干、价格合理；并购如同婚姻，买方常遭遇意外",
+      "优先把留存资金再投资于现有优秀企业，其次才考虑新收购"
+    ],
+    "phrases": [
+      {"en": "These studies are the record of a failure – the failure of facts to sustain a preconceived theory.", "cn": "这些研究是一次失败的记录——事实未能支撑先入为主的理论。"},
+      {"en": "an element of compound interest operating in favour of a sound industrial investment", "cn": "对一项稳健的实业投资有利的复利因素"},
+      {"en": "Reinvestment in productive operational assets will forever remain our top priority.", "cn": "对生产性运营资产的再投资将永远是我们的首要任务。"},
+      {"en": "a fickle stock market serves up opportunities", "cn": "变幻无常的股市提供（买入）机会"},
+      {"en": "acquisitions are similar to marriage: They start, of course, with a joyful wedding – but then reality tends to diverge from pre-nuptial expectations", "cn": "收购类似婚姻：当然以快乐的婚礼开场，但现实往往偏离婚前的期待"},
+      {"en": "it's usually the buyer who encounters unpleasant surprises", "cn": "通常是买方会遭遇令人不快的意外"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/2020_Letter_20210227.md": {
+    "summary": "2020年信坦率承认没有完成大收购、经营利润下降9%，并把11亿美元的资产减记归咎于2016年对Precision Castparts过高的估价——一句“我对价格判断错了”。信中重申伯克希尔与传统集团公司的不同：不追求控制权，宁可持有部分优秀企业的股权。最后介绍了四大支柱：保险、苹果、BNSF铁路和BHE能源，并解释了2020年246.5亿美元回购B股的逻辑。",
+    "core": [
+      "承认自己2016年收购Precision Castparts时付价过高是估值错误，坦诚面对失误",
+      "伯克希尔不惧于承认公司规模已大到难以像过去那样获得惊人业绩增长",
+      "持有非控股股权的优秀企业往往比苦苦经营一家平庸企业更有利可图、更轻松",
+      "回购B股只在价格有利时进行，价格越低买入越多，且留有充足资金应对不时之需",
+      "十年期美债收益率仅0.93%，债券投资者前景黯淡，伯克希尔的股票型保险浮存金策略占优"
+    ],
+    "phrases": [
+      {"en": "that ugly $11 billion write-down – is almost entirely the quantification of a mistake I made in 2016", "cn": "那笔难看的110亿美元减记，几乎完全是对我2016年所犯错误的量化"},
+      {"en": "I was wrong, however, in judging the average amount of future earnings", "cn": "然而我在判断未来平均盈利水平时错了"},
+      {"en": "owning a non-controlling portion of a wonderful business is more profitable, more enjoyable and far less work than struggling with 100% of a marginal enterprise", "cn": "拥有一家优秀企业的非控股股份，比苦苦经营一家平庸企业更有利、更愉快、也省事得多"},
+      {"en": "the funds we retain", "cn": "我们留存的资金"},
+      {"en": "It's said that hard work never killed anyone, but I say why take the chance?", "cn": "据说辛勤工作从不死人，但我说何必冒险呢？"},
+      {"en": "we made those purchases because we believed they would both enhance the intrinsic value per share for continuing shareholders", "cn": "我们之所以回购，是相信这既能提升继续持有股东的每股内在价值"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/2021_Letter_20220226.md": {
+    "summary": "2021年信以“我们不是什么、拥有什么”为主线：伯克希尔是美国最大的非保险基础设施持有者，缴纳巨额企业所得税，并拥有全球最大的保险浮存金。信中特别解释了保险浮存金“负成本”的意义，列出了苹果、美国运通、穆迪等十五大股票持仓，并解释了为何持有1440亿美元现金却仍以股票为主——那是找不到够好的标的，并承诺永远保留300亿美元以上现金。",
+    "core": [
+      "“我们不是选股者，我们是选企业者”——买股票看的是长期企业前景而非择时交易",
+      "保险浮存金是不用付息的他人资金，规模已达1470亿美元且粘性强，对长期投资极有利",
+      "伯克希尔拥有美国最大的民用基础设施资产组合，并为政府贡献了数十亿税收",
+      "大量现金并非热爱现金，而是找不到够好又够便宜的投资机会",
+      "分享利润的方式是回购股票：回购减少股本，等于免费增加每个股东的权益"
+    ],
+    "phrases": [
+      {"en": "we are not stock-pickers; we are business-pickers", "cn": "我们不是选股者；我们是选企业者"},
+      {"en": "we own stocks based upon our expectations about their long-term business performance", "cn": "我们持有股票是基于对其长期经营业绩的预期"},
+      {"en": "I gave at the office", "cn": "我在公司就捐了（我纳的税）"},
+      {"en": "float is very sticky", "cn": "浮存金非常稳定（粘性大）"},
+      {"en": "we've never wanted to leverage up", "cn": "我们从不想加杠杆"},
+      {"en": "Never bet against America", "cn": "永远不要与美国作对赌"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/2022_Letter_20230225.md": {
+    "summary": "2022年信以伯克希尔股东“一旦储蓄、永远储蓄”的慷慨为背景，指出公司创造的财富最终大多流向慈善。信中解释了GAAP利润每季度剧烈波动的原因，主张看经营利润；用可口可乐和美国运通两笔90年代初的投资说明“杂草枯萎、鲜花盛开”的复利威力；并分享了芒格关于耐心、长注意力和写讣告的智慧。",
+    "core": [
+      "创造性破坏（creative destruction）是资本主义的两面：淘汰者如潮水般退场，优胜者持续增长",
+      "复利的秘密在于让少数赢家充分生长：可口可乐和美国运通的股息几十年翻了数倍",
+      "GAAP利润数字每季度都在误导投资者，经营利润才是伯克希尔真正的业绩",
+      "价值增值型回购让所有股东受益，乱花钱的回购则让卖出者获利、继续持有者受损",
+      "伯克希尔拥有前所未有的美国经济敞口，未来CEO必须是首席风险官且用自有资金持股"
+    ],
+    "phrases": [
+      {"en": "once-a-saver, always-a-saver", "cn": "一旦成为储蓄者，就永远是储蓄者"},
+      {"en": "Schumpeter called this phenomenon “creative destruction.”", "cn": "熊彼特把这一现象称为“创造性破坏”。"},
+      {"en": "The weeds wither away in significance as the flowers bloom.", "cn": "随着鲜花盛开，杂草在重要性上逐渐枯萎。"},
+      {"en": "we are not stock-pickers; we are business-pickers", "cn": "我们不是选股者；我们是选企业者"},
+      {"en": "the world is full of foolish gamblers, and they will not do as well as the patient investor", "cn": "世界上充满愚蠢的赌徒，他们不会像有耐心的投资者那样做得好"},
+      {"en": "write your desired obituary – and then behave accordingly", "cn": "先写下你希望的讣告——然后按此行事"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/2023_Letter_20240224.md": {
+    "summary": "2023年信以假想的股东“Bertie”为叙事线索：她不懂会计术语、不信专家预测，但能判断谁可信、谁在兜售。信中直接批评GAAP净利润数字在2021-2023年在900亿、-230亿、960亿美元之间跳动，毫无参考价值；同时坦承伯克希尔体量已大到无法再创造惊人增长，未来只能略好于平均并大幅降低永久损失风险。",
+    "core": [
+      "GAAP强制要求计入每日数十亿美元的股市波动，使“净利润”数字严重误导，应以经营利润为准",
+      "伯克希尔拥有全美最大净资产（5610亿美元），规模使得快速增长已不可能",
+      "真正稀缺的是“能以高回报再投资的企业”和“诚实能干的管理层”，而后者更难判断——宁可不与骗子做交易",
+      "市场的赌场化倾向为伯克希尔提供偶发的大规模机会，但前提是永不冒永久损失资本的风险",
+      "伯克希尔为极端悲观情景储备远超常规的现金，已建成“永续经营”的堡垒"
+    ],
+    "phrases": [
+      {"en": "this worse-than-useless “net income” figure", "cn": "这个比无用还糟的“净利润”数字"},
+      {"en": "pundits should always be ignored", "cn": "专家/评论员的预测总是应该被忽视"},
+      {"en": "finding gold and then handing a map to the neighbors showing its location", "cn": "找到金子却把藏宝图递给邻居"},
+      {"en": "markets now exhibit far more casino-like behavior than they did when I was young", "cn": "如今的市场比我年轻时表现出更多的赌场式行为"},
+      {"en": "Never deal with a rascal under the expectation that you can prevent him from cheating you.", "cn": "不要指望能防止无赖行骗却仍与其做生意。"},
+      {"en": "Never risk permanent loss of capital.", "cn": "永不冒永久损失资本的风险。"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/2024_Letter(1)_20241125.md": {
+    "summary": "这是一份新闻稿而非年度报告：巴菲特宣布再捐1600股A股（折合240万股B股）给四个家族基金会，使其持股较2006年承诺时减少56.6%。他解释了苏珊（Susie）遗嘱中“给孩子足够做任何事、但不足以什么都不做”的财富观，以及要求基金会重大决策须三子女一致同意的“unanimous decision”安排，并建议所有父母在签遗嘱前让成年子女先读一遍。",
+    "core": [
+      "巨富家长应留给子女“足够做任何事、但不足以什么都不做”的财富，反对王朝式财富",
+      "基金会重大事务要求子女一致同意，以阻挡各类索取者",
+      "父母应在签署遗嘱前让子女阅读并理解，避免身后引发家庭矛盾",
+      "巴菲特相信儿子女儿的判断胜过“死人的手”（dead hand）来分配巨额财富"
+    ],
+    "phrases": [
+      {"en": "enough so they can do anything but not enough that they can do nothing", "cn": "足够他们做任何事，但不足以让他们什么都不用做"},
+      {"en": "have them read your will before you sign it", "cn": "在签署遗嘱之前让子女先读一遍"},
+      {"en": "Father time always wins", "cn": "时间老人总是会赢（指死亡）"},
+      {"en": "better made by three live and well-directed brains than by a dead hand", "cn": "由三个活着的、头脑清醒的决策者来做，比由死人的手来做更好"},
+      {"en": "targets of opportunity", "cn": "被觊觎的机会目标（指巨额捐赠请求）"},
+      {"en": "do not believe in dynastic wealth", "cn": "不相信王朝式财富"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/2024_Letter(2)_20250222.md": {
+    "summary": "这份2024年度股东信由巴菲特写给即将接班的Greg Abel，主题是“诚实报告”：承认2019-2023年间犯过16次被自己称为“错误”的投资和用人错误，警告一旦愚弄股东就会愚弄自己。信中讲述了RV制造商Forest River创始人Pete Liegl以仅10万美元年薪加10%超额奖金被伯克希尔收购的故事，并记录伯克希尔2024年缴纳268亿美元联邦所得税——历史最高单年纪录。后半部分详细讨论了财产险业务的“先收钱、后赔付”模式及其长尾风险。",
+    "core": [
+      "管理者必须坦诚承认错误；永不承认错误的公司文化最终会自欺欺人",
+      "Pete Liegl的故事说明：找对了企业和人，一个胜利决定可以带来惊人的长期回报",
+      "伯克希尔的税收纪录源于60年不分红、利润全额再投资的复利魔力",
+      "财产险是“钱先到账、赔付后结算”的特殊商业模式，长尾业务可能让公司在多年甚至数十年间报告虚假利润",
+      "巴菲特认为大部分商业天赋是天生的，名校学历不是选CEO的标准"
+    ],
+    "phrases": [
+      {"en": "praise by name, criticize by category", "cn": "点名表扬，按类别批评"},
+      {"en": "if you start fooling your shareholders, you will soon believe your own baloney and be fooling yourself as well", "cn": "如果你开始愚弄股东，你很快就会相信自己的胡扯，并且也在愚弄自己"},
+      {"en": "thumb-sucking", "cn": "吮拇指（芒格用语，指拖延纠正错误）"},
+      {"en": "nature swamping nurture", "cn": "天性压倒教养"},
+      {"en": "money-up-front, loss-payments-later", "cn": "先收钱、后赔付"},
+      {"en": "we make estimates for “surprises”", "cn": "我们为“意外情况”预留估计（准备金）"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/2025_Letter_20251110.md": {
+    "summary": "2025年感恩节前夕的告别信：95岁的巴菲特宣布将不再写年度报告和演讲，Greg Abel将接任CEO；他以幽默笔调回忆了奥马哈童年的邻居们——芒格、Lipsey、Scott、Keough——以及自己几度死里逃生的经历，并直言“运气好”远比努力重要。信的后半部分解释了加快向子女基金会转移股票的安排，并批评CEO薪酬的“棘轮效应”只制造了嫉妒而非节制。",
+    "core": [
+      "宣布交棒：Greg Abel成为继任者，巴菲特只保留少量A股并通过年度感恩节消息与股东保持联系",
+      "生活中好运至关重要：“我在出生时抽到了荒唐的长签”；同时警惕运气不会永远青睐",
+      "子女已到最佳分配财富的年龄窗口期，故加速向其基金会赠股，避免留给代托管人",
+      "CEO薪酬改革适得其反：披露制度催生了攀比和棘轮效应，而非节制",
+      "勉励读者：别纠结于过去的错误，选择好榜样并模仿，待人要记住“金科玉律”"
+    ],
+    "phrases": [
+      {"en": "I’m “going quiet.”", "cn": "我要“安静下来了”（即淡出公众视野）"},
+      {"en": "I drew a ridiculously long straw at birth", "cn": "我在出生时抽到了荒唐的一根长签（即命好）"},
+      {"en": "Father Time, to the contrary, now finds me more interesting as I age", "cn": "而时间老人现在反而觉得我越老越有意思"},
+      {"en": "Ruling from the grave does not have a great record", "cn": "死后还要发号施令的做法历史记录并不好"},
+      {"en": "Envy and greed walk hand in hand", "cn": "嫉妒与贪婪结伴而行"},
+      {"en": "The cleaning lady is as much a human being as the Chairman", "cn": "清洁女工和董事长一样是人"}
+    ]
+  },
+  "04-annual-meeting-transcripts/1994-annual-meeting.md": {
+    "summary": "1994年股东大会上，巴菲特和芒格回答了大量提问：在意衍生品与“无知加借入资金”的危险组合、重申会计处理不重要只看经济实质、盛赞接手后的萨洛蒙兄弟管理层，并详细解释了内在价值就是未来现金流的贴现值。他还谈到银行回购股票应逐案判断、警告不要听信股市舆论，并回顾了GEICO、Coca-Cola等持仓。大会气氛轻松，芒格是唯一一个没有收到反对票的董事候选人。",
+    "core": [
+      "不要依据他人对股票的看法做决策——“你无法靠天气 vane 致富”，要建立自己的判断",
+      "伯克希尔不在乎会计处理方式（合并还是购买法），只关心交易的经济实质",
+      "内在价值=未来所有现金流按合适利率贴现的现值，估不准现金流就估不出价值",
+      "衍生品的危险在于“无知与借入资金”的组合",
+      "管理层的誠信与能力是选股的关键，萨洛蒙危机后的新管理层令巴菲特放心"
+    ],
+    "phrases": [
+      {"en": "You cannot get rich with a weather vane.", "cn": "靠风向标（追随舆论）是发不了财的。"},
+      {"en": "the economic value of any asset, essentially, is the present value, the appropriate interest rate, of all the future streams of cash going in or out of the business", "cn": "任何资产的经济价值，本质上是其未来进出现金流按合适利率贴现的现值"},
+      {"en": "dangerous combination of “ignorance and borrowed money”", "cn": "“无知与借入资金”的危险组合"},
+      {"en": "we care not – at Berkshire, it absolutely makes no difference to us what accounting treatment we get on something", "cn": "在伯克希尔，我们根本不在乎某项交易采用什么会计处理"},
+      {"en": "that target which would be hellishly hard to hit", "cn": "那个业绩目标难到离谱（指萨洛蒙CEO的高额奖金门槛）"},
+      {"en": "we sort of rewrite the accounting for any business that we're looking at", "cn": "我们会在脑子里把任何考察中的企业的会计口径重写一遍"}
+    ]
+  },
+  "04-annual-meeting-transcripts/1995-annual-meeting.md": {
+    "summary": "1995年大会主题包括GEICO买入谈判、Helzbergs珠宝收购、可口可乐现金运用等。巴菲特生动阐述了“护城河与城堡”的投资框架：寻找有长期护城河、由诚实领主经营的企业，并区分“只需聪明一次”与“必须一直聪明”的生意。他还谈到浮存金的灵活性、衍生品风险，并以“每留存一美元能创造超一美元价值”为由解释了为何伯克希尔从不回购股票。",
+    "core": [
+      "投资核心是寻找被宽阔持久护城河保护的“城堡”，并确认“城堡里的领主”诚实可靠",
+      "商业优势归根结底是规模经济加低代理成本；有些行业只需聪明一次，有些（如零售）必须天天聪明",
+      "只要留存的每一美元能创造超过一美元的市场价值，宁可不回购股票",
+      "并购收费有两大难题：好公司不愿被收购、为控制权支付过高溢价",
+      "保险浮存金规模越大越灵活，但必须低成本获得才有价值"
+    ],
+    "phrases": [
+      {"en": "we're trying to find a business with a wide and long-lasting moat around it, surround – protecting a terrific economic castle with an honest lord in charge of the castle", "cn": "我们要找的是：一个被宽阔持久的护城河环绕、保护着一座极佳经济城堡、且由诚实领主镇守的企业"},
+      {"en": "You cannot coast in retailing.", "cn": "零售业不能躺平吃老本。"},
+      {"en": "if you have to choose between the two, get a terrific business", "cn": "如果两者只能选一个，选一家极好的企业"},
+      {"en": "we'll keep a dollar if we can make more than a dollar of value", "cn": "只要留存的一美元能创造超一美元的价值，我们就留着它"},
+      {"en": "derivatives: “Potential for mistakes and mischief”", "cn": "衍生品：“潜在的错误与捣乱”"},
+      {"en": "it’s hard to do things intelligent with money in this world", "cn": "在这个世界上，很难把钱用得聪明"}
+    ]
+  },
+  "04-annual-meeting-transcripts/1996-annual-meeting.md": {
+    "summary": "1996年大会的最大事件是B股发行：巴菲特逐一解答了B股定价、是否稀释A股价值、资金用途等问题，强调B股价格设计是为了“劝退”抱不切实际期望的买家。他详谈保险浮存金——“最重要的是要便宜地获得它”，并回顾了GEICO购买另一半股份时“咽了几口唾沫照付”的经历，还讨论了报纸业的衰退、内在价值估算和See's Candies是否会推出低脂产品。",
+    "core": [
+      "B股发行旨在让更多人能以合理价格拥有伯克希尔，同时防止被不切实际的预期者“骗走”",
+      "保险浮存金本身不是福音，关键在于低成本（最好零成本）且持续增长",
+      "GEICO交易价格虽高于市价但仍值得——能低价买到整家公司是极难得的机会",
+      "报纸业仍是好生意但吸引力在下降；内在价值难以精确计算",
+      "伯克希尔更看重企业整体价值而非账面价值"
+    ],
+    "phrases": [
+      {"en": "the job is to get it, get it in increasing quantities, but above all, get it cheap", "cn": "任务是获得浮存金、不断扩大数量，但最重要的是要便宜地获得它"},
+      {"en": "float, per se, is not a blessing", "cn": "浮存金本身并不是福音"},
+      {"en": "we gulped a few times and paid it", "cn": "我们咽了几口唾沫，照价付了"},
+      {"en": "we think the newspaper industry has lost another notch in its economic attractiveness", "cn": "我们认为报业的经济吸引力又下降了一档"},
+      {"en": "we're not in any hurry to retire", "cn": "我们并不急于退休"},
+      {"en": "discouraging buyers with unreasonable expectations", "cn": "劝退抱有不切实际期望的买家"}
+    ]
+  },
+  "04-annual-meeting-transcripts/1997-annual-meeting.md": {
+    "summary": "1997年大会上，巴菲特评估当时7000点的道指：“看起来很高，但没有看上去那么高”——只要美国企业ROE维持高位且利率不升就能成立，但泡沫随时可能形成。芒格和他讨论了为何不买英特尔、微软等科技股，赞美可口可乐回购股票的做法，并以“好的管理团队+好生意”的标准筛选，并谈到大学录取、选配偶等生活哲学。",
+    "core": [
+      "市场估值取决于企业ROE和利率的假设；高估值不等于一定会崩盘，但泡沫会随时形成",
+      "伯克希尔永远看好“不可或缺”的消费品公司（可口可乐、吉列、美国运通）",
+      "优秀企业回购自己的股票通常对股东有利，伯克希尔自己乐见其成",
+      "不要把整个身家押在单一公司上；多元持有才是稳妥之道",
+      "选配偶等人生重大决定要看对方是否诚实正直，Munger有独到见解"
+    ],
+    "phrases": [
+      {"en": "the market looks high, it is high, but it’s not as high as it looks", "cn": "市场看起来高，是高，但没有看上去那么高"},
+      {"en": "people get captivated simply by the notion of rising prices without going back to the underlying rationale", "cn": "人们会仅仅被价格上涨的表象迷住，而不再回到背后的基本逻辑"},
+      {"en": "we generally like the policy of companies that have really wonderful businesses repurchasing their shares", "cn": "我们通常喜欢那些拥有极好生意的公司回购自家股票"},
+      {"en": "we don't know how to value Intel and Microsoft", "cn": "我们不知道如何给英特尔和微软估值"},
+      {"en": "it would be a very valid criticism if…", "cn": "如果……，那将是一个非常合理的批评"},
+      {"en": "when Berkshire is cheap, other things are usually cheaper", "cn": "当伯克希尔便宜时，其他东西通常更便宜"}
+    ]
+  },
+  "04-annual-meeting-transcripts/1998-annual-meeting.md": {
+    "summary": "1998年大会在互联网泡沫高峰召开。巴菲特重申“永远不会买科技股，因为我不够聪明”，并承认自己“错过了回购伯克希尔股票的船”；他解释内在价值“说起来容易做起来不可能”，因伯克希尔没有天然的资金投放出口。芒格提出“多元模型”思维法，并坦言对可口可乐vs百事可乐的争论各持己见；巴菲特还讨论了为何不分拆股票、对Y2K问题的乐观，以及为何买入白银。",
+    "core": [
+      "只在自己的能力圈内挥棒：科技股不是巴菲特和芒格能理解的领域，宁可放弃巨大收益换取确定性",
+      "内在价值=未来现金流的现值，但伯克希尔的现金没有天然去处，这使估值更困难",
+      "承认过去没有回购自家股票是失误，但过去买GEICO等投资回报同样丰厚",
+      "芒格的多元模型：用多个模型检验现实，避免单一锤子看什么都像钉子",
+      "选股标准包括：管理层热爱生意胜过热爱钱、商业有持久护城河"
+    ],
+    "phrases": [
+      {"en": "that is a seven or eight foot bar that I can’t clear", "cn": "那是一道七八英尺高的栏，我跨不过去（比喻科技股超出能力圈）"},
+      {"en": "It’s much better for us to swing at the easy pitches.", "cn": "对我们来说，更好的做法是只挥容易打到的球。"},
+      {"en": "it’s easy to say and impossible to figure", "cn": "说起来容易，算出来不可能"},
+      {"en": "multiple models is the game", "cn": "多元模型才是正道"},
+      {"en": "we’ve “missed the boat” on share buybacks", "cn": "我们在回购自家股票上“错过了船”"},
+      {"en": "looking for owners who love their business more than money", "cn": "寻找热爱生意胜过热爱金钱的所有者"}
+    ]
+  },
+  "04-annual-meeting-transcripts/1999-annual-meeting.md": {
+    "summary": "1999年大会在互联网泡沫顶峰举行，话题高度集中：LTCM崩盘暴露衍生品风险、伯克希尔曾试图收购LTCM失败、为什么1969年解散合伙基金、以及“宁可放弃巨大收益也要确定性”的科技股回避哲学。巴菲特还讨论了Gen Re并购的协同效应尚需数年体现、浮存金成本、以及从不预测股市的态度。",
+    "core": [
+      "LTCM的教训：最聪明、经验最丰富的人加上高杠杆，照样会破产——“你只需要富一次”",
+      "伯克希尔宁愿放弃科技股可能带来的巨额收益，换取对可口可乐这类生意的确定性",
+      "衍生品放大了系统性风险，缺乏清算机制，未来还会有类似崩盘",
+      "伯克希尔成功的秘诀之一是低成本快速增长浮存金",
+      "1969年解散合伙基金是因为找不到足够吸引人的投资机会"
+    ],
+    "phrases": [
+      {"en": "You Only Have to Get Rich Once", "cn": "你只需要富一次"},
+      {"en": "it’s like playing Russian roulette", "cn": "这就像玩俄罗斯轮盘赌"},
+      {"en": "we are perfectly willing to trade away a big payoff for a certain payoff", "cn": "我们完全愿意用可能的巨额收益去换取确定的收益"},
+      {"en": "operating within what I call your “circle of competence”", "cn": "在自己称之为“能力圈”的范围内行事"},
+      {"en": "there’s way too much risk in all these trillions of notational value sloshing around the world", "cn": "在世界上流动的数万亿美元名义价值衍生品中风险太大了"},
+      {"en": "spotting a great industry doesn’t guarantee you’ll make money", "cn": "看准一个伟大行业并不保证你能赚钱"}
+    ]
+  },
+  "04-annual-meeting-transcripts/2000-annual-meeting.md": {
+    "summary": "2000年大会正值互联网泡沫破裂前夕。巴菲特把互联网投机比作“连锁信”和内布拉斯加农田泡沫：财富只是转移而非创造，估值终将回归。芒格名言“把葡萄干和狗屎混在一起还是狗屎”被广泛引用。巴菲特还讨论了保险业的周期性、CEO薪酬乱象、为何不买科技股、伯克希尔不会分红的政策，以及GEICO在互联网时代的机遇。",
+    "core": [
+      "投机泡沫创造的是财富转移而非财富创造；估值最终会被企业实际现金流决定，只是需要时间",
+      "互联网是“人们把他人希望货币化”的工具，真正创造价值的企业寥寥无几",
+      "市场会产生各种疯狂现象，但长期会被纠正；关键是别被短期疯狂带偏",
+      "伯克希尔永远不会有常规的分红政策，全部利润再投资",
+      "CEO薪酬与股票价格挂钩等于给管理层发“彩票”，助长过度自信"
+    ],
+    "phrases": [
+      {"en": "if you mix raisins with turds, they’re still turds", "cn": "把葡萄干和狗屎混在一起，结果还是狗屎"},
+      {"en": "the wild things create their own truth for a while", "cn": "疯狂的事物会在一段时间内自成其真"},
+      {"en": "a huge trap for the public", "cn": "对公众而言是一个巨大的陷阱"},
+      {"en": "we’ll “never have a conventional dividend policy”", "cn": "我们“永远不会有常规的分红政策”"},
+      {"en": "we never sell a business and rarely sell a stock", "cn": "我们从不卖企业，很少卖股票"},
+      {"en": "compensation based on stock price is a “lottery ticket”", "cn": "与股价挂钩的薪酬就是一张“彩票”"}
+    ]
+  },
+  "04-annual-meeting-transcripts/2001-annual-meeting.md": {
+    "summary": "2001年“9·11”后首次大会，话题涵盖反恐、衍生品风险、互联网泡沫破灭后的反思。巴菲特称互联网“让人们把他人希望货币化”，指出Webvan式的送货上门生意早在他祖父的杂货店时代就验证过行不通；他承认伯克希尔对衍生品业务“没有完全理解”，但有Mark Byrne把关。大会还讨论了GEICO、养老金投资回报预期不切实际、衍生品如何成为“潜在炸药”等。",
+    "core": [
+      "互联网泡沫本质是让发起者把公众的贪婪和梦想变现，真正创造价值的企业很少",
+      "伯克希尔在衍生品领域承认自己“不完全懂”，但通过信任且聪明的负责人来控制风险",
+      "衍生品交易对手双方同时记账盈利的会计惯例为“捣乱”提供了空间",
+      "养老金基金对投资回报的预期普遍不切实际",
+      "建议年轻人：投资自己，别背信用卡债"
+    ],
+    "phrases": [
+      {"en": "the internet … was a chance for people to monetize the hopes of others", "cn": "互联网……是让人们把他人希望货币化的机会"},
+      {"en": "very few have been turned into wealth by actually producing cash results over time", "cn": "真正靠长期现金流创造财富的企业寥寥无几"},
+      {"en": "a fair criticism to say that neither Charlie nor I know fully … what goes on in the derivatives business", "cn": "说查理和我并不完全了解衍生品业务的运作，这是一个公允的批评"},
+      {"en": "we regard that area as potentially being dynamite", "cn": "我们认为那个领域有可能成为炸药"},
+      {"en": "satisfied sellers are a “recruiting force”", "cn": "满意的卖家是最好的“招募力量”"},
+      {"en": "invest in yourself", "cn": "投资你自己"}
+    ]
+  },
+  "04-annual-meeting-transcripts/2002-annual-meeting.md": {
+    "summary": "2002年大会在“9·11”后第二年举行，议题包括9·11对保险业承保的影响、GEICO增长恢复、石棉负债、Darwin式的防自欺反馈机制、Black-Scholes期权定价模型的局限，以及 Dexter Shoe收购是个错误的坦白。巴菲特强调“投机不是投资”、警惕确认偏误，并指出财报操纵如“大胆的想象性会计”是资本主义之耻。",
+    "core": [
+      "防止自欺的最好办法是与不顺从的聪明伙伴（如芒格）互相质疑，并建立反馈机制",
+      "投机与投资的区别：投机是赌价格，投资是买入确定的价值；泡沫何时破裂无法预测",
+      "Black-Scholes模型不能盲目照搬，伯克希尔对期权定价加入自己的判断",
+      "EBITDA等“调整后”利润指标是误导性的，会计操纵不需要才华只需要欺骗的欲望",
+      "承认Dexter Shoe收购是错误，GEICO等少数赢家足以弥补大量错误"
+    ],
+    "phrases": [
+      {"en": "the human mind … is best at interpreting all new information so that their prior conclusions remain intact", "cn": "人脑最擅长的事，就是把所有新信息解读成能维持自己先前结论的样子"},
+      {"en": "you’re not going to get a lot of contrary thinking", "cn": "你不会得到多少相反的意见"},
+      {"en": "Warning: Speculating is not investing.", "cn": "警告：投机不是投资。"},
+      {"en": "we don’t accept, blindly, option values as determined by the calculations of people who win Nobel Prizes", "cn": "我们不会盲目接受诺贝尔奖得主计算出的期权价值"},
+      {"en": "it requires no talent to manipulate numbers", "cn": "操纵数字不需要才华"},
+      {"en": "your head screwed on right in the first place", "cn": "首先你的头脑就要装对了"}
+    ]
+  },
+  "04-annual-meeting-transcripts/2003-annual-meeting.md": {
+    "summary": "2003年大会在经济复苏初期，巴菲特回顾了从“雪茄头”折价股到优质公司的投资风格转变，强调“好生意合理价”胜过“平庸生意极低价”。他详谈McLane、Clayton Homes等收购，批评Black-Scholes模型“疯狂”，主张只看长期并等待“好球”（fat pitch）。还讨论了通用再保险、好感度减值、以及为何不给自己提业绩费。",
+    "core": [
+      "投资风格从格雷厄姆的定量“雪茄头”转向芒格强调的定性分析：买优秀企业在公道价格",
+      "信息来源以公开文件为主：年报、10-K、10-Q，管理层的说法不如报表可靠",
+      "竞争优势一旦丧失很难夺回（如帕卡汽车），所以宁可买有持久优势的企业",
+      "看长期而非短期预测；不打“坏球”，只等“肥球”",
+      "好感度减值等会计操作不能用来解决经营问题"
+    ],
+    "phrases": [
+      {"en": "it makes more sense … to buy a wonderful business at a fair price, than a fair business at a wonderful price", "cn": "在合理价格买一家优秀企业，胜过在极低价格买一家平庸企业"},
+      {"en": "we don't give a hoot about anybody's projections", "cn": "我们根本不在乎任何人的预测"},
+      {"en": "the Black-Scholes option pricing model is “insane”", "cn": "布莱克-斯科尔斯期权定价模型是“疯狂的”"},
+      {"en": "read everything, ignore management, wait for “fat pitch”", "cn": "读一切、忽略管理层、等待“好球”"},
+      {"en": "we try to look “a long way into the future”", "cn": "我们尽量往很远的未来看"},
+      {"en": "we “deplore solving operating problems by accounting maneuvers”", "cn": "我们“谴责用会计手段解决经营问题”"}
+    ]
+  },
+  "04-annual-meeting-transcripts/2004-annual-meeting.md": {
+    "summary": "2004年大会上，巴菲特警告衍生品会带来“大问题”，以Freddie Mac在众多分析师和高管监督下仍错报60亿美元盈利为例；他批评对冲基金和私人股权的高额费用是“华尔街的时尚”，认为投资者总体会失望。还讨论了伯克希尔250亿美元Walmart投资失误、杠杆是投资者最大危险、资产配置模型是“纯粹的胡说”，以及为何永远不分拆伯克希尔股票。",
+    "core": [
+      "衍生品交易常双方同时记账盈利，极易滋生“捣乱”，规模巨大且不断膨胀",
+      "对冲基金是收取高额费用的时尚，投资者总体不会获得好结果；多层收费尤其可耻",
+      "杠杆是投资者最大的危险：它会让你在该坚持时被迫离场",
+      "资产配置模型是“纯粹的胡说”；简单原则和常识比复杂模型更可靠",
+      "承认Walmart投资是250亿美元级别的错误"
+    ],
+    "phrases": [
+      {"en": "A lot of mischief can happen with derivatives.", "cn": "衍生品能闹出大乱子。"},
+      {"en": "Wall Street will sell what it can sell", "cn": "华尔街会卖它能卖出去的东西（即追逐时尚）"},
+      {"en": "it’s distinguished not by the ability to make more money. It’s distinguished by the extraordinary amount of fees that are collected.", "cn": "对冲基金的特点不是能赚更多钱，而是收取的费用高得惊人。"},
+      {"en": "Leverage can prevent you from playing out a winning hand", "cn": "杠杆会让你无法打完一手好牌"},
+      {"en": "Asset allocation models are “pure nonsense”", "cn": "资产配置模型是“纯粹的胡说”"},
+      {"en": "Buffett’s $10 billion Walmart mistake", "cn": "巴菲特百亿美元级的Walmart错误"}
+    ]
+  },
+  "04-annual-meeting-transcripts/2005-annual-meeting.md": {
+    "summary": "2005年大会时值房地产泡沫顶部，巴菲特详细批评零首付按揭如何助长房价泡沫，并把它比作当年内布拉斯加农田泡沫——“只要某物涨价就被当作升值资产而非收入资产，就是在玩更大的傻瓜游戏”。他还讨论了巨灾保险的相关性风险（“出事时一切都相关”）、Fannie/Freddie的隐患、GEICO和Ajit Jain是最佳投资，并表示永远不与美国作对。",
+    "core": [
+      "零首付按揭加上只看担保不看还款能力的金融体系，助长了房价泡沫，本质是“更大的傻瓜游戏”",
+      "巨灾保险要按最坏情况思考：地震、飓风、核生化风险会引发连锁相关性，冲击不止保险部门",
+      "伯克希尔最好的投资是GEICO和Ajit Jain本人",
+      "永远不要与美国作对赌（Don't bet against America）",
+      "公开批评社保部分入市、评级机构失职、会计造假者“愚蠢且不光彩”"
+    ],
+    "phrases": [
+      {"en": "when there’s trouble, everything correlates", "cn": "一旦出事，一切都会相关联"},
+      {"en": "you’re really talking about the bigger-fool game", "cn": "你说的其实是“更大的傻瓜游戏”"},
+      {"en": "a farm was an asset appreciation investment, not an income investment", "cn": "把农场当成升值投资而非收益投资"},
+      {"en": "Don’t bet against America", "cn": "不要与美国作对赌"},
+      {"en": "Stupid and dishonorable accountants", "cn": "愚蠢且不光彩的会计师"},
+      {"en": "They deserve better.", "cn": "他们（命运不好的人）值得更好的待遇。"}
+    ]
+  },
+  "04-annual-meeting-transcripts/2006-annual-meeting.md": {
+    "summary": "2006年大会是巴菲特时代的尾声之一：他宣布收购以色列切削工具巨头ISCAR，并把核恐怖主义称为“人类的终极问题”。他坦言NetJets亏损、承认当初买入后又卖出白银是失误，预告了CEO继任安排的“媒体考察期”，讨论了报纸业困境、保险与赌博的本质区别（保险转移的是已存在的风险）、卖空虽不道德争议但极难赚钱等。演员Jamie Lee Curtis也出席了大会。",
+    "core": [
+      "核恐怖主义是“人类的终极问题”，巴菲特推荐相关书籍唤起关注",
+      "保险与赌博的区别：赌博创造不必要的风险，保险转移的是已经存在的风险",
+      "卖空不是不道德，但极难赚钱——看好的骗子股可能涨到天上去",
+      "报业陷入困境，但优秀报纸仍有价值；伯克希尔不会轻易卖掉报纸",
+      "承认NetJets亏损和白银买卖失误；继任CEO将经过“媒体试用期”"
+    ],
+    "phrases": [
+      {"en": "gambling involves creating risks that don’t need to be created", "cn": "赌博是创造出并不需要被创造的风险"},
+      {"en": "the ultimate problem of mankind", "cn": "人类的终极问题"},
+      {"en": "a very, very tough way to make a living", "cn": "一种非常非常难赚到钱的谋生方式"},
+      {"en": "newspapers are in trouble", "cn": "报纸行业陷入困境"},
+      {"en": "the next CEO won’t be a “caretaker”", "cn": "下一任CEO不会是“看门人”"},
+      {"en": "go with your gut when picking a charity", "cn": "选择慈善机构时听从直觉"}
+    ]
+  }
+}

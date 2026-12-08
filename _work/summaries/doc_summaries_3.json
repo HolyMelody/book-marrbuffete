@@ -1,0 +1,380 @@
+{
+  "02-berkshire-shareholder-letters/1999_Letter_20000301.md": {
+    "summary": "这是巴菲特履历中最差的一年：每股账面价值仅增0.5%，相对S&P大幅跑输，他自嘲资本配置得了个D。信中深入讲解了保险业务的核心概念——浮存金（float）的规模、成本及其长期前景，并首次系统展示了用于估算内在价值的每股投资与经营盈利两列数据。还讲述了R.C. Willey老板Bill Child自掏腰包建店的故事，以及通过买家主动打电话促成的家具商与MidAmerican收购案。",
+    "core": [
+      "相对业绩比绝对业绩更重要：长期跑输大盘必然导致糟糕的绝对回报",
+      "保险公司的价值取决于浮存金的规模与成本——成本低于市场资金成本就是赚钱的生意",
+      "内在价值远高于账面价值，好生意（如See's、Buffalo News）账面只按成本记账",
+      "巴菲特95%以上身家都在伯克希尔，与股东利益完全一致",
+      "最好的收购方式是全现金、不发新股；经纪公司式的并购推介书往往不可信"
+    ],
+    "phrases": [
+      {"en": "capital allocation", "cn": "资本配置——巴菲特自称自己研究的'一门课'"},
+      {"en": "float is money we hold but don't own", "cn": "浮存金是我们持有但不拥有的钱——保险业的核心概念"},
+      {"en": "an underwriting loss, which is the cost of float", "cn": "承保亏损即浮存金的成本"},
+      {"en": "modestly exceed", "cn": "略微超越——巴菲特刻意用谦逊的词表示超越大盘"},
+      {"en": "absent a mega-catastrophe", "cn": "若没有特大灾难（mega-cat）"},
+      {"en": "widen the gap between intrinsic value and book value", "cn": "拉大内在价值与账面价值之间的差距"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/2000_Letter_20010228.md": {
+    "summary": "2000年伯克希尔每股账面价值增长6.5%，跑赢S&P，但GEICO保单增长停滞，股票组合被认为'fully priced'。全年完成了八笔大收购（CORT、U.S. Liability、Ben Bridge、Justin、Shaw、Benjamin Moore、Johns Manville等），花费约80亿美元、97%用现金支付，几乎不稀释股本。信中系统讲解了浮存金经济学，并指出真正的好老板在卖掉公司后仍在乎'谁来接手'。",
+    "core": [
+      "收购方法简单得可笑：伯克希尔'接电话'——卖方/经理主动打来",
+      "全现金收购优于发行股票：用股票收购等于让现有股东稀释对所有资产的权益",
+      "小幅稳定的超额收益长期复利会带来巨大差距",
+      "好老板看重把企业交给谁，而不只是卖价",
+      "浮存金成本取决于承保结果：承保盈利意味着别人付钱让你拿钱"
+    ],
+    "phrases": [
+      {"en": "Our acquisition technique at Berkshire is simplicity itself: We answer the phone", "cn": "伯克希尔的收购技巧简单至极：接电话"},
+      {"en": "awash in liquid assets", "cn": "流动资产泛滥成灾——形容现金充裕"},
+      {"en": "fully priced", "cn": "价格已充分反映价值——形容贵得买不动"},
+      {"en": "run their businesses in splendid fashion", "cn": "出色地经营各自的企业"},
+      {"en": "underwriting profit", "cn": "承保盈利"},
+      {"en": "a small leak can sink a great ship", "cn": "小漏洞能让大船沉没（引用富兰克林）"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/2001_Letter_20020228.md": {
+    "summary": "2001年净值下降6.2%，但相对大盘仍领先5.7个百分点。巴菲特承认自己管理股票组合表现差，并为General Re在9/11前埋下的隐患认错。信中痛斥管理层把股东当'冤大头'，讲了Enron式丑闻和'请降低我的期权行权价'的笑话。收购方面完成了MiTek、XTRA（9/11当天交割）、Larson-Juhl，并提出收购Fruit of the Loom，附带对圈内老朋友的致敬。",
+    "core": [
+      "相对业绩才是衡量标准：长期每年小幅跑赢指数，复利效果惊人",
+      "'你不能吃相对收益'的说法是错的——相对跑赢本身就是报酬",
+      "管理层与股东应是伙伴关系，而非视股东为冤大头（patsies）",
+      "巴菲特承诺不拿工资、期权、限制性股票，99%以上身家留在伯克希尔",
+      "规模变大后'大象'难找，超额收益时代一去不复返"
+    ],
+    "phrases": [
+      {"en": "you can't eat relative performance", "cn": "相对收益不能当饭吃——批评者的观点"},
+      {"en": "Ask not what your country can do for you; ask what you can do for your country", "cn": "不要问国家能为你做什么，要问你能为国家做什么（肯尼迪名言）"},
+      {"en": "true owners", "cn": "真正的所有者——相对期权持有者"},
+      {"en": "What goes around truly does come around", "cn": "善有善报/因果报应——Micky Newman帮了Fruit的忙"},
+      {"en": "the cream of those on the playing field", "cn": "球场上最出色的那批人——比喻与赢家合作（Eddie Bennett的棒球故事）"},
+      {"en": "We need 'elephants' to make significant gains now", "cn": "如今我们需要'大象'才能带来可观增益"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/2002_Letter_20030221.md": {
+    "summary": "2002年是大牛市中的'旗帜年'：账面价值增10%，相对S&P跑赢32.1个百分点。保险浮存金增至412亿美元、成本仅1%；非保险业务年盈利已是十年前月度水平。收购完成Fruit of the Loom、CTB、Garan，启动Pampered Chef，并通过MidAmerican购入Kern River和Northern Natural天然气管道。巴菲特借机抨击pro-forma利润粉饰和'except for'式剔除灾难损失的说法。",
+    "core": [
+      "没有退出策略（exit strategy）：伯克希尔'买入是为了持有'，这反而让它成为卖方首选",
+      "超常年份的好成绩是异常值，未来无法复制——诚实面对均值回归",
+      "保险业灾难损失是常态，应计入'真实'盈利而非当作意外剔除",
+      "想赢就与赢家合作——Eddie Bennett棒球童的故事",
+      "MidAmerican等公用事业提供大规模、合理回报的资本配置机会"
+    ],
+    "phrases": [
+      {"en": "we have no 'exit' strategy – we buy to keep", "cn": "我们没有'退出策略'——买入是为了永久持有"},
+      {"en": "pro-forma earnings", "cn": "pro-forma利润——管理层粉饰后的口径"},
+      {"en": "unforced errors", "cn": "非受迫性失误（网球术语）——指自己本可避免的错误"},
+      {"en": "It's hard to teach a new dog old tricks", "cn": "老狗难学新把戏——解释为何留住年长CEO"},
+      {"en": "shot the lights out", "cn": "表现极其出色（口语）"},
+      {"en": "the cream of those on the playing field", "cn": "与最优秀的人搭档就是赢家秘诀"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/2003_Letter_20040227.md": {
+    "summary": "2003年账面价值大增21%至504.98美元，但在大牛市中相对S&P跑输7.7个百分点。巴菲特展示了自1968年以来每股经营盈利的复合增长率表（约20-24%），强调内在价值增速超过账面。最有趣的收购是Clayton Homes——由田纳西大学学生课堂讨论启发巴菲特买下的预制房公司；另有Wal-Mart旗下McLane两小时谈妥的收购。信中还大谈美国企业所得税贡献，吐槽财政部官员称其'playing the tax code like a fiddle'。",
+    "core": [
+      "增长率展示会因起止年份选择而失真，要警惕美化计算",
+      "即使股票估值便宜也买不动——资金规模太大，可选标的变少",
+      "内在价值才是关键指标，账面价值只是略低估的代理指标",
+      "收购可以来自最意想不到的渠道（学生课堂、陌生人的一页传真）",
+      "伯克希尔是美国最大纳税人之一：年缴33亿美元所得税"
+    ],
+    "phrases": [
+      {"en": "unforced errors", "cn": "非受迫性失误——当我们犯错时，在网球术语里属于这个"},
+      {"en": "played the tax code like a fiddle", "cn": "把税法玩得炉火纯青（财政部官员语）"},
+      {"en": "a gusher of cash", "cn": "喷涌的现金流"},
+      {"en": "step back: His nose is about to grow", "cn": "退后一步：他的鼻子要变长了——暗讽管理层吹牛时鼻子会长"},
+      {"en": "It's a painful condition to be in – but not as painful as doing something stupid", "cn": "资金闲置很痛苦，但不如犯蠢痛苦"},
+      {"en": "borrowers who shouldn't have bought, financed by lenders who shouldn't have lent", "cn": "不该买房的借款人+不该放贷的贷款人——行业乱象的精辟概括"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/2004_Letter_20050228.md": {
+    "summary": "2004年账面价值增10.5%，略逊于S&P的10.9%。手里攒了430亿美元现金却找不到合适的大收购，对此巴菲特直言'struck out'。信中批评普通投资者失败的三大原因：高成本、听消息炒作、择时进出，并重申'别人贪婪时恐惧、别人恐惧时贪婪'。MidAmerican锌回收项目巨亏5.79亿美元，成为'简单命题'原则的反面教材。",
+    "core": [
+      "投资者三大败因：高成本交易、跟风炒作、错误择时",
+      "保持简单：若只有一个关键变量且90%把握，成功率90%；十个变量各90%，成功率只剩35%",
+      "保险产品是大宗商品般的生意，价格竞争激烈——GEICO靠低成本脱颖而出",
+      "账面价值是低估的代理指标；现金多不等于好，乱花钱才可怕",
+      "经营权下放：让经理像经营自己的生意一样经营"
+    ],
+    "phrases": [
+      {"en": "excitement and expenses are their enemies", "cn": "兴奋和费用是投资者的敌人"},
+      {"en": "be fearful when others are greedy and greedy only when others are fearful", "cn": "别人贪婪时恐惧，别人恐惧时贪婪——价值投资的择时格言"},
+      {"en": "a chain is no stronger than its weakest link", "cn": "链条强度取决于最弱的一环"},
+      {"en": "sell a commodity-like product", "cn": "销售一种大宗商品式的产品——形容保险业同质化"},
+      {"en": "float is better than free", "cn": "浮存金比免费还好——承保盈利时别人付钱让你拿钱"},
+      {"en": "doing something stupid", "cn": "做蠢事——与资金闲置相比更痛苦的事"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/2005_Letter_20060228.md": {
+    "summary": "2005年账面价值增6.4%。飓风Katrina/Rita/Wilma给伯克希尔带来34亿美元巨灾损失，但凭GEICO等其他业务整体浮存金仍是零成本。完成五笔收购：MedPro、Forest River（靠一页传真两小时成交）、Business Wire（因WSJ报道主动上门）、Applied Underwriters、PacifiCorp。信中重申收购原则：宁可不买，绝不为凑数发股票。",
+    "core": [
+      "用股票收购是在稀释股东对所有资产的权益——伯克希尔很少这么做",
+      "浮存金的价值在于'不花钱拿别人的钱投资'，承保盈利时更是倒贴",
+      "GEICO两年生产率提升32%，保单量增26%而员工减少4%",
+      "好收购可以来自报纸、传真、陌生人的一封信",
+      "小型 bolt-on 收购是管理层自主扩张的常规动作"
+    ],
+    "phrases": [
+      {"en": "float is better than free", "cn": "浮存金比免费还好——承保盈利时等于别人付钱让你拿钱"},
+      {"en": "actually paid for holding other people's money", "cn": "别人付钱让我们替他拿钱"},
+      {"en": "underwriting discipline trumps all other goals", "cn": "承保纪律高于一切其他目标"},
+      {"en": "Like a hopeful teenage girl, I'll be waiting by the phone", "cn": "像满怀希望的少女一样等在电话旁——幽默地邀请卖家来电"},
+      {"en": "run a tight ship", "cn": "把企业管得很精干（引Business Wire总裁的话）"},
+      {"en": "no 'exit strategy.' We buy to keep", "cn": "没有退出策略，我们买入是为了持有"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/2006_Letter_20070228.md": {
+    "summary": "2006年净值增169亿美元、账面价值增18.4%，创美国企业单年净值增幅纪录（母亲大自然'休假'使巨灾损失消失）。GEICO保单量增42%而员工减3.5%，生产率提升47%。伯克希尔正式成为'首选买家'：收购以色列切削工具公司ISCAR、TTI电子分销，并在Fruit、MiTek等旗下做bolt-on收购；巴菲特强调要找'大象'而非'老鼠'。",
+    "core": [
+      "巨额利润的背后有运气成分——承认保险巨灾未至的幸运",
+      "GEICO靠极致效率成为低成本领导者，同时大举投广告抢份额",
+      "'首选买家'地位来自守信、不给收购企业加杠杆、给予高度自主、长期持有",
+      "bolt-on收购能借力现有优秀管理层，比从零开始扩张更高效",
+      "规模变大后需要'大象级'收购才能动用天量现金"
+    ],
+    "phrases": [
+      {"en": "the buyer of choice", "cn": "首选买家——卖方心目中的理想接手人"},
+      {"en": "we must ignore the pursuit of mice and focus our acquisition efforts on much bigger game", "cn": "必须忽略对老鼠的追逐，专注猎捕大得多的猎物"},
+      {"en": "leverage the managerial talent already with us", "cn": "借力我们已有的管理人才"},
+      {"en": "true managerial magicians", "cn": "真正的管理奇才（形容ISCAR团队）"},
+      {"en": "blocking and tackling", "cn": "基础功夫（橄榄球术语）——每天把小事做好"},
+      {"en": "It's hard to teach a new dog old tricks", "cn": "老狗难学新把戏"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/2007_Letter_20080201.md": {
+    "summary": "2007年账面价值增11%，但住房相关业务（砖、地毯、房产经纪）受挫。巴菲特直指次贷危机前兆：借贷方'发明了亏钱的新方法'，引用索罗斯名言'潮水退去才知道谁在裸泳'。保险业务连续两年无巨灾属运气，警告行业利润率将大幅下滑。年末圣诞节签下史上最大现金收购Marmon（45亿美元），并系统阐述'护城河'理论，以See's糖果为典范。",
+    "core": [
+      "真正伟大的企业必须拥有持久的'护城河'——低成本或强势品牌",
+      "依赖超级明星CEO的企业不算伟大：护城河会随人走（梅奥诊所例外）",
+      "次贷泡沫源于对房价永远上涨的错误信念",
+      "大企业往往变得迟缓、自满——规模是锚",
+      "保险浮存金'免费'的前提是承保不亏损，行业利润率将下行"
+    ],
+    "phrases": [
+      {"en": "You only learn who has been swimming naked when the tide goes out", "cn": "潮水退去才知道谁在裸泳——巴菲特引索罗斯的话"},
+      {"en": "invented new ways to lose money when the old ways seemed to work just fine", "cn": "旧方法还能赚钱时发明了亏钱的新方法——Wells Fargo CEO语"},
+      {"en": "a truly great business must have an enduring 'moat'", "cn": "真正伟大的企业必须拥有持久的'护城河'"},
+      {"en": "Roman Candles", "cn": "罗马烟花——比喻护城河看似存在实则脆弱的公司"},
+      {"en": "There's no rule that you have to invest money where you've earned it", "cn": "赚钱的地方不一定是投资的地方"},
+      {"en": "a deal is a deal", "cn": "成交就是成交——形容与Pritzker家的交易作风"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/2008_Letter_20090227.md": {
+    "summary": "2008年金融危机：账面价值降9.6%但远好于S&P的-37%，相对优势27.4个百分点。巴菲特承认自己在投资上犯了'蠢事'。政府'全押'救市虽有后遗症但必要。保险承保连续第六年盈利，585亿美元浮存金'被倒贴28亿'。深度讨论了新设立的免税债券保险公司BHAC的'second-to-pay'策略、Clayton住房贷款的'Lending 101'教训，并警告'Beware of geeks bearing formulas'。",
+    "core": [
+      "伯克shire的四大目标：维持金融堡垒、加宽护城河、获取多元盈利、培养管理层",
+      "价格下跌不可怕——'价格是你付的钱，价值是你得到的东西'",
+      "伯克希尔是流动性供应者而非乞求者，危机时向系统注资155亿美元",
+      "免税债险的历史损失数据不适用于被保险债券宇宙——历史回测的陷阱",
+      "住房贷款的本质：借款人有真实还款能力，首付至少10%，量力而行"
+    ],
+    "phrases": [
+      {"en": "In God we trust; all others pay cash", "cn": "信上帝，其余人都付现金——餐馆墙上的标语，形容信贷冻结"},
+      {"en": "the Treasury and the Fed have gone 'all in'", "cn": "财政部和美联储已'全押'——扑克术语形容救市力度"},
+      {"en": "Beware of geeks bearing formulas", "cn": "谨防拿着公式的极客——警惕历史模型的盲信"},
+      {"en": "Price is what you pay; value is what you get", "cn": "价格是你付的钱，价值是你得到的东西——格雷厄姆名言"},
+      {"en": "we were paid $2.8 billion to hold our float", "cn": "别人付28亿美元请我们拿着浮存金"},
+      {"en": "second-to-pay insurance", "cn": "第二顺位赔付保险——先由其他保险公司赔付"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/2009_Letter_20100226.md": {
+    "summary": "2009年账面价值增19.8%至844.87美元，但不敌大涨的S&P。里程碑式收购BNSF铁路（史上最大买入）。巴菲特重申用S&P作标尺、用被低估的账面价值作内在价值代理，并坦言'巨大资金规模锻造了自己的锚'，超额优势必然缩水。信中还阐述了'我们不做什么'：不碰看不懂的未来、不依赖陌生人善意、不搞官僚化、不讨好华尔街，并抱怨媒体断章取义误导读者。",
+    "core": [
+      "防守优于进攻：伯克希尔在下跌年跑赢、上涨年跑输的大趋势将持续",
+      "规模是锚：资金越大，超额收益空间越小",
+      "管理层享有罕见的自由——不受历史包袱和股东短期压力束缚",
+      "宁可忍受少数坏决定的显性成本，也不要臃肿官僚带来的隐性成本",
+      "危机时伯克希尔是流动性供应者：投155亿美元重振信心"
+    ],
+    "phrases": [
+      {"en": "painting the bull's-eye around it", "cn": "在箭落点周围画靶心——指事后自证业绩"},
+      {"en": "huge sums forge their own anchor", "cn": "巨额资金锻造了自己的锚——规模拖累超额收益"},
+      {"en": "never become dependent on the kindness of strangers", "cn": "绝不依赖陌生人的善意——保持最高流动性"},
+      {"en": "a supplier of liquidity and capital to the system, not a supplicant", "cn": "是系统的流动性和资本供应者，而非乞求者"},
+      {"en": "hire well, manage little", "cn": "聘好人，少管理——伯克希尔文化精髓"},
+      {"en": "sound-bite reporting", "cn": "碎片化报道——媒体断章取义之害"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/2010_Letter_20110226.md": {
+    "summary": "2010年账面价值增13%。BNSF收购成效卓著，'正常盈利能力'估计达税前170亿美元。巴菲特系统阐述内在价值的三个支柱：投资、非保险经营盈利、留存收益的未来运用；并列出伯克希尔三大优势：优秀经理团队、资本配置自由、独特企业文化。讲述了60年前在图书馆偶遇GEICO创始人Davy Davidson的往事，揭示GEICO商誉的真实价值远超账面。",
+    "core": [
+      "业绩目标事先设定：必须跑赢含股息的S&P，否则管理层没有价值",
+      "内在价值=现有投资+经营盈利+留存资金的未来运用（第三支柱最主观）",
+      "留存收益的归宿决定价值：同样一美元交给西尔斯还是山姆·沃尔顿，命运天差地别",
+      "董事像所有者一样思考行事——不拿薪酬、不买责任险，自己掏钱买自家股票",
+      "GEICO的客户关系价值（ goodwill）远超账面：客户年保费14.3亿，隐含价值约140亿"
+    ],
+    "phrases": [
+      {"en": "shoot the arrow of performance and then paint the bull's-eye around it", "cn": "先射箭再画靶——指事后找理由自我表扬"},
+      {"en": "a dollar entrusted to Sam Walton", "cn": "托付给山姆·沃尔顿的一美元——善于配置资本的CEO"},
+      {"en": "They are volunteers, not mercenaries", "cn": "他们是志愿者，不是佣兵——形容无需薪酬也拼命工作的经理"},
+      {"en": "Our elephant gun has been reloaded, and my trigger finger is itchy", "cn": "大象枪已装填好，我的扳机手发痒——期待大收购"},
+      {"en": "the gift that keeps giving", "cn": "不断送礼的礼物——形容GEICO的持续价值"},
+      {"en": "our checks will clear", "cn": "我们的支票永远会兑现——强调偿付能力"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/2011_Letter_20120225.md": {
+    "summary": "2011年账面价值仅增4.6%。亮点是收购Lubrizol、五大支柱企业创纪录盈利、九年连续承保盈利（浮存金增至700亿）、购入美国银行优先股和IBM股票构成'Big Four'。坏消息包括Energy Future债券减记逾13亿美元（自认重大非受迫性失误）、三笔高息债券被赎回、对房市复苏的预测落空。信中详述接班人计划：Todd Combs和Ted Weschler已能管理整个投资组合。",
+    "core": [
+      "如果每股内在价值增速跑不赢S&P，管理层在任何价位都是拿高薪",
+      "重大错误也要坦诚承认：EFH债券是'重大非受迫性失误'",
+      "Big Four式的少数股权投资：未分配盈利同样创造价值，远超账面股息",
+      "接班人储备已就绪：两位投资经理具备管理全部投资组合的能力",
+      "美国住房市场供需失衡终将自我修复，但过程痛苦漫长"
+    ],
+    "phrases": [
+      {"en": "we are overpaid at any price", "cn": "无论什么价位我们都拿得太多了——跑输指数的含义"},
+      {"en": "a major unforced error", "cn": "重大非受迫性失误——网球术语形容自己犯的错"},
+      {"en": "partnership interests in wonderful businesses", "cn": "对优秀企业的合伙权益——而非待交易的证券"},
+      {"en": "sopping up the old oversupply", "cn": "吸收旧的过剩供给——形容住房市场自我修复"},
+      {"en": "doubling-up", "cn": "合住/挤在一起住——经济衰退时的住房现象"},
+      {"en": "float is 'free'", "cn": "浮存金是'免费的'——承保不亏时别人付钱让你拿钱"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/2012_Letter_20130301.md": {
+    "summary": "2012年账面价值增14.4%，但牛市中仍跑输S&P（第九次五年指标受挫的前兆）。收购了H.J. Heinz一半股权（与巴西3G资本合作，含9%优先股和认股权证）。'五大支柱'企业盈利达101亿美元，bolt-on收购创纪录花23亿美元，保险业务连续第十年承保盈利、730亿浮存金近乎免费。Todd和Ted投资业绩双双跑赢S&P。巴菲特重申不择时、不预测市场。",
+    "core": [
+      "牛市年跑输是预期之内：伯克希尔防御强、进攻弱",
+      "Heinz交易开创了与私募股权不同的'永久股权合伙'模式：伯克希尔永不卖出",
+      "bolt-on收购是'免费午餐'：无新增总部负担、托付给现成优秀管理层",
+      "浮存金730亿美元+年承保盈利16亿，等于白拿巨款投资",
+      "市场长期向有利于投资者的方向倾斜，不值得靠预测择时进出"
+    ],
+    "phrases": [
+      {"en": "we do better when the wind is in our face", "cn": "逆风时我们表现更好——熊市优势"},
+      {"en": "the risk of being out of the game are huge compared to the risks of being in it", "cn": "离场的风险远大于在场的风险——不择时的核心论点"},
+      {"en": "gobble up market share without sacrificing underwriting discipline", "cn": "在不牺牲承保纪律的前提下吞并市场份额"},
+      {"en": "too much of a good thing can be wonderful", "cn": "美好事物过犹不及……但有时也极好——引用玛琳·梦露"},
+      {"en": "Every Storm Runs Out of Rain", "cn": "每场暴风雨都会停雨（乡村歌曲引用）"},
+      {"en": "donning our safari outfits", "cn": "穿上狩猎装——比喻四处寻找大收购目标"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/2013_Letter_20140228.md": {
+    "summary": "2013年账面价值增18.2%但相对大涨32%的S&P跑输14.2个百分点——十年指标中唯一非牛市跑输年。完成NV Energy和Heinz全部收购（后者首创'融资方+永久股权合伙'模式，优先股9%股息+认股权证）。'五大支柱'盈利108亿美元，保险连续第11年承保盈利、浮存金770亿。董事会授权可在股价达账面120%时回购股票。",
+    "core": [
+      "强势市场年跑输不等于失败：要看完整牛熊周期的相对表现",
+      "回购纪律：只在股价显著低于内在价值时出手（120%账面价值标准）",
+      "Heinz模式：伯克希尔做永久融资方+股权合伙人，与PE的本质区别是永不退出",
+      "不发股票原则下的bolt-on收购：25笔共31亿美元，全部现金完成",
+      "浮存金的价值在于可用的投资收益，尽管不体现在利润表中"
+    ],
+    "phrases": [
+      {"en": "120% of book value", "cn": "账面价值的120%——回购股票的价格上限"},
+      {"en": "the same nonsensical accounting rule", "cn": "同样荒谬的会计规则——批评少数股权收购的会计处理"},
+      {"en": "no more work for us, yet more earnings", "cn": "我们不用多做事，股东却多赚钱——bolt-on收购的魅力"},
+      {"en": "per-share intrinsic value far exceeds its book value", "cn": "每股内在价值远超账面价值"},
+      {"en": "a finish line", "cn": "终点线——'我们的雄心没有终点线'"},
+      {"en": "they've earned it", "cn": "他们配得上——夸Todd和Ted的投资业绩"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/2014_Letter(1)_20150227.md": {
+    "summary": "伯克希尔50周年年报：首次在业绩表中加入股价列，因为账面价值与内在价值的差距已大到使账面指标失真。年内完成Duracell（与宝洁换股）、Van Tuyl汽车经销商收购，与3G资本深化Heinz合作。保险浮存金840亿、连续12年承保盈利。报告后半附巴菲特和芒格各自撰写的'未来50年展望'两篇珍贵长文：巴菲头复盘雪茄头策略、Dexter Shoe惨败、Marmon收购，并展望未来；芒格阐述多元化与认知偏误。",
+    "core": [
+      "账面价值已严重低估内在价值，股价才是更好的长期衡量标准",
+      "浮存金应被视为'循环基金'而非纯负债——GAAP两者一视同仁是失真的根源",
+      "BNSF服务危机暴露铁路扩张的代价：一年花60亿美元资本开支",
+      "Heinz/3G模式证明伯克希尔可做'永久股权合伙人'，与私募股权本质不同",
+      "50年回顾：雪茄头捡漏时代终结，'买好企业付合理价'才是正道"
+    ],
+    "phrases": [
+      {"en": "a revolving fund", "cn": "循环基金——浮存金的正确理解方式"},
+      {"en": "marked to market", "cn": "按市价计量——早年资产负债表特征"},
+      {"en": "at Berkshire it is a religion", "cn": "在伯克希尔这是一种宗教——指承保纪律"},
+      {"en": "bolt-on acquisitions", "cn": " bolt-on收购——与现有业务互补的小型并购"},
+      {"en": "an all-in wager on the economic future of the United States", "cn": "对美国经济未来的全押赌注——评价BNSF收购"},
+      {"en": "the mother lode of opportunity resides in America", "cn": "机会的母矿在美国"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/2014_Letter(2)_20150227.md": {
+    "summary": "巴菲特撰写的50周年回顾长文'Berkshire：过去、现在与未来'。他坦承两大错误：当年因八分之一美元的差价拒绝Stanton的要约，错过了收购会籍；更严重的是把NICO保险公司装进烂透的纺织伯克希尔而非装进合伙基金，导致约1000亿美元价值流向陌生人。文章详述雪茄头投资时代、芒格'买好企业付合理价格'的蓝图、See's糖果的经典案例、Dexter Shoe用股票支付导致的灾难，以及1960年代合并狂潮的pooling accounting把戏。",
+    "core": [
+      "雪茄头策略在小资金时代有效，但不可规模化——芒格劝其转向买好企业",
+      "收购估值的铁律：所给股票的内在价值绝不能超过所获企业的内在价值",
+      "用股权支付收购烂企业是毁灭性的：Dexter Shoe的股后来值57亿美元",
+      "1960年代合并狂潮本质是用高估股价收购低PE企业做会计把戏",
+      "'calling a tail a leg doesn't make it a leg'——会计处理不能改变经济实质"
+    ],
+    "phrases": [
+      {"en": "cigar-butt investing", "cn": "雪茄头投资——捡便宜烂公司的策略"},
+      {"en": "buy wonderful businesses at fair prices", "cn": "买好企业付合理价——芒格给巴菲特的蓝图"},
+      {"en": "the dog who caught the car", "cn": "追上汽车的狗——形容接手烂摊子后束手无策"},
+      {"en": "pooling accounting", "cn": "权益结合法会计——1960年代合并狂潮的会计把戏"},
+      {"en": "money flows from the gullible to the fraudster", "cn": "钱从轻信者流向骗子——链式骗局的本质"},
+      {"en": "a hundred-dollar bill for eight tens", "cn": "用一百美元换八个十元——形容贱卖股票收购的荒谬"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/2015_Letter_20160227.md": {
+    "summary": "2015年账面价值增6.4%，股价却跌12.5%。月末以320多亿美元现金收购Precision Castparts，'五大支柱'升级为'六大支柱'。BNSF投入58亿资本开支扭转服务危机，BHE大力发展风电光伏。保险连续13年承保盈利、浮存金880亿。巴菲特指出非对称会计规则使内在价值与账面价值差距持续扩大，并重申可在股价达账面120%时激进回购。",
+    "core": [
+      "账面价值与市价背离常态化：'输家'减记'赢家'永不增值的会计规则造成",
+      "Precision Castparts是'第六大支柱'——巴菲特称Mark Donegan是其行当的达芬奇",
+      "BNSF的资本开支是美国铁路史上之最：58亿美元，近三倍于年折旧",
+      "保险业务是伯克希尔最大'未入账财富'，48年积累无法复制",
+      "伯克希尔拥有美国7%风电和6%光伏发电能力"
+    ],
+    "phrases": [
+      {"en": "normalized earning power", "cn": "正常化盈利能力——剔除巨灾等异常后的盈利估计"},
+      {"en": "the world's premier supplier", "cn": "全球首屈一指的供应商"},
+      {"en": "da Vinci of his craft", "cn": "其行当的达芬奇——形容卓越的经营者"},
+      {"en": "asymmetrical accounting treatment", "cn": "不对称的会计处理——只减不增的会计规则"},
+      {"en": "unrecorded wealth", "cn": "未入账的财富——浮存金和隐性增值的总和"},
+      {"en": "an appetite for sensible acquisitions", "cn": "对合理价格收购的胃口"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/2016_Letter_20170225.md": {
+    "summary": "2016年净值增275亿美元、账面价值增10.7%。巴菲特复盘了Dexter Shoe（用股票支付的灾难）、General Re（增发21.8%股份的错误）和MidAmerican（转折点收购）三件事，重申'两条腿'资本配置模式：经营企业+市场证券。信中提出'正常化每股盈利能力逐年增长'的目标，并警告：经济晴朗时要带着洗衣盆而非茶匙冲出去接金子——大机会转瞬即逝。",
+    "core": [
+      "经营企业与市场证券的双轨资本配置是伯克希尔的独特优势",
+      "Dexter Shoe用伯克希尔股票支付，造成约60亿美元的机会成本教训",
+      "General Re交易增发21.8%股份是严重错误——伯克希尔已多年不再发股",
+      "目标是'正常化每股盈利能力'逐年增长，而非追逐年度利润表数字",
+      "大机会转瞬即逝：阴云密布时要备好洗衣盆（大额现金）而非茶匙"
+    ],
+    "phrases": [
+      {"en": "rush outdoors carrying washtubs, not teaspoons", "cn": "带着洗衣盆而非茶匙冲出去——形容抓大机会要有大弹药"},
+      {"en": "dream big and to be prepared mentally and financially to act fast", "cn": "异想天开并做好心理和财务准备以迅速行动"},
+      {"en": "delivered surprises after the 'I do's'", "cn": "婚后（交易完成后）才发现惊喜——比喻收购的意外"},
+      {"en": "two-pronged approach to capital allocation", "cn": "两条腿的资本配置模式"},
+      {"en": "deliver significant growth, bumpy or not", "cn": "交付显著增长，哪怕颠簸不平"},
+      {"en": "The treasures that have been uncovered are dwarfed by those still untapped", "cn": "已发掘的财富与待开采的财富相比微不足道"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/2017_Letter_20180224.md": {
+    "summary": "2017年净值增653亿美元，其中293亿来自国会税改的一次性收益。新GAAP规则要求未实现投资损益计入净利润，导致季度利润表'狂野而反复无常'，巴菲特建议关注经营盈利而非GAAP净利润。收购方面几乎颗粒无收——'价格似乎对一群乐观买家毫不重要'。唯一大宗交易是购买Pilot Flying J 38.6%合伙权益。大量篇幅用于批评CEO并购狂热和低杠杆哲学。",
+    "core": [
+      "新GAAP规则让季度净利润变得毫无分析价值，要盯'正常化每股盈利能力'",
+      "2017年并购泡沫：CEO自带'能做'人设，投行和分析师推波助澜",
+      "伯克希尔以全权益（不计杠杆）评估收购，宁缺毋滥",
+      "'别冒险拥有你需要的东西去换你不需要的东西'——极度厌恶杠杆",
+      "股息只是零头：Big Four公司留存收益才是真正的价值来源"
+    ],
+    "phrases": [
+      {"en": "wild and capricious swings in our bottom line", "cn": "底线数字的狂野而反复无常的波动"},
+      {"en": "price seemed almost irrelevant to an army of optimistic purchasers", "cn": "价格对一群乐观买家似乎毫不重要"},
+      {"en": "telling your ripening teenager to be sure to have a normal sex life", "cn": "告诉青春期少年务必有正常的性生活——比喻劝CEO收购"},
+      {"en": "Don't ask the barber whether you need a haircut", "cn": "别问理发师你是否需要理发——利益冲突的幽默警示"},
+      {"en": "Spreadsheets never disappoint", "cn": "电子表格从不让人失望——讽刺并购预测的乐观"},
+      {"en": "insane to risk what you have and need in order to obtain what you don't need", "cn": "拿你拥有并需要的东西去冒险换你不需要的东西，是疯狂的"}
+    ]
+  },
+  "02-berkshire-shareholder-letters/2018_Letter_20190223.md": {
+    "summary": "2018年GAAP净利润仅40亿美元（经营盈利248亿+Kraft Heinz减值30亿+未实现损失206亿），暴露新会计规则的荒谬：季度利润在-254亿到+185亿间剧烈摆动。巴菲特正式弃用账面价值指标，改用市价衡量业绩。组织架构落定：Ajit Jain主管全部保险业务、Greg Abel主管其余运营——'伯克希尔现在管理得好得多'。以'森林-树木-林分'比喻解构公司价值，指出2020年前主要靠增持股票而非大收购。",
+    "core": [
+      "经营盈利才是真正的底线，GAAP净利润因未实现损益而失真",
+      "账面价值指标正式退役：买入价高于账面、低于内在价值时会进一步扭曲",
+      "管理层交接完成：保险归Ajit Jain，其余归Greg Abel",
+      "估值用'森林'思维：把公司看作五个可分别估值的大林分",
+      "2018年伯克希尔是净买入者：买入430亿美元股票、卖出190亿"
+    ],
+    "phrases": [
+      {"en": "Focus on the Forest – Forget the Trees", "cn": "关注森林，忘掉树木——宏观优先于细节"},
+      {"en": "wild and capricious swings", "cn": "狂野而反复无常的波动——形容GAAP利润表"},
+      {"en": "adjusted EBITDA", "cn": "调整后EBITDA——华尔街粉饰利润的常用指标"},
+      {"en": "If you call a dog's tail a leg, how many legs does it have?", "cn": "如果你把狗尾巴叫腿，狗有几条腿？——林肯的智慧"},
+      {"en": "twigs to redwoods", "cn": "从小树枝到红杉——形容旗下企业规模差异"},
+      {"en": "Abe would have felt lonely on Wall Street", "cn": "林肯在华尔街会感到孤独——讽刺会计把戏"}
+    ]
+  }
+}

@@ -1,0 +1,391 @@
+{
+"01-partnership-letters/1966_Letter(3)_19670125.md": {
+  "summary": "巴菲特回顾合伙基金成立十周年，1966年基金整体收益20.4%而道指下跌15.6%，录得与道指之间36个百分点的历史最大超额收益。他强调前十年业绩无法复制，因为优秀投资机会明显减少（好点子只剩以前的五分之一到十分之一），市场环境、基金规模和竞争都变了。他详细分析了控制类公司、私有价值类、相对低估类、套利(workout)和杂项五类投资的收益来源，并坦承近期获利部分原因是卖出过早、牺牲长期利益。",
+  "core": [
+    "前十年36%超额收益是历史高点，不可复制；好想法的“涓流”取代了“洪流”",
+    "基金规模扩大到5400万美元后，可选的优质投资越来越少",
+    "他承诺不做超出自己理解范围的投资，也不跟风“时尚投资”",
+    "短期业绩波动大在所难免，应以长期表现为准",
+    "雇员和巴菲特家族自身在基金中的资金超过1000万美元"
+  ],
+  "phrases": [
+    {"en": "an all-time record (both past and future) was established", "cn": "创下了有史以来（无论过去还是未来）的纪录"},
+    {"en": "good ideas were a dime a dozen", "cn": "好主意烂大街（字面：一打只要一角钱）"},
+    {"en": "If you can't join 'em, lick 'em", "cn": "不能加入就打败他们（化用谚语）"},
+    {"en": "going round making molehills out of mountains", "cn": "把大山说成小土丘（指把长期损失包装成短期小赚）"},
+    {"en": "value to a private owner", "cn": "对私人所有者而言的价值"},
+    {"en": "a business based upon only a trickle of fine ideas", "cn": "建立在零星好点子上的生意"}
+  ]
+},
+"01-partnership-letters/1967_Letter(1)_19670712.md": {
+  "summary": "1967年上半年基金收益约21%，跑赢道指9.6个百分点；一月份曾创最差纪录（三周涨3.3%而道指涨8.5%）。巴菲特说明业绩完全来自可上市证券（占净资产63.3%），因控制类公司一年只在年底估值一次。Berkshire纺织业务表现疲软，但暂无下跌风险。文中还提醒合伙人按去年税额预缴税款最安全，并预告10月将发信说明Ground Rules的演变变化。",
+  "core": [
+    "上半年+BPL约21%，道指约+11%，跑赢约9.6个百分点",
+    "业绩全部由可上市证券贡献，控制类公司未重估",
+    "Berkshire纺织业务拖后腿，但不会下跌，只是涨不动",
+    "建议按去年实际税额做预估税，中期支付不会被罚",
+    "10月将正式通知Ground Rules中若干条款的演变修改"
+  ],
+  "phrases": [
+    {"en": "a sour start", "cn": "不利的开局"},
+    {"en": "a substantial drag on our relative performance", "cn": "对我们的相对表现是明显的拖累"},
+    {"en": "The tide continues to be far more important than the swimmers", "cn": "潮水远比游泳者重要（讽刺业绩归因）"},
+    {"en": "Experience is what you find when you're looking for something else.", "cn": "经验就是你在找别的东西时意外发现的东西。"},
+    {"en": "soft-spoken gently worded critiques", "cn": "温声细语但尖锐的批评"},
+    {"en": "earnest re-indoctrination", "cn": "（此处为ground rules再灌输）"}
+  ]
+},
+"01-partnership-letters/1967_Letter(2)_19671009.md": {
+  "summary": "这是巴菲特合伙时代最著名的一封信：他宣布将业绩目标从“每年跑赢道指10个百分点”下调为“每年跑赢5个百分点或9%中较低者”。原因有四：市场中量化便宜货基本消失、业绩考核炒作日益短期化与投机化、基金体量过大、以及他自己年纪变大后希望生活更平衡。他承认新目标仍难达成，并坦白自己完全不想跟随“先猜大盘方向再投资”的时尚玩法。",
+  "core": [
+    "目标改为每年达到“9%或跑赢道指5个百分点”的较低者",
+    "统计上的便宜股几乎绝迹，这是他们的“面包黄油”",
+    "业绩考核周期从三年压缩到季度甚至月度，正在扭曲投资行为",
+    "他宁可放弃看似轻松的大赚，去做自己真正理解的方法",
+    "个人动机是四大原因中最重要的一个"
+  ],
+  "phrases": [
+    {"en": "the virtual disappearance of the bargain issue as determined quantitatively", "cn": "从量化角度看便宜股的实际消失"},
+    {"en": "I haven't the foggiest notion", "cn": "我完全不知道（foggiest是极口语的强调）"},
+    {"en": "regulating the treadmill", "cn": "调节跑步机的速度（比喻放慢工作强度）"},
+    {"en": "old-fogeyism", "cn": "老古董主义（自嘲式用词）"},
+    {"en": "a publicized set of goals and motivations", "cn": "公开宣称的一套目标和动机"},
+    {"en": "be made with either approach", "cn": "两种方法都能赚钱"}
+  ]
+},
+"01-partnership-letters/1967_Letter(3)_19671101.md": {
+  "summary": "本信是1968年承诺函和相关文件的送达说明：附上两份承诺函、税务估算信、2月2日的收益明细信，以及修改了第4、5条规则的新版Ground Rules。巴菲特披露1967年已实现约2400万美元收益，预计年底基金收益约27%（合伙人约22%），同期道指约+15%。他特别提示：基金持有约2000万控制类公司加1.6亿美元短期国债，合计3600多万不会参与股市上涨，若股市大涨，业绩可能不如预期。",
+  "core": [
+    "1967年至今基金收益约27%，道指约+15%",
+    "已实现资本利得约2400万美元，年底税负很重，需提前规划",
+    "约3600多万美元（控制类公司+短债）不会随股市上涨",
+    "承诺函12月31日后不可再修改，随即交给审计公司",
+    "如果新目标不满意，合伙人应在年末退出"
+  ],
+  "phrases": [
+    {"en": "Commitment Letters become absolutely final on December 31 - there can be no exceptions", "cn": "承诺函12月31日彻底生效，没有任何例外"},
+    {"en": "a few eggs relatively close to hatching", "cn": "几颗快孵化的蛋（指快成熟的投资点子）"},
+    {"en": "to take a close look at your tax situation", "cn": "仔细审视你的税务状况"},
+    {"en": "moderate any expectations", "cn": "降低一些预期"},
+    {"en": "take on the status of advance payments", "cn": "获得预付款的地位（11月追加资金按6%计息）"}
+  ]
+},
+"01-partnership-letters/1967_Letter(4)_19680124.md": {
+  "summary": "1967年基金整体收益35.9%对道指+19.0%，提前完成了原10个百分点的超额目标；合伙人收益28.4%，基金净资产6808万美元。巴菲特指出，1967年几乎所有投资机构都跑赢道指，市场充斥着投机性狂热（“雨下黄金”），他自嘲属于“老年病房”。主要分析：工作机会（workouts）是历史最差（仅+0.89%），控制类公司收益289万美元，相对低估类一只大票贡献了绝大部分1409万美元收益。他还解释了为何愿意为长期收益忍受短期波动，以及为何维持少于40%资金在控制类公司。",
+  "core": [
+    "1967年+35.9%对道指+19%，累计复合年收益29.4%",
+    "workouts类别仅+0.89%，史上最差",
+    "超额收益主要靠“相对低估类”中一只大额持仓",
+    "市场投机狂热“雨下黄金”，基金选择吃燕麦而非甜点",
+    "保留不超过40%资金在控制类公司，既享受好管理又保持流动性"
+  ],
+  "phrases": [
+    {"en": "it rained gold", "cn": "下起了黄金雨（形容遍地赚钱的投机市）"},
+    {"en": "fiscally flabby through a steady diet of speculative bonbons", "cn": "长期吃投机甜点会让财务变得松垮"},
+    {"en": "upsetting the applecart", "cn": "搅乱局面/破坏计划"},
+    {"en": "going round making molehills", "cn": "把大山说成小土丘"},
+    {"en": "the pains (forget about the pleasures)", "cn": "（忘掉快乐，只谈）痛苦"},
+    {"en": "whale of a year", "cn": "超级好的一年（口语）"}
+  ]
+},
+"01-partnership-letters/1968_Letter(1)_19680711.md": {
+  "summary": "1968年上半年基金收益16%（不含控制类公司估值变动），道指仅+0.9%；控制类公司预计今年将贡献超300万美元收益。巴菲特提醒业绩可能因持仓集中而波动更大，并公布Diversified Retailing公司首次发行年报（债券公开发行的结果）。文末他转而批评当时的金融乱象：证券市场中链条式的股票促销、夸张会计和操纵资本化正蔓延，他认为这可能被后世视为一场“狂热(manias)”，建议读Adam Smith的《金钱游戏》。",
+  "core": [
+    "上半年+16%对道指+0.9%，但源于少数集中持仓，波动风险大",
+    "控制类公司（Berkshire、DRC）合计预计贡献超300万美元",
+    "持久经营优质企业虽不如买卖证券赚钱多，但收益满意、关系愉快",
+    "当时市场正被链条式股票促销、浮夸会计和投机狂热主导",
+    "持久经营优质企业虽不如买卖证券赚钱多，但收益满意、关系愉快"
+  ],
+  "phrases": [
+    {"en": "meld effort and ability into results", "cn": "把努力和能力熔炼成成果"},
+    {"en": "an anemic competitor", "cn": "一个虚弱无力的对手（形容道指）"},
+    {"en": "devoid of short term predictive value", "cn": "对短期预测毫无价值"},
+    {"en": "chain-letter type stock-promotion vogue", "cn": "传销式股票促销风潮"},
+    {"en": "bold, imaginative accounting", "cn": "大胆、富有想象力的会计（讽刺造假）"},
+    {"en": "The Emperor Has No Clothes", "cn": "皇帝没穿衣服（指无人敢说真话的现象）"}
+  ]
+},
+"01-partnership-letters/1968_Letter(2)_19681101.md": {
+  "summary": "本信主要交代1969年承诺函程序：确认函12月31日生效、附最新版Ground Rules、Berkshire年底按每股31美元估值（对照市场价约37美元，说明控制股估值看资产和盈利而非市价）、DRC按880万美元估值。巴菲特重申“禁止新合伙人”政策（no admittance），拒绝转让合伙份额给信托，并透露年内业绩继续好于预期、1969年初新点子储备为零。",
+  "core": [
+    "Berkshire控制股按每股31美元估值，与市价37美元无关——控制权看资产和盈利能力",
+    "DRC按880万美元估值（去年720万，成本480万）",
+    "“no admittance”政策不变：不接收配偶、子女等新合伙人",
+    "合伙份额不可转让，不能赠与信托",
+    "年内收益好于预期，但1969年点子储备几乎为零"
+  ],
+  "phrases": [
+    {"en": "becomes absolutely final on December 31", "cn": "12月31日彻底生效"},
+    {"en": "market price ... is of virtually no importance in valuing a controlling interest", "cn": "市价对控制股估值几乎毫无意义"},
+    {"en": "a business valuation - not a stock market one", "cn": "这是企业估值而非股票市场估值"},
+    {"en": "the 'no admittance' policy", "cn": "“禁止入内”政策"},
+    {"en": "backed me since tennis shoes", "cn": "从我穿网球鞋时就支持我（指最早的合伙人）"},
+    {"en": "re-indoctrination", "cn": "再灌输/再学习"}
+  ]
+},
+"01-partnership-letters/1968_Letter(3)_19690122.md": {
+  "summary": "1968年是巴菲特合伙时代最辉煌的一年：基金收益58.8%对道指+7.7%，主要靠“私有价值”类中一只简单但准时的行业点子带来近2200万美元收益。他打趣说这收益像打桥牌连抽十三张黑桃，属于“怪胎”不必指望复制。控制类公司（Berkshire、DRC）合计税后盈利超500万美元，Associated Cotton和National Indemnity各自资本回报率约20%，名列全美500强前列。他同时警告：好想法数量处于历史最低点，1969年前景平庸。",
+  "core": [
+    "1968年+58.8%对道指+7.7%，总收益4003万美元",
+    "收益主要来自一只“简单但准时”的行业投资，勿当常态",
+    "Berkshire与DRC合计税后盈利超500万美元，两家子公司资本回报约20%",
+    "“Price is what you pay. value is what you get.”——价格是你付出的，价值是你得到的",
+    "1969年前景：好想法处于历史最低点，预期只是平庸",
+    "十二年间基金从30万美元增至1.04亿美元，人员开支几乎没涨"
+  ],
+  "phrases": [
+    {"en": "Everyone makes mistakes.", "cn": "人人都会犯错。"},
+    {"en": "like picking up thirteen spades in a bridge game", "cn": "像打桥牌时抽到十三张黑桃（罕见好运）"},
+    {"en": "investment ideas, like women are often more exciting than punctual", "cn": "投资点子常常和女人一样更令人兴奋而不守时（调侃）"},
+    {"en": "swimming against a strong tide", "cn": "逆着强劲的潮流游泳"},
+    {"en": "What came through like the Johnstown flood in 1968 looks more like a leaky faucet in Altoona for 1969", "cn": "1968年的约翰斯敦洪水，到1969年变成了阿尔图纳的漏水龙头"},
+    {"en": "We don't believe in miracles, we rely on them.", "cn": "我们不相信奇迹，我们靠奇迹过活。"}
+  ]
+},
+"01-partnership-letters/1969_Letter(1)_19690529.md": {
+  "summary": "1969年5月29日，巴菲特提前发信宣布将于年底正式退休并清算合伙基金。原因：投资环境恶化（量化便宜货消失、100亿美元体量、市场投机化）以及个人动力不足——他承认自己无法放下BPL全身心投入其他活动。清算方案：合伙人可获现金（大部分资产）或选择保留Berkshire、DRC等受限股票；他将推荐Bill Ruane担任资金管理人。工作机会(workouts)今年表现糟糕，他承认全是自己误判政府趋势所致，预计1969年保本左右。",
+  "core": [
+    "巴菲特宣布年底退休清算BPL，结束12年合伙生涯",
+    "失误主因：误判政府监管趋势，导致workouts大亏，全怪自己",
+    "合伙人可二选一：拿现金，或保留控制类公司股票",
+    "将推荐Bill Ruane（1951年格雷厄姆班同学）管理资金",
+    "他宁可平庸地退场，也不愿靠碰运气糟蹋别人的钱",
+    "预计1969年基金保本——即使股市大涨也不会明显受益"
+  ],
+  "phrases": [
+    {"en": "They know too many things that are no longer true.", "cn": "他们知道太多已经不再成立的东西。"},
+    {"en": "I have flunked this test completely", "cn": "我这项测试完全不及格"},
+    {"en": "the only way to slow down is to stop", "cn": "减速的唯一办法是停下来"},
+    {"en": "like the bird that inadvertently flew into the middle of a badminton game", "cn": "像误闯羽毛球比赛中场的鸟（形容无处躲藏的挫败）"},
+    {"en": "hoping to \"get lucky\" with other people's money", "cn": "用别人的钱碰运气"},
+    {"en": "go out with a bang", "cn": "轰轰烈烈地退场"}
+  ]
+},
+"01-partnership-letters/1969_Letter(2)_19691009.md": {
+  "summary": "1969年10月信交代清算时间表与Bill Ruane的详细背景：Ruane自1956-61和1964-68年复合收益超40%/年，但1962年曾亏50%。巴菲特用大篇幅做了一次罕见的资产配置分析：税后6.5%的免税债券与专业管理股票的预期收益基本相当，极优秀的管理也只能跑赢组内约4个百分点。他给合伙人的建议是：如果你无法自己选管理人，免税债可能是更稳妥的选择——这是他职业生涯中少见的“看空股票管理业”的论述。",
+  "core": [
+    "清算时间表：1970年1月5日现金分配约56%+，DRC与Berkshire股票另分",
+    "Bill Ruane是1951年格雷厄姆课同学，被委托为资金管理人",
+    "Ruane历史年化超40%但波动极大，1962年一度亏50%",
+    "巴菲特首次论证：免税债（税后约6.5%）≈普通专业股票管理的预期收益",
+    "结论：下一代十年里，选错管理人的代价远大于选债券",
+    "巴菲特自己不参与Ruane的运营，也不收任何佣金或好处"
+  ],
+  "phrases": [
+    {"en": "the weighing machine ... the voting machine", "cn": "长期看市场是称重机，短期看是投票机（格雷厄姆名言）"},
+    {"en": "I have always found it easier to evaluate weights dictated by fundamentals than votes dictated by psychology", "cn": "我发现评估由基本面决定的“重量”比评估由心理决定的“选票”容易得多"},
+    {"en": "carte blanche", "cn": "完全自主权"},
+    {"en": "highly-concentrated", "cn": "高度集中"},
+    {"en": "so-called \"aggressively run\" money is unlikely to do significantly better", "cn": "所谓“激进管理”的资金不太可能显著跑赢"},
+    {"en": "the fun associated with contemplating and perhaps enjoying really juicy results", "cn": "琢磨并享受丰厚回报的乐趣"}
+  ]
+},
+"01-partnership-letters/1969_Letter(3)_19691205.md": {
+  "summary": "本信向合伙人详细介绍清算后将分得的两家控制类公司：Diversified Retailing（刚以约1100万美元卖掉Hochschild Kohn，持有Associated Retail Stores和大量现金）与Berkshire Hathaway（纺织+保险+银行）。巴菲特坦言纺织业务回报率不合格但会继续经营（1100名员工），保险和银行是一流企业，Berkshire每股有形净资产约43-45美元。他预期两家公司内在价值每年增长约10%，并提醒这些股票受限流通、不可转让，合伙人须自行处理后续出售。",
+  "core": [
+    "DRC刚以约1100万美元出售Hochschild Kohn，账上有大量现金和880万可转换债券",
+    "Berkshire三大业务：纺织（回报不合格）、保险（好）、银行（好），每股有形净资产约43美元",
+    "他预计Berkshire和DRC内在价值年增约10%",
+    "纺织业务虽差但继续经营，因牵涉1100名员工和地方就业",
+    "分发的股票受限：非登记、不可转让，合伙人需自行通过“私人出售”变现",
+    "巴菲特自己打算长期持有，但不做道德承诺，也不提供持续建议"
+  ],
+  "phrases": [
+    {"en": "my general \"slant\" as I see the businesses", "cn": "我对这些企业的总体看法/倾向"},
+    {"en": "a return on capital has not been sufficient to support the assets employed", "cn": "资本回报不足以支撑所占用的资产"},
+    {"en": "extraordinarily good", "cn": "格外优秀（反复用语）"},
+    {"en": "over the long term, intrinsic value is virtually always reflected at some point in market price", "cn": "长期来看，内在价值几乎总会在某个时点反映到市价上"},
+    {"en": "legended\" as described in the enclosed letter", "cn": "按所附信件说明加注“限制标记”"},
+    {"en": "a \"private sale\" option", "cn": "“私人出售”选项（规避公开市场的出售方式）"}
+  ]
+},
+"01-partnership-letters/1969_Letter(4)_19691226.md": {
+  "summary": "1969年末清算细节敲定：1月5日将支付约占1969年初资本64%的现金，Blue Chip Stamps公开发行因承销商压价而撤回，巴菲特决定继续持有371400股。信中以问答形式解释诸多疑问：为何继续经营亏损纺织厂（为1100名员工和地方经济，不愿为几个百分点换取人道灾难）、为何不注册股票（流通量太小、公开发行会造成混乱且不公平）、为何DRC不分红（债券契约限制）、以及免税债收益率已升到7%。",
+  "core": [
+    "初始现金分配约为1969年初资本的64%，Blue Chip若卖出可达70%",
+    "Blue Chip公开发行因价格太低而撤回，继续持有等更好时机",
+    "不注册Berkshire/DRC股票：流通盘太小，公开发行会让不同合伙人以悬殊价格卖出",
+    "继续经营亏损纺织业务是为避免1100人失业，不为几个百分点回报",
+    "免税债收益率从6.5%升至约7%，等得及的人赚了",
+    "巴菲特本人打算长期持有Berkshire和DRC，并可能增持"
+  ],
+  "phrases": [
+    {"en": "we watched the price of our stock go from 24 to 16-1/2", "cn": "我们眼睁睁看着股票从24跌到16.5"},
+    {"en": "trade severe human dislocations for a few percentage points additional return", "cn": "为多赚几个百分点回报而造成严重的人道震荡"},
+    {"en": "deferrable purchases", "cn": "可以推迟的购买（窗帘等耐用品在衰退中易被推迟）"},
+    {"en": "little short of chaotic", "cn": "几乎一团混乱"},
+    {"en": "the height of foolishness", "cn": "愚蠢之极"},
+    {"en": "bearer form", "cn": "不记名（持有人）形式"}
+  ]
+},
+"01-partnership-letters/1969_Letter(5)_19700225.md": {
+  "summary": "这封长信是巴菲特给合伙人上的一堂“免税债101”课程：如何购买、记名/不记名形式、利息免税但资本利得要交税、州税差异、可赎回条款陷阱（call provision）、收益率曲线、久期价格波动数学、贴现债与全票息债的选择、以及买哪类发行人（收费公路、工业发展债、住房债、州债）。他建议买10-25年期、不可赎回、流动性好的债券，并警告地方小债流动性差、买卖价差可达15%。3月31日后不再提供任何投资建议。",
+  "core": [
+    "免税债对高税率合伙人相当于约8.5%的应税债收益",
+    "绝不买有不公平赎回条款的债券——等于对方有权单方面终止合同",
+    "选10-25年期非可赎回债：正收益率曲线+利率50/50概率下久期占优",
+    "贴现债税后实际收益往往更高，但要考虑到期时的资本利得税",
+    "只买自己看得懂的大型发行人，不碰纽约、芝加哥等大城市债",
+    "3月31日后彻底退出投资顾问角色"
+  ],
+  "phrases": [
+    {"en": "bearer form which makes them like currency", "cn": "不记名形式，使债券像货币一样流通"},
+    {"en": "the yields load the contract in his favor", "cn": "条款明显偏袒发行人"},
+    {"en": "a strongly positive yield curve", "cn": "明显向上的收益率曲线（长债利率更高）"},
+    {"en": "quotational fluctuation", "cn": "报价波动"},
+    {"en": "the height of foolishness", "cn": "愚蠢之极"},
+    {"en": "the more sophisticated partners might have an important edge on the less sophisticated ones", "cn": "老练的合伙人可能比不老练的占很大便宜"}
+  ]
+},
+"02-berkshire-shareholder-letters/1970_Letter_19710315.md": {
+  "summary": "1970年是Berkshire成立为上市公司后的第一份年报：整体股东回报约10%（股东权益口径），靠多元化摆脱了纯纺织的困境。纺织业务全年挣扎、保本；保险业务承保转差但投资收益强劲，传统险因标准市场收缩而获量，新增再保险和“本州”业务；伊利诺伊国民银行创纪录盈利，存贷比行业领先。文末披露1970年底通过的银行控股公司法将要求Berkshire在十年内剥离银行股权。",
+  "core": [
+    "1970年股东回报约10%，远高于单靠纺织业务的水平",
+    "纺织业务保本但艰难，行业需求下滑、价格低迷",
+    "保险业务：传统险获量但承保恶化，再保险起步良好，新增“本州”险公司",
+    "伊利诺伊国民银行盈利创纪录，资产回报率全国前列",
+    "银行控股公司法要求十年内剥离银行股权，或通过分拆实现"
+  ],
+  "phrases": [
+    {"en": "swimming against a strong tide", "cn": "逆流而游"},
+    {"en": "non-conventional carrier", "cn": "非主流承保人（专接标准市场不愿接的险）"},
+    {"en": "on a \"wave\" basis", "cn": "以浪潮式获得业务量（行业收紧时涌入）"},
+    {"en": "the combination of big-company capability and small-company accessibility", "cn": "大公司实力与小公司亲和力的结合"},
+    {"en": "dispose of stock in the bank", "cn": "处置银行股票（剥离要求）"}
+  ]
+},
+"02-berkshire-shareholder-letters/1971_Letter_19720313.md": {
+  "summary": "1971年经营利润（不含资本利得）超过期初股东权益的14%，显著高于美国工业平均；多元化战略成效显现。纺织业务在行业普遍困境中勉强盈利；保险业因行业性顺风（事故频率下降、费率上调、无大灾）取得超常承保利润，但巴菲特警告这会吸引无脑竞争、未来费率下调；收购了芝加哥的Home & Automobile保险公司；伊利诺伊国民银行继续以超过存款2%的税后盈利领跑全国，并强调要保持子公司强劲资本以履行受托责任。",
+  "core": [
+    "1971年经营利润率14%+，靠资本再配置摆脱纺织拖累",
+    "保险业的超常盈利是行业性顺风，不可持续，未来量会缩",
+    "收购Home & Automobile（Vic Raab创办），扩张城市汽车险",
+    "“home state”模式扩展到明尼苏达和得州",
+    "银行盈利超存款2%，管理层Gene Abegg和Bob Kline功不可没",
+    "重申子公司须保持远高于行业的资本强度"
+  ],
+  "phrases": [
+    {"en": "unusual convergence of favorable factors", "cn": "有利因素的罕见汇聚"},
+    {"en": "swimming against a strong industry tide", "cn": "逆着行业强劲潮流"},
+    {"en": "virtually any volume can be achieved if profitability standards are ignored", "cn": "只要放弃盈利标准，几乎任何业务量都能做出来"},
+    {"en": "a fiduciary relationship with the public", "cn": "对公众的受托责任关系"},
+    {"en": "maximum financial strength", "cn": "最大化的财务实力"},
+    {"en": "the benefits of redeployment of capital", "cn": "资本再配置的好处"}
+  ]
+},
+"02-berkshire-shareholder-letters/1972_Letter_19730316.md": {
+  "summary": "1972年经营利润达期初权益的19.8%（1121万美元），八大业务全面改善，保险承保利润创纪录但也埋下隐患：暴利吸引大量新竞争对手，未来费率将下调、量将萎缩。纺织业行业复苏、公司相对地位改善；再保险因费率被无序削减而前景不妙但暂时良好；伊利诺伊国民银行税后盈利达存款2.2%，坏账率仅为行业平均5%；巴菲特以8%利率向20家机构借款2000万美元，为保险扩张储备弹药。每股账面价值从1964年的19.46美元增至69.72美元，年复合16.5%。",
+  "core": [
+    "1972年经营利润率19.8%，创管理层接手以来新高",
+    "保险承保暴利会引来无序竞争，未来必须接受缩量",
+    "银行盈利2.2%存款回报，坏账率仅为行业5%，管理层Abegg/Kline卓越",
+    "借款2000万美元（8%）为保险扩张储备资金",
+    "每股账面价值8年从19.46升至69.72美元，年复合16.5%",
+    "三次收购（保险、银行、汽车险）创始人均留任并持续改进"
+  ],
+  "phrases": [
+    {"en": "an unusual convergence of favorable factors", "cn": "有利因素的罕见汇聚"},
+    {"en": "deteriorating rates", "cn": "不断恶化的费率水平"},
+    {"en": "a net charge-off ratio ... of about 5% of that of the average commercial bank", "cn": "核销率只有普通商业银行的5%"},
+    {"en": "owners and the depositors can both eat well and sleep well", "cn": "股东和储户都能吃好睡好"},
+    {"en": "map our financial future for maximum financial strength", "cn": "为最大化财务实力规划财务未来"},
+    {"en": "many-fold higher", "cn": "高出数倍"}
+  ]
+},
+"02-berkshire-shareholder-letters/1973_Letter_19740329.md": {
+  "summary": "1973年经营利润1173万美元、股东权益回报17.4%（低于1972年的19.8%），主因权益基数扩大而利润增速不匹配。纺织业务需求强但受原料短缺和价格管制困扰，改用LIFO计价；保险传统业务承保优秀但量缩，Home & Auto在芝加哥承保恶化；伊利诺伊国民银行再创纪录（存款回报超2.1%）。重大事项：Jack Ringwalt退休、与Diversified Retailing合并获批（获得其Blue Chip Stamps股权，持股升至约38.5%）、Sun报获普利策奖。",
+  "core": [
+    "17.4%回报率因权益扩大而下降，利润增速赶不上资本增速",
+    "纺织业利润尚可但受原料涨价和价格管制挤压，改用LIFO",
+    "保险传统业务承保佳但Home & Auto芝加哥业务恶化",
+    "收购Diversified Retailing带来Blue Chip Stamps约38.5%股权",
+    "Blue Chip Stamps的See's Candy和Wesco贡献新盈利来源",
+    "银行仍是行业标杆，管理层Abegg任董事长、Kline任总裁"
+  ],
+  "phrases": [
+    {"en": "not commensurate with the increase in shareholders' investment", "cn": "与股东投资的增长不相称"},
+    {"en": "the \"lifo\" method of inventory pricing", "cn": "后进先出（LIFO）存货计价法"},
+    {"en": "passed up the chance to match rate-cutting", "cn": "放弃了跟随降价的机会"},
+    {"en": "an accounting question", "cn": "一个会计问题（Blue Chip财年错位）"},
+    {"en": "size need not be equated with significance in publishing", "cn": "规模不等于重要性（报业）"},
+    {"en": "has its work cut out for us", "cn": "我们还有很多仗要打"}
+  ]
+},
+"02-berkshire-shareholder-letters/1974_Letter_19750331.md": {
+  "summary": "1974年是保险业灾难年：经营利润838万美元、回报10.3%（自1970年来最低）。根源是1971-73年保险业“不正常的高盈利”吸引无智竞争+通胀导致赔付成本月增约1%而费率纹丝不动。National Indemnity承保亏损4%、再保险亏损超12%、Home & Auto佛州扩张失败损失200多万美元后退出。纺织和银行表现良好；Blue Chip Stamps增持至25.5%。与Diversified Retailing的合并因监管原因终止。",
+  "core": [
+    "保险业因费率不动而成本暴涨，1974年全行业承保崩溃",
+    "再保险亏损超12%，直险亏损4%，Home & Auto佛州彻底失败",
+    "纺织业务Q4转弱、仅三分之一开工率；银行依旧优秀",
+    "持有约1.2亿美元长期债券，利率波动造成账面市值大幅波动但无碍",
+    "与Diversified Retailing合并终止，Blue Chip持股增至25.5%",
+    "教训：未充分定价的扩张代价惨重，管理层承认佛州是错误"
+  ],
+  "phrases": [
+    {"en": "unsustainable profitability", "cn": "不可持续的盈利"},
+    {"en": "inexorably, inflation grinds very heavily", "cn": "通胀无情地重重碾压（赔付成本）"},
+    {"en": "a horrendous figure", "cn": "一个可怕的数字"},
+    {"en": "proved disastrous", "cn": "证明是灾难性的"},
+    {"en": "basis points", "cn": "基点（1/100个百分点）"},
+    {"en": "at times that we deem advantageous", "cn": "在我们认为有利的时机"}
+  ]
+},
+"02-berkshire-shareholder-letters/1975_Letter_197604.md": {
+  "summary": "1975年是Berkshire历史最差年份：经营利润671万美元、回报仅7.6%（自1967年来最低），且含不可重复的联邦退税。保险业创历史最差（综合成本率115.4），纺织业上半年惨淡但Q4复苏全年保本，并收购Waumbec扩产；收购K&W特种汽车化学品公司。亮点是伊利诺伊国民银行——净贷款损失仅2.4万美元（.04%），盈利是美国30大银行的4倍。巴菲特首次披露重仓股：华盛顿邮报B股93.4万股成本1063万美元，打算永久持有。",
+  "core": [
+    "1975年回报7.6%为1967年来最低，含一次性退税缓冲",
+    "保险业综合成本率115.4%，创行业历史最差；纺织业“V型”复苏保本",
+    "收购Waumbec和K&W，继续整合多元化版图",
+    "伊利诺伊国民银行表现惊人：坏账率.04%，盈利为30大行4倍",
+    "首次列示重仓股组合，华盛顿邮报B股为最大持仓，意图永久持有",
+    "选股标准与买整个企业相同：看得懂、管理诚信、价格有吸引力、行业熟悉"
+  ],
+  "phrases": [
+    {"en": "distressingly accurate", "cn": "准得令人沮丧"},
+    {"en": "\"V\" shaped ... depression", "cn": "“V型”衰退（急跌急升）"},
+    {"en": "social inflation", "cn": "社会性通胀（法律和陪审团不断扩大赔偿范围）"},
+    {"en": "Guaranty Funds", "cn": "保险担保基金（破产公司的赔付由健在公司分摊）"},
+    {"en": "the yardstick of value to a private owner", "cn": "对私人所有者价值的标尺"},
+    {"en": "carry down ... to net income", "cn": "从收入中结转到净利润的比例"}
+  ]
+},
+"02-berkshire-shareholder-letters/1976_Letter_19770321.md": {
+  "summary": "1976年经营利润1607万美元、每股16.47美元，股东权益回报17.3%，超出预期主要靠Phil Liesche团队扭转保险承保（综合成本率从115.4降至98.7）。纺织业再次失望，Waumbec整合不力；银行持续顶尖（盈利约为资产2%，坏账率.02%）；Blue Chip增持至33%。巴菲特列出重仓股明细（GEICO优先股、华盛顿邮报、Kaiser等），并明确四条选股标准，与买企业逻辑一致。提及1980年底前须剥离银行，拟通过分拆银行股票实现。",
+  "core": [
+    "保险承保成本率从115.4改善到98.7，扭亏为盈",
+    "纺织业再次低于预期，营销与产能不匹配是自身原因",
+    "银行盈利约为资产2%、坏账率.02%，继续全国第一梯队",
+    "明确四条股票选股标准与整体收购企业标准一致",
+    "持仓集中于少数优质公司，GEICO优先股浮盈巨大",
+    "计划1980年前通过分拆银行股票完成银行剥离"
+  ],
+  "phrases": [
+    {"en": "combined ratio", "cn": "综合成本率（赔付+费用，100为盈亏平衡）"},
+    {"en": "return on shareholders' equity", "cn": "股东权益回报率"},
+    {"en": "lead the parade among bankers", "cn": "在银行家中领跑"},
+    {"en": "avoiding \"stretching\" for high yield loans", "cn": "避免为高收益而“拉伸”放贷标准"},
+    {"en": "a spin-off of bank shares", "cn": "银行股票分拆"},
+    {"en": "pro-rata portions of truly outstanding businesses sometimes sell at very large discounts", "cn": "真正优秀企业的零股经常在股市上大幅折价出售"}
+  ]
+},
+"02-berkshire-shareholder-letters/1977_Letter_19780314.md": {
+  "summary": "1977年经营利润2190万美元、每股22.54美元，股东权益回报19%（含Blue Chip权益收益）。保险业继续强劲（保费从1967年2200万增至1.51亿美元），但巴菲特警告保险成本以每月约1%速度上涨（经济+社会性通胀），费率上调已放缓，承保利润率将回落。纺织业第三次预测失误仍亏损，但坚持经营的理由是当地就业和管理层诚信。蓝筹印花增持至36.5%，旗下See's糖果利润从420万增至1260万美元。",
+  "core": [
+    "保险保费8年增长近7倍至1.51亿美元，仍无增发新股",
+    "保险成本月增约1%，费率上调放缓→承保利润率将回落",
+    "纺织业连续第三年低于预期，但因就业责任和管理诚信而坚持",
+    "See's糖果8年利润增长3倍而无需追加资本",
+    "通过买入零股获得“非控股”的优秀管理——不控股反而管理结果更好",
+    "巴菲特用1955年Berkshire本身衰落史警示：单年快照不足以判断企业"
+  ],
+  "phrases": [
+    {"en": "tailwinds prevail rather than headwinds", "cn": "顺风而非逆风（做有顺风的生意）"},
+    {"en": "businesses where tailwinds prevail", "cn": "有顺风的行业"},
+    {"en": "the pendulum now is beginning to swing the other way", "cn": "钟摆正开始向另一边摆动"},
+    {"en": "a battlefield promotion", "cn": "战场提拔（指危难中接任的John Seward）"},
+    {"en": "welcome lower market prices ... as an opportunity to acquire even more of a good thing at a better price", "cn": "欢迎更低的市价，因为那是以更好价格买到更多好东西的机会"},
+    {"en": "mesmerized by prospective near term earnings", "cn": "被近期盈利前景迷住"}
+  ]
+}
+}

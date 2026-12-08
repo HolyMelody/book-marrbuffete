@@ -1,0 +1,250 @@
+{
+  "05-op-eds-articles/Our-Country-has-Faced-Far-Worse-Travails-2009.md": {
+    "summary": "这是巴菲特2009年股东信节选改写的文章。他回顾2008年金融危机，认为政府的强力干预是必要的，但警告其会有严重后果；同时用Clayton Homes的房贷经验说明「诚实首付+按收入还款」的价值。文章还指出2008年美国国债市场成为新的泡沫，长期持有近乎零收益的国债很可能是糟糕策略，最后提醒「受欢迎的投资行为」往往是糟糕的。",
+    "core": ["美国曾经历远更大的灾难，总能克服，最好的日子在前方", "政府强力干预避免了金融体系崩溃，但几乎必然带来恶性副作用如通胀", "好放贷人不押注房价上涨，只看借款人真实收入是否承受得起月供", "2008年美国国债泡沫使投资者过度低估风险，长期囤国债是糟糕策略", "产生掌声的投资行为值得警惕，伟大的决定往往只能换来打呵欠"],
+    "phrases": [
+      {"en": "a paralyzing fear has engulfed the country", "cn": "一种令人麻痹的恐惧笼罩了整个国家"},
+      {"en": "gone \"all in\"", "cn": "（扑克用语）押上全部筹码"},
+      {"en": "canary-in-the-coal-mine warning", "cn": "煤矿里的金丝雀般的预警信号"},
+      {"en": "thought of as a partnership rather than a mere stock purchase", "cn": "（文中含义）把公司当作合伙经营来看待"},
+      {"en": "clinging to cash equivalents or long-term government bonds", "cn": "死抱着现金等价物或长期政府债券不放"},
+      {"en": "the pendulum has covered an extraordinary arc", "cn": "钟摆摆动幅度极其巨大（比喻风险定价的过度摆动）"}
+    ]
+  },
+  "05-op-eds-articles/Rating-Agencies-Still-Under-the-Spotlight-2010.md": {
+    "summary": "这篇文章梳理金融危机两年后评级机构仍陷争议的原因：三大评级公司把大量抵押贷款支持证券打上AAA，事后纷纷下调并面临数十起诉讼。文章解释了评级机构商业模式的困境——发行人付费导致利益冲突，信息披露也不见得有效；欧盟和美国监管方正尝试改革，巴菲特则认为评级机构犯了几乎所有人的同样错误。",
+    "core": ["三大评级机构对数千亿美元的结构化产品给出AAA评级，是危机被放大的原因之一", "评级机构同时面临上百起诉讼，其美国防线是宪法第一修正案的言论自由保护", "发行人付费的商业模式造成内在利益冲突，是改革难点", "单纯增加信息披露无效，因为没人真正阅读或理解海量披露文件", "巴菲特认为泡沫是普遍现象，人人都看不清其中的风险"],
+    "phrases": [
+      {"en": "exacerbated the credit crisis", "cn": "加剧了信贷危机"},
+      {"en": "committed either fraud or gross negligence", "cn": "构成欺诈或重大过失"},
+      {"en": "rising prices are a narcotic that affects the reasoning power", "cn": "上涨的价格是麻醉剂，会影响各个环节的理性判断"},
+      {"en": "funded by issuers of securities seeking high ratings", "cn": "由寻求高评级的证券发行人出资"},
+      {"en": "unduly influenced in assigning ratings", "cn": "在给予评级时受到不当影响"},
+      {"en": "a pan-European Union regulatory authority", "cn": "泛欧盟监管机构"}
+    ]
+  },
+  "05-op-eds-articles/The-50-Billion-Decision-2012.md": {
+    "summary": "这是巴菲特的口述自传片段，讲述1950年代本·格雷厄姆退休时让他接管名气显赫的Graham-Newman基金，他面临「接棒偶像还是回奥马哈自立门户」的痛苦抉择。他回到奥马哈后想靠复利退休，因朋友求助而偶然创办了合伙基金——后来成为伯克希尔哈撒维。他讲述了一份 ground rules 清单说明投资哲学的重要性。",
+    "core": ["格雷厄姆主动邀请他接班，但他最终选择回奥马哈", "这是偶然起步：朋友们求他管钱，他才形成合伙制", "他认为复利保证自己一定会富有", "他拒绝购买房子如同木匠卖掉工具箱——不愿消耗资本", "在收取合伙人资金前先立下哲学层面的 ground rules，让合伙人认同或退出"],
+    "phrases": [
+      {"en": "step into the shoes of my hero", "cn": "踏进偶像的鞋子/接班当偶像"},
+      {"en": "Compound interest guarantees I'm going to get rich", "cn": "复利保证我一定会致富"},
+      {"en": "that's like a carpenter selling his toolkit", "cn": "那就像木匠卖掉了自己的工具箱"},
+      {"en": "totally accidental", "cn": "纯属偶然"},
+      {"en": "in tune with me, then let's go", "cn": "如果你认同我的理念，那就开始吧"},
+      {"en": "soft fruit thrown at me", "cn": "被扔过来的软水果（比喻公允的批评）"}
+    ]
+  },
+  "05-op-eds-articles/The-Bill-and-Warren-Show-1998.md": {
+    "summary": "1998年巴菲特与比尔·盖茨在西雅图华盛顿大学商学院面对350名学生的公开对谈实录。两人谈到如何走到今天、如何定义成功与幸福（巴菲特每天 tap-dance to work）、什么才算真正的好生意、如何用习惯塑造人生，盖茨则分享了微软的创业经历与专注。对谈中穿插关于风险、雇佣优秀人才、直面错误和回馈社会的讨论。",
+    "core": ["理性和习惯比IQ更重要——不要自我碍事是成功的关键", "定义成功：巴菲特幸福是每年做自己喜欢的事，和喜欢的人在一起", "不要为错误的理由选择事业或伙伴", "盖茨靠对早期行业的专注与先发优势建立微软", "巴菲特以坦白解雇员工的不适与盖茨共同展示成功心态"],
+    "phrases": [
+      {"en": "tap-dance to work", "cn": "蹦蹦跳跳地去上班（形容热爱工作）"},
+      {"en": "like saving up sex for your old age", "cn": "像把性攒到老年再用（讽刺先苦后甜的职业规划）"},
+      {"en": "marrying for money", "cn": "为钱结婚（比喻为错误的理由选择职业）"},
+      {"en": "the bar gets raised", "cn": "标准会不断提高"},
+      {"en": "not getting in your own way", "cn": "不自己绊住自己（不自我妨碍）"},
+      {"en": "a magnifier of brainpower", "cn": "放大脑力的工具（盖茨形容计算机）"}
+    ]
+  },
+  "05-op-eds-articles/The-Genius-of-America-2018.md": {
+    "summary": "2018年巴菲特一篇乐观主义檄文。他指出美国人均GDP的人口增速分析：人口每年增约0.8%，实际GDP增2%意味着人均GDP增1.2%，一代人（25年）可让人均GDP从5.9万增到7.9万美元。他用自己的出生年份（1930）和洛克菲勒做对比，强调创新与生产率是关键；同时承认技术进步颠覆了劳动力市场，财富没有向下渗透而是向上集中，政府应减少被淘汰者的损害。",
+    "core": ["GDP增速2%仍能带来一代人2万美元的人均收入提升，长期复利效应惊人", "创新与生产率让后代生活远胜于祖辈（洛克菲勒都比不上现在普通人）", "生产率提升同时是颠覆——曾让80%劳动力离开农场转向新行业", "过去40年富豪财富暴增29倍而普通人陷于原地，财富没有涓滴而是向上涌动", "未来既要给富人更多财富，也要给被淘汰者体面的生活"],
+    "phrases": [
+      {"en": "works wonders", "cn": "创造奇迹（指复利的小增长长期累积）"},
+      {"en": "GDP per capita is what counts", "cn": "人均GDP才是关键指标"},
+      {"en": "take for granted", "cn": "视为理所当然"},
+      {"en": "disrupted and displaced", "cn": "被颠覆和取代"},
+      {"en": "an economic treadmill", "cn": "经济上的跑步机（原地踏步、毫无积累）"},
+      {"en": "trickle down / surged upward", "cn": "涓滴而下 / 向上涌动（财富分配走向）"}
+    ]
+  },
+  "05-op-eds-articles/The-Security-I-Like-Best-1951.md": {
+    "summary": "1951年巴菲特早期推介文章，推荐GEICO（政府雇员保险公司）股票。当时汽车险业务刚从战后巨亏中恢复、股票被低估。文章列出GEICO的优势：面向政府雇员等优质客户、无代理人直接销售、费率低25%、承保利润率远超同行，且公司还未在全部50个州开展业务——增长空间巨大。",
+    "core": ["汽车保险受经济周期影响小，是必需品而非奢侈品", "GEICO无代理人、直接销售，保费比手动费率低最多30%", "GEICO承保利润率1950年18%对同业3%，且在下行期跌幅更小", "1951年前公司只在50个州中的15个经营，增长空间巨大", "以当年盈利8倍估值买入，等于没有为巨大增长潜力付费"],
+    "phrases": [
+      {"en": "ride this wave of prosperity", "cn": "乘着这波繁荣之浪"},
+      {"en": "taking it on the chin", "cn": "遭受重击"},
+      {"en": "no agents or branch offices", "cn": "没有代理人或分支机构"},
+      {"en": "diverting business from the brother-in-law", "cn": "把业务从竞争者手里抢过来"},
+      {"en": "a legitimate growth company", "cn": "名副其实的成长型公司"},
+      {"en": "no price is being paid for the tremendous growth potential", "cn": "市场没有为公司的巨大增长潜力付费"}
+    ]
+  },
+  "05-op-eds-articles/Warren-Buffett-on-the-Stock-Market-2001.md": {
+    "summary": "巴菲特2001年在Sun Valley演讲（与Carol Loomis合作成文）关于股市的深度分析。他把20世纪分成若干17年或20年段，证明道琼斯指数的暴涨暴跌与GNP增长并不相关；关键在于利率水平（经济学中的重力）和市场对未来盈利的预期。历史上反复出现的教训是：投资者总是看后视镜而非前方，长期熊市往往是因利率上升和盈利预期下滑导致估值收缩所致。",
+    "core": ["利率是经济学中的重力，微小变化会改变所有金融资产的价值", "1964-1981年GNP大增但道指原地踏步，因利率飙升至13.65%压低估值", "1981-1998年利率骤降加盈利改善，催生历史性大牛市", "市场常出现长期停滞期，即使国家经济持续增长——由投资者盲目和预期驱动", "Edgar Lawrence Smith 1924年发现的公司留存盈利复利增值逻辑是股票长期跑赢债券的核心原因"],
+    "phrases": [
+      {"en": "laying out money today to receive more money tomorrow", "cn": "今天投入金钱以在未来得到更多金钱（投资的定义）"},
+      {"en": "interest rates act as gravity", "cn": "利率如同物理学中的重力"},
+      {"en": "guided by the rear-view mirror", "cn": "被后视镜牵着走（只看过去）"},
+      {"en": "a stagnation covering some 56 years", "cn": "长达56年的停滞期"},
+      {"en": "an element of compound interest operating in favor of a sound industrial investment", "cn": "为优质工业投资带来复利效应"},
+      {"en": "stocks were known to be riskier, so why buy them unless you were paid a premium?", "cn": "股票风险更大，不付溢价买它干嘛？"}
+    ]
+  },
+  "05-op-eds-articles/What-I-Learned-in-Business-School-2001.md": {
+    "summary": "这篇短文是巴菲特关于商学院教育的反思：假设毕业时你可以选一个同学、获得其未来收入的10%，你会如何选择——这正是伯克希尔评估管理层的方式，关注的是企业五到十年的表现而非短期股价。第二条教训：不必比最笨的竞争者聪明，诀窍是让自己没有竞争者，即拥有真正有差异化的产品——顾客愿意走到街对面去买你的产品才算成功。",
+    "core": ["评估管理层如同选毕业同学——判断的是长期表现而非短期数字", "买好生意和好管理层，股票今天卖多少钱不重要", "最好的策略是没有竞争者，拥有真正差异化的产品", "能让顾客宁愿走到街对面也要买你的产品，才是真正的好生意"],
+    "phrases": [
+      {"en": "get 10 percent of his or her future earnings", "cn": "获得对方未来收入的10%（假设性奖励）"},
+      {"en": "What a company's stock sells for today... doesn't matter", "cn": "一家公司股票今天卖多少钱……并不重要"},
+      {"en": "doesn't help to be smarter than even your dumbest competitor", "cn": "比最笨的竞争者聪明也没用"},
+      {"en": "the trick is to have no competitors", "cn": "诀窍是让自己没有竞争者"},
+      {"en": "go across the street", "cn": "走到街对面去（形容品牌忠诚度极高的产品）"}
+    ]
+  },
+  "05-op-eds-articles/What-We-Can-Learn-from-Phil-Fisher-1987.md": {
+    "summary": "1987年FORBES刊登的文章，记述巴菲特80岁高龄时与菲利普·费舍尔的访谈与回忆。巴菲特将投资分析类比赛马中的速度派与血统派，说明量化分析与定性分析两条路径都能成功；他自称幸运地在早年同时遇到本·格雷厄姆（教纪律与量化）和费舍尔（教定性洞察），二者融合成了他的投资体系。费舍尔的 scuttlebutt 方法——走出去与竞争者、供应商、客户交谈——是理解生意本质的关键。",
+    "core": ["投资分析有速度派（重数字）和血统派（重质地）两大流派，都能成功", "巴菲特把格雷厄姆的量化纪律与费舍尔的定性洞察融合为自己的方法", "菲利普·费舍尔是现代成长股投资理论的奠基人之一，被巴菲特称为巨人", "费舍尔的 scuttlebutt 方法：实地走访竞争者、供应商和客户，真正理解行业运作"],
+    "phrases": [
+      {"en": "speed and class (horse handicappers)", "cn": "（赛马术语）速度派与血统派"},
+      {"en": "quantitative factors vs. a qualitative approach", "cn": "量化因素与定性方法"},
+      {"en": "Buy the best company, the best management", "cn": "买最好的公司、最好的管理层"},
+      {"en": "more than one way to get to financial heaven", "cn": "通往财务天堂不止一条路"},
+      {"en": "the \"scuttlebutt\" approach", "cn": "闲聊打探式调研方法"},
+      {"en": "Go out and talk to competitors, suppliers, customers", "cn": "走出去与竞争者、供应商、客户交谈"}
+    ]
+  },
+  "05-op-eds-articles/You-Pay-a-Very-High-Price-for-a-Cheery-Consensus-1979.md": {
+    "summary": "1979年FORBES文章，巴菲特指出当时股票被严重低估（道指跌破账面价值），但养老基金经理反而在历史上最低点把资金从股票转向收益率9-10%的债券。他批评经理们看后视镜、被过去十年股票的痛苦经验吓坏，并揭示企业高管的精神分裂：收购时肯出200%账面价值买企业，却拒绝以账面价值买同类公司股票。他把道琼斯指数比作一只降价出售的债券，论证股票远胜于债券，同时强调不确定性才是长期买家的朋友。",
+    "core": ["1978-79年股票在账面价值附近交易，而债券收益率9-10%，股票长期回报远胜", "养老基金经理在历史最低点撤出股票，犯了后视镜错误", "企业高管一边高价收购企业、一边拒绝以账面价买股票，前后矛盾", "把道指视作 Dow Bond：账面价值是面值，13%盈利是浮动票息，现价840相当于折价买入", "未来从来不清晰——你为乐观共识付出了极高代价"],
+    "phrases": [
+      {"en": "generals fighting the last war", "cn": "打上一场战争的将军（用旧经验应对新局面）"},
+      {"en": "whose bread I eat, his song I sing", "cn": "谁给饭吃就唱谁的歌（利益相关）"},
+      {"en": "a bit of schizophrenia regarding equities", "cn": "对股票持有一种精神分裂式的态度"},
+      {"en": "a Pavlovian response", "cn": "巴甫洛夫式反应（条件反射）"},
+      {"en": "a significant discount", "cn": "大幅折价"},
+      {"en": "uncertainty actually is the friend of the buyer of long-term values", "cn": "不确定性恰恰是长期价值买家的朋友"}
+    ]
+  },
+  "06-misc-letters-and-notes/berkshire-hathaway-an-owners-manual-1999.md": {
+    "summary": "巴菲特为新进股东写的伯克希尔股东手册，列出13条股东相关的经营原则并逐条加注。他强调公司虽是股份制却以合伙精神经营、董事和管理层自掏腰包持股、目标是每股内在价值最大化、审慎用债（只用递延税和浮存金两种免费杠杆）、如实报告。文章详细解释了内在价值（未来现金流折现）和会计商誉摊销与经济商誉的区别。",
+    "core": ["13条原则：合伙态度、自掏腰包、目标是每股内在价值年增15%以上、审慎负债、如实披露", "内在价值=企业剩余寿命内可取出的现金的折现值", "会计账面价值常常严重低估内在价值（如See's糖果）", "GAAP商誉摊销不等于经济商誉减少，两者不可混为一谈", "EBITDA和忽略折旧是危险做法，折旧是真实经济成本", "管理层只管资本配置和激励子公司CEO，巴菲特自比总承包商"],
+    "phrases": [
+      {"en": "we eat our own cooking", "cn": "我们自己吃自己做的饭（管理层与股东利益一致）"},
+      {"en": "a conduit through which our shareholders own the assets", "cn": "股东拥有资产的通道"},
+      {"en": "the discounted value of the cash that can be taken out of a business", "cn": "从企业可取出的现金的折现值（内在价值定义）"},
+      {"en": "deferred taxes and \"float\"", "cn": "递延税款与浮存金（两种无成本杠杆）"},
+      {"en": "to finish first, you must first finish", "cn": "要想第一，先要活到终点（保守财务的格言）"},
+      {"en": "we never play around with the scorecard", "cn": "我们从不玩弄记分牌（如实报告业绩）"}
+    ]
+  },
+  "06-misc-letters-and-notes/berkshire-past-present-and-future.md": {
+    "summary": "巴菲特回顾伯克希尔从1964年纺织厂到多元化集团的历史。他坦白三个重大错误：因八分之一美分的分歧拒绝出售伯克希尔股份而最终不得不接手；把收购的National Indemnity公司放进伯克希尔而非自己合伙基金，造成约1000亿美元价值转移；1975年又买下Waumbec纺织厂。他总结查理·芒格的蓝图——以合理价格买伟大企业胜过以好价钱买一般企业，并检讨用伯克希尔股票收购Dexter鞋业造成的灾难性损失。",
+    "core": ["拒绝Stanton的11.375美元收购要约是 monumentally stupid decision，最终不得不接手濒死纺织厂", "把好生意嫁给烂生意是最糟糕的资本配置错误", "芒格的蓝图：忘掉以好价钱买一般企业，改为以合理价钱买伟大企业", "雪茄蒂头策略不可扩展，大额资金需要建立在伟大生意之上", "用伯克希尔股票支付Dexter收购价，后来损失约57亿美元——史上最惨重的错误之一"],
+    "phrases": [
+      {"en": "a discarded cigar butt that had one puff remaining", "cn": "只剩一口烟的雪茄蒂头（巴菲特早期深度价值策略比喻）"},
+      {"en": "the dog who caught the car", "cn": "追上了车的狗（喻接手了不想要的责任）"},
+      {"en": "marry 100% of an excellent business to a 61%-owned terrible business", "cn": "把100%的好生意嫁给61%控股的烂生意"},
+      {"en": "a suicide pact", "cn": "自杀协议（形容两家纺织公司合并）"},
+      {"en": "buy wonderful businesses at fair prices", "cn": "以合理价格买伟大企业（芒格蓝图）"},
+      {"en": "irreparably destroys value", "cn": "不可挽回地破坏价值"}
+    ]
+  },
+  "06-misc-letters-and-notes/foreword-poor-charlies-almanack.md": {
+    "summary": "巴菲特为《穷查理宝典》撰写的序言。他把查理·芒格比作本杰明·富兰克林《穷理查年鉴》的继承者——富兰克林劝节俭，芒格则更进一步要求早到、严苛，并以身作则地示范复利的力量。巴菲特调侃式地给择偶建议，最后说1959年他按这套标准找到了唯一合适的伙伴——查理，四十五年的合作令他感激不尽。",
+    "core": ["芒格是富兰克林精神的升级版：若本劝节俭，查理则要求更高标准", "芒格以身作则示范复利，家人乘长途大巴而非私人飞机", "巴菲特的择偶建议：找比自己更聪明更智慧的人、慷慨、愿付出、常添乐趣", "1959年他按此标准选中了查理，四十五年合伙无一言不合"],
+    "phrases": [
+      {"en": "dispensed useful and timeless advice", "cn": "提供有用且永恒的建议"},
+      {"en": "eschewing frivolous expenditures", "cn": "避免无谓的花费"},
+      {"en": "a living lesson in compounding", "cn": "复利的活教材"},
+      {"en": "second-guess you nor sulk", "cn": "事后质疑你或闹别扭"},
+      {"en": "put up his own money and work for peanuts", "cn": "自掏腰包、拿微薄报酬干活"},
+      {"en": "they're so grateful", "cn": "她们心怀感激（富兰克林的结论）"}
+    ]
+  },
+  "06-misc-letters-and-notes/foreword-security-analysis-6th-ed.md": {
+    "summary": "巴菲特为《证券分析》第六版撰写的序言。他列出书架上最珍视的四本书：亚当·斯密《国富论》、格雷厄姆《聪明的投资者》、以及这本格雷厄姆与多德合著的《证券分析》。他回忆1950-51年在哥伦比亚大学师从格雷厄姆和多德，这本书和两位老师改变了他的人生——在此之前他虽读遍了奥马哈图书馆所有股票书籍，但没有一本真正有用。",
+    "core": ["《证券分析》与格雷厄姆、多德两位老师共同改变了巴菲特的人生", "读书虽广但没有实用方法，直到遇到哥伦比亚的两位导师", "这套方法论他沿用了57年，没有理由再去寻找别的"],
+    "phrases": [
+      {"en": "books that I particularly treasure", "cn": "我特别珍视的书籍"},
+      {"en": "their wisdom endures though their pages fade", "cn": "书页虽黄，智慧长存"},
+      {"en": "laid out a roadmap for investing", "cn": "为投资铺设了一张路线图"},
+      {"en": "my intellectual odyssey ended", "cn": "我的求知之旅在此画上句号"},
+      {"en": "there's been no reason to look for another", "cn": "没有理由再去寻找另一条路"}
+    ]
+  },
+  "06-misc-letters-and-notes/jeff-raikes-to-warren-buffett-1997.md": {
+    "summary": "1997年微软高管杰夫·赖克斯给巴菲特的一封长邮件，先从内布拉斯加大学橄榄球队的比赛闲聊开始，随后认真分析微软的商业模式。他详细拆解OEM授权费、finished goods 软件业务、每台PC的软件收入、定价权与盗版率下降空间，并担心微软的护城河比可口可乐窄——技术行业容易发生范式转移，如IBM错失PC时代。赖克斯90%以上的身家押在微软上，并感谢巴菲特的教诲。",
+    "core": ["微软商业模式简单：OEM授权费+每台PC的软件收入，90%以上利润率", "护城河差异是关键：可口可乐的护城河比技术公司宽，技术业易遭范式转移", "Lotus和WordPerfect因错失图形界面范式转移而被Office取代", "赖克斯认为巴菲特不投微软是因为对护城河宽度的判断，而非不理解业务", "赖克斯90%以上身家押注微软，并以市政债券作安全垫"],
+    "phrases": [
+      {"en": "a \"toll bridge\" analogy", "cn": "收费桥比喻（对每台PC收授权费）"},
+      {"en": "a razor that needs blades", "cn": "剃须刀需要刀片（PC需要软件）"},
+      {"en": "the width of the moat", "cn": "护城河的宽度"},
+      {"en": "paradigm shifts", "cn": "范式转移（技术行业颠覆性变革）"},
+      {"en": "cannibalize themselves", "cn": "自我蚕食（主动用新业务替代旧业务）"},
+      {"en": "a huge pile of chits", "cn": "一大堆筹码（赖克斯自嘲身家）"}
+    ]
+  },
+  "06-misc-letters-and-notes/letter-to-henry-paulson-2008.md": {
+    "summary": "2008年10月金融危机最紧要关头，巴菲特致信财长保尔森提出公共-私人合伙基金（PPPF）方案：财政部出400亿美元票据、私人投资者出100亿美元股本，合计500亿购买被严重低估的抵押贷款支持证券。该结构让私人资金承担首要损失，财政部几乎零风险且大概率盈利；后续可扩大至1000亿美元，并让普通美国人以与机构投资者同等条件参与。巴菲特表示自己愿投1亿美元并请PIMCO、Goldman等无偿协助。",
+    "core": ["PPPF方案：400亿国债票据+100亿私人股本杠杆化购买500亿抵押贷款资产", "私人股本在前排承担损失，财政部风险几乎降为零", "无杠杆10%回报加杠杆可变25%，且当前买家因缺杠杆被挤出市场", "第二轮可让普通公众以与机构同等条件认购，体现公平", "巴菲特自掏腰包愿投1亿美元（约占其非伯克希尔净资产20%）"],
+    "phrases": [
+      {"en": "dramatically reduces the risk – to almost zero", "cn": "将风险大幅降至几乎为零"},
+      {"en": "absolute seniority", "cn": "绝对优先受偿权（票据先于股本获偿）"},
+      {"en": "on the front line, eating that amount of net loss", "cn": "站在前排，先承担相应净亏损"},
+      {"en": "a \"bail-out\" price vs. an \"intelligent investor\" price", "cn": "救助价与聪明投资者价格的区别"},
+      {"en": "pro-bono basis", "cn": "无偿提供服务"},
+      {"en": "on exactly the same terms", "cn": "完全相同的条件（公众与机构平等参与）"}
+    ]
+  },
+  "06-misc-letters-and-notes/letter-to-leon-cooperman-2007.md": {
+    "summary": "2007年11月巴菲特致Leon Cooperman的短信，点评亨利·辛格尔顿和Loews两家公司。辛格尔顿是所有投资者、CEO、MBA学生都应研究的管理者，其决定100%理性。关于回购股票：只有当股价明显且大幅低于内在价值时才该回购；30年前回购的公司多为正确理由，30年后许多公司回购是追逐时髦或暗中托股价。巴菲特引用自己的格言：点名表扬，按类别批评。",
+    "core": ["回购股票的唯一正确时机：以明显且显著的折扣买回", "多数公司回购动机不纯——追时髦或暗中支撑股价", "亨利·辛格尔顿是值得所有管理者学习的典范", "表扬指名道姓，批评按类别进行——既教又不伤人"],
+    "phrases": [
+      {"en": "a manager that all investors... should study", "cn": "所有投资者都应研究的管理者"},
+      {"en": "buying dollar bills at clear cut and significant discount", "cn": "以明确且显著的折扣买进美元钞票"},
+      {"en": "attempting to be fashionable", "cn": "试图赶时髦"},
+      {"en": "subconsciously hoping to support their stock", "cn": "下意识地希望托住自家股票"},
+      {"en": "praise by name, criticize by category", "cn": "表扬指名道姓，批评按类别进行"}
+    ]
+  },
+  "06-misc-letters-and-notes/letter-to-leon-cooperman-2018.md": {
+    "summary": "2018年7月巴菲特致Leon Cooperman的短信。Cooperman将对冲基金Omega转为家族办公室并捐出大部分财富，巴菲特称赞他今天的CNBC采访表现，并说自己1969年做过类似决定。他鼓励Cooperman利用在Giving Pledge中的道德讲台影响华尔街人士重新思考捐赠优先级，还承认自己当初要求他承诺捐出50%时要得太少，欣慰对方纠正了这个错误。",
+    "core": ["Cooperman将对冲基金转为家族办公室是正确选择，巴菲特1969年有过同样经历", "富人应借Giving Pledge的道德影响力带动华尔街人士捐赠", "巴菲特自认当初要价太低，欣慰Cooperman捐得更多"],
+    "phrases": [
+      {"en": "a hedge fund to family office conversion", "cn": "从对冲基金转型为家族办公室"},
+      {"en": "the course you have followed", "cn": "你所走过的道路（人生选择）"},
+      {"en": "rethink their priorities", "cn": "重新思考他们的优先级"},
+      {"en": "the moral podium on which you stand", "cn": "你所站立的道德讲台"},
+      {"en": "correcting for my error", "cn": "纠正我（巴菲特）的错误"}
+    ]
+  },
+  "06-misc-letters-and-notes/the-superinvestors-of-graham-and-doddsville-1984.md": {
+    "summary": "1984年巴菲特在哥伦比亚商学院纪念《证券分析》出版50周年演讲的文章。面对有效市场假说，他用掷硬币比喻论证：若有一群投资者长期跑赢标普500而不可能是运气，那就该找出智力来源的集中——Graham-and-Doddsville。他列举沃尔特·施洛斯、Tweedy Browne、巴菲特合伙基金等十位超级投资者的多年经审计业绩，证明价值投资方法有效，并批评学术界背离价值投资。",
+    "core": ["用掷硬币比喻反驳长期跑赢只能靠运气的有效市场论", "寻找智力起源：成功者集中于同一小圈子（格雷厄姆-多德村）", "价值投资者只关注两个变量：价格与价值，不谈beta和CAPM", "施洛斯、Tweedy Browne、BPL等十人经审计的长期业绩证明方法有效", "学术界30年来反而背离价值投资，地平说学会仍会繁荣"],
+    "phrases": [
+      {"en": "beat the market year after year", "cn": "年复一年跑赢市场"},
+      {"en": "discrepancies between the value of a business and the price of small pieces", "cn": "企业价值与市场零散股价之间的差异"},
+      {"en": "search for discrepancies", "cn": "寻找估值差异"},
+      {"en": "focus on two variables: price and value", "cn": "只关注两个变量：价格与价值"},
+      {"en": "a perverse human characteristic", "cn": "人类一种反常的性格特征"},
+      {"en": "going by the book", "cn": "循规蹈矩地投资"}
+    ]
+  },
+  "06-misc-letters-and-notes/walter-schloss-letters.md": {
+    "summary": "巴菲特1975年和1994年两封给合伙人的信，介绍沃尔特·施洛斯的投资业绩。施洛斯1955年离开格雷厄姆-纽曼后白手起家，仅凭月度股票指南、借来的办公室和一群移民后裔合伙人在纽约打拼，28年复利回报年化16%-21%（不同口径），同期标普仅8.4%年化。他下行年份少于大盘，显示逆风中的韧性；1994年巴菲特感叹施洛斯全年办公费用仅1.1万美元却赚1900万美元，称他是资本主义地板上的雪茄蒂头里淘金的典范。",
+    "core": ["施洛斯28年（1955-83）合伙基金年化回报16%-21%，远超同期标普500的8.4%", "施洛斯在熊市年份跑赢大盘，具备全天候与逆风更强的特质", "极简运营：全年办公室费用1.1万美元，固定资产账面2605美元", "施洛斯沿用格雷厄姆的深度价值/雪茄蒂头方法，买入大量冷门小盘股", "巴菲特借施洛斯案例说明朴素纪律可战胜华丽机构"],
+    "phrases": [
+      {"en": "a monthly stock guide", "cn": "一份月度股票指南（施洛斯唯一工具）"},
+      {"en": "a man for all seasons", "cn": "四季皆宜的人（各类市况都能应对）"},
+      {"en": "special strength when facing a head wind", "cn": "顶风作战时格外强劲"},
+      {"en": "rummaging among the cigar butts on the floor of capitalism", "cn": "在资本主义的地板上翻找雪茄蒂头"},
+      {"en": "temples filled with paintings, staff and computers", "cn": "挂满名画、配齐员工和电脑的豪华办公室（讽刺华尔街机构）"},
+      {"en": "a tribute to Ben as a teacher, Walter as a student", "cn": "对本·格雷厄姆这位老师、沃尔特这位学生的致敬"}
+    ]
+  },
+  "06-misc-letters-and-notes/warren-buffett-response-to-jeff-raikes-1997.md": {
+    "summary": "1997年8月巴菲特回复赖克斯邮件的电子回信。先就内布拉斯加对华盛顿的橄榄球赛打趣，然后认真回应赖克斯关于微软的分析：微软如同通信流上的版税，随支流汇入亚马逊般不断增值，但巴菲特无法精确校准自己的确信度（80%还是55%），因此宁可采取无被叫球策略只等肥球（即只投自己能力圈内的好生意）。他引用泰德·威廉姆斯的《击球科学》，把投资比作只挥击 happy zone 内的好球。",
+    "core": ["微软像通信流上的版税，巴菲特承认很难被看空", "巴菲特不投微软因无法校准确信度——宁等好球也不挥坏球", "投资如打击：只在 happy zone（自己的能力圈）挥棒", "你的 happy zone 与我的不同，但你在我的好球区可能比我打得更好"],
+    "phrases": [
+      {"en": "a royalty on a communication stream", "cn": "通信流上的版税（微软商业模式比喻）"},
+      {"en": "tributaries turned the stream into an Amazon", "cn": "支流把小溪汇成了亚马逊河"},
+      {"en": "a no-called-strikes game", "cn": "无被叫球比赛（只挥自己看好的球）"},
+      {"en": "just wait for the fat one", "cn": "只等那颗肥球"},
+      {"en": "the \"happy zone\"", "cn": "快乐区（泰德·威廉姆斯术语，指最擅长击打的球区）"},
+      {"en": "to calibrate whether my certainty is 80% or 55%", "cn": "校准我的确信度是80%还是55%"}
+    ]
+  }
+}

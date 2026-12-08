@@ -1,0 +1,371 @@
+{
+"06-misc-letters-and-notes/non-buffett/1965_Letter(4)_19651109_Kenneth V. Chace.md": {
+  "summary": "这封由巴菲特代笔的董事长信是巴菲特接手伯克希尔前后的过渡文件，宣布凯内斯·蔡斯（Kenneth V. Chace）接替Seabury Stanton出任总裁。1965财年净利润227.9万美元，主要通过关闭亏损工厂、压缩库存、偿还250万美元银行贷款、回购12万股股票以及投资新机器降本增效来改善财务状况。信中说明即使有亏损结转免税，公司仍按应缴税额计提，以免误导投资者。",
+  "core": [
+    "关闭亏损的King Philip工厂、清理库存和贷款以恢复财务健康",
+    "通过回购自身股票减少股本、提高每股净资产",
+    "在税收亏损结转期仍按应纳税额计提费用，以求利润表真实"
+  ],
+  "phrases": [
+    {"en": "loss carryovers", "cn": "税务亏损结转（可用于抵扣未来盈利）"},
+    {"en": "charged to a reserve previously established", "cn": "计入此前已设立的准备金"},
+    {"en": "complete the liquidation of our unprofitable plants", "cn": "完成对亏损工厂的清算处置"},
+    {"en": "in a continuing effort to reduce costs and to improve quality", "cn": "持续降低成本并提升质量"},
+    {"en": "substantial backlogs of unfilled orders", "cn": "大量未交付订单积压（订单充足）"}
+  ]
+},
+"06-misc-letters-and-notes/non-buffett/1966_Letter(4)_19661202_Kenneth V. Chace.md": {
+  "summary": "这封信回顾了1961–1966六年经营历程：纺织业周期性极强，公司在1966年恢复盈利并重建了1960年的财务实力。股东净资产下降22%主要因为回购了六成股份，公司把闲置资金用于回购并考虑暂时投资于可交易证券。信中还决定恢复分红政策，并说明强财务状况是抵御周期和抓住收购机会的前提。",
+  "core": [
+    "纺织业是高度周期性行业，六年间盈利与亏损交替",
+    "通过大规模回购股票提高每股净资产，股东利益受益",
+    "保持充足营运资本以应对周期、收购机会和技术变革风险"
+  ],
+  "phrases": [
+    {"en": "a highly cyclical as the textile business", "cn": "像纺织业这样高度周期性的行业"},
+    {"en": "restoration of our financial strength", "cn": "财务实力的恢复"},
+    {"en": "a reasonable proportion of current after-tax earnings", "cn": "当期税后利润的合理比例"},
+    {"en": "render obsolete", "cn": "使……过时（指设备被淘汰）"},
+    {"en": "virtually unobtainable for acquisition purposes", "cn": "几乎无法为收购目的获得资金"},
+    {"en": "the threat of technological change is ever present", "cn": "技术变革的威胁始终存在"}
+  ]
+},
+"06-misc-letters-and-notes/non-buffett/1967_Letter(5)_19680308_Kenneth V. Chace.md": {
+  "summary": "公司改用日历年度报表，纺织业销售额从4900万美元降至3900万美元，市场持续低迷，公司被迫减产并关闭了需求枯竭的King Philip D棉布厂。积极的一面是1967年3月收购的两家保险公司（National Indemnity和National Fire & Marine）盈利大增，在行业承保亏损时仍实现可观盈利。信中表达了扩大多元化盈利来源、摆脱单一纺织业周期的战略决心。",
+  "core": [
+    "纺织市场持续低迷，纯棉细布（fine combed lawn）需求被涤纶取代，遂关闭该厂",
+    "保险子公司成为新的盈利引擎，提供独立于纺织业的收益来源",
+    "公司目标是建立多元化盈利能力，避免重蹈1956–1966年平均资本回报为负的覆辙"
+  ],
+  "phrases": [
+    {"en": "a very definitive increase in demand", "cn": "需求出现明确的增长"},
+    {"en": "grace the greatest resistance to the depressed conditions", "cn": "在萧条行情中表现出最大的抗跌性"},
+    {"en": "unclear whether conversion would be economical", "cn": "设备改造不经济（original: 'making a conversion attempt uneconomical'）"},
+    {"en": "earning power commensurate with the capital employed", "cn": "与所投入资本相称的盈利能力"},
+    {"en": "re-insurance arrangements", "cn": "再保险安排"},
+    {"en": "we will not hesitate to borrow money to take advantage of attractive opportunities", "cn": "为抓住有利机会我们不惜举债"}
+  ]
+},
+"06-misc-letters-and-notes/non-buffett/1968_Letter(4)_19690312_Kenneth V. Chace.md": {
+  "summary": "1968年纺织和保险业务盈利均有改善：Home Fabrics和男装衬里销量增长14%，保险公司在行业整体承保亏损时仍实现盈利，但回报率仍不令人满意。公司决定逐步退出竞争激烈的Box Loom漂白坯布业务，并首次进入出版业——年末收购了Sun Newspapers和Blacker Printing两家公司。证券投资组合中还有约640万美元的未实现升值，作为收购储备。",
+  "core": [
+    "Home Fabrics和Menswear Linings是公司最稳定盈利的领域",
+    "退出长期问题不断的Box Loom坯布业务，聚焦有竞争优势的领域",
+    "首次进入出版业（Sun Newspapers），迈出多元化第一步",
+    "保险业务坚持有盈利的承保原则而非盲目追求规模"
+  ],
+  "phrases": [
+    {"en": "the emphasis continues to be on underwriting at a profit rather than volume", "cn": "重点仍是盈利承保而非单纯追求规模"},
+    {"en": "phase out our operation", "cn": "逐步退出该业务运营"},
+    {"en": "unrealized market appreciation", "cn": "未实现的市场升值"},
+    {"en": "an initial entry into the publishing business", "cn": "首次进入出版业"},
+    {"en": "retaining all earnings in the insurance subsidiaries", "cn": "将保险子公司全部利润留存再投资"}
+  ]
+},
+"06-misc-letters-and-notes/non-buffett/1969_Letter(6)_19700403_Kenneth V. Chace.md": {
+  "summary": "这封信标志多元化战略初见成效：尽管纺织业深陷衰退（销量下降12%、两周停工），公司凭借保险和银行业务实现了超过10%的净资产回报率，而纺织业务回报不足5%。公司以2500万美元收购了伊利诺伊国民银行97.7%股份——该行由Eugene Abegg从25万美元净资产做到1700万美元。两年间公司清算了全部可交易证券，获利逾500万美元税后，为收购提供了资金。",
+  "core": [
+    "多元化战略成功：整体回报超10%，远超纺织业务不足5%的回报",
+    "收购伊利诺伊国民银行，进入银行业，盈利能力接近全国顶尖水平",
+    "保险业务在行业普遍承保亏损时仍创纪录盈利，坚持'盈利承保'原则",
+    "纺织业衰退加深，依赖政府刺激经济才能复苏"
+  ],
+  "phrases": [
+    {"en": "an over-all return of more than 10% on average stockholders' equity", "cn": "平均股东权益回报率超过10%"},
+    {"en": "underwriting for a profit", "cn": "以盈利为目标的承保（核心保险原则）"},
+    {"en": "an all-in wager on the American economy", "cn": "对美国经济的全面押注（指铁路收购）"},
+    {"en": "borrowed money to finance acquisitions was generally most difficult to obtain", "cn": "当时举债融资收购极为困难"},
+    {"en": "we do not envision that it will exceed $1 million pre-tax", "cn": "我们预计税前亏损不超过100万美元"}
+  ]
+},
+"06-misc-letters-and-notes/non-buffett/2014_Letter(3)_20150227_Charles T. Munger.md": {
+  "summary": "芒格为庆祝伯克希尔50周年撰写的独立评论，系统总结了巴菲特创立的'伯克希尔体系'：极度分权的子公司自治、总部极简、保险子公司提供'浮存金'、现金收购、几乎不卖子公司、不分红等15条原则。他分析了伯克希尔成功的四大因素——巴菲特个人特质、体系设计、运气和狂热的股东支持，并指出最大的错误是'没买'（omission）而非'买错'（commission）。芒格预测即使巴菲特离开，体系仍能保持超额回报，并建议其他大公司借鉴这一反官僚模式。",
+  "core": [
+    "伯克希尔体系：总部极简+子公司高度自治+现金收购+重视长期主义",
+    "成功关键是巴菲特的专注（focus）——像Roger Federer集中训练最强项一样",
+    "'良性循环'：自主性吸引优秀子公司和CEO，反过来减少总部负担",
+    "最大错误是机会成本：未买入沃尔玛等'几乎确定'的机会",
+    "结论：伯克希尔模式可在其他公司复制，反对大公司官僚主义"
+  ],
+  "phrases": [
+    {"en": "a diffuse conglomerate, averse only to activities about which it could not make useful predictions", "cn": "一个松散的联合大企业，只排斥无法做出有用预测的业务"},
+    {"en": "very extreme autonomy", "cn": "极度的自主权"},
+    {"en": "a 'virtuous circle'", "cn": "'良性循环'"},
+    {"en": "errors of omission", "cn": "遗漏错误（该做没做的错）"},
+    {"en": "almost inhuman patience", "cn": "近乎非人的耐心"},
+    {"en": "the heavy freight was carried by", "cn": "主要功劳归于……"}
+  ]
+},
+"07-charlie-rose-interviews/bill-gates-and-warren-buffett-2017.md": {
+  "summary": "2017年巴菲特与比尔·盖茨同台对谈，回顾两人25年友谊、Giving Pledge发展到156个成员、巴菲特'你能控制时间'的日程哲学和能力圈概念。盖茨谈人工智能将成为'最好的助手'，巴菲特谈到核武器、生物恐怖主义和网络战是美国面临的最大威胁。两人讨论贸易的利弊——贸易总体有益但会'碾压'个别工人，政府应帮助受伤者；巴菲特还批评不平等现象日益严重，富人占有的财富增长远超工薪阶层。",
+  "core": [
+    "Giving Pledge已发展到156个成员并走向国际化",
+    "巴菲特日程表上刻意留白——时间是唯一无法购买的资产",
+    "能力圈（circle of competence）：只需理解5%的企业，关键是知道边界在哪",
+    "贸易利大于弊但会伤害个别工人，政府应提供再培训或收入保障",
+    "最大威胁是大规模杀伤性武器、合成生物和网络攻击",
+    "不平等加剧：富豪财富25年增长25倍，而普通人收入停滞"
+  ],
+  "phrases": [
+    {"en": "hit it off immediately", "cn": "一见如故"},
+    {"en": "your circle of competence", "cn": "你的能力圈"},
+    {"en": "it's not a proxy of your seriousness that you fill every minute in your schedule", "cn":"日程表排满并不代表你认真（反而要留白思考）"},
+    {"en": "the benefits are diffused and invisible", "cn": "贸易的好处是分散且看不见的"},
+    {"en": "the road kill", "cn": "'路杀'——贸易中被牺牲的个体"},
+    {"en": "move the needle", "cn": "产生实质影响（伯克希尔4000亿美元体量下10亿美元都难'拨动指针'）"}
+  ]
+},
+"07-charlie-rose-interviews/remembering-don-keough-2015.md": {
+  "summary": "2015年可口可乐前总裁唐·基奥（Don Keough）去世后，罗斯与四位故友——可口可乐CEO牟大昌、圣母大学校长John Jenkins、Special Olympics主席Timothy Shriver和巴菲特——共同缅怀。基奥被称为'人人爱他'的人，定义自己角色为'每天早晨去公司后把品牌再擦亮一点'，教导'保持警惕、避免自满'。巴菲特回忆了1960年代两家只隔100英尺的邻里情谊、基奥没有接受当年1万美元投资的故事，以及可口可乐股票的收购轶事。",
+  "core": [
+    "基奥被公认为'最爱人'的领导者，影响了可口可乐、圣母大学、Special Olympics等多个领域",
+    "品牌观：'每天早晨上班我都去把品牌再擦亮一点'",
+    "'保持神经紧张'（Stay nervous）——成功让人警惕傲慢和自满",
+    "巴菲特与基奥55年邻里友谊，基奥当年拒绝了巴菲特的1万美元投资请求",
+    "基奥与Roberto Goizueta是'2+2远大于4'的完美搭档"
+  ],
+  "phrases": [
+    {"en": "polish the brand a little more each day", "cn": "每天把品牌再擦亮一点"},
+    {"en": "stay nervous, avoid complacency and hubris", "cn": "保持警觉，避免自满和傲慢"},
+    {"en": "your brain is like a sponge", "cn": "你的大脑像海绵一样不断吸收知识"},
+    {"en": "a perfect combination", "cn": "完美的组合搭档"},
+    {"en": "the cat was out of the bag", "cn": "秘密泄露了（巴菲特买可口可乐股票被基奥点破）"},
+    {"en": "where there's no risk, there's no reward", "cn": "没有风险就没有回报"}
+  ]
+},
+"07-charlie-rose-interviews/tap-dancing-to-work-2012.md": {
+  "summary": "2012年巴菲特与《财富》杂志传奇记者Carol Loomis对谈，源于她的文章集《Tap Dancing to Work》。巴菲特借此机会呼吁国会对年收入超100万美元者征收30%最低税率、超1000万美元征收35%，因为美国400个最高纳税人平均收入2亿美元却有一半实际税率低于20%。他还谈到股东信是写给两个姐姐的、每年重写十遍，以及父亲和格雷厄姆曾劝他'别做证券生意'但他仍选择入行。",
+  "core": [
+    "富人税收不公：400个最高收入者中6人纳税为零，平均税率远低于办公室普通员工",
+    "主张对超百万美元收入设最低税率，不等税改完成立即执行",
+    "股东信的写作对象是两个不懂金融的姐姐——'如果位置互换我想知道什么'",
+    "父亲和格雷厄姆都劝他别做证券，但他选择'先开始再说'",
+    "股东信由他手写、Carol Loomis润色，已坚持40多年"
+  ],
+  "phrases": [
+    {"en": "a minimum tax for the wealthy", "cn": "针对富人的最低税率"},
+    {"en": "I would set it at", "cn": "（用于提出具体数值建议）"},
+    {"en": "tap dancing to work", "cn": "'蹦蹦跳跳地去上班'——形容热爱工作"},
+    {"en": "metaphorically gone for a year", "cn": "（姐姐们）假设一年没有金融知识更新"},
+    {"en": "get started", "cn": "先开始做（巴菲特反驳'等更好时机'的心态）"},
+    {"en": "my least favorite part of the report", "cn": "（编辑批注）我最不喜欢的部分"}
+  ]
+},
+"07-charlie-rose-interviews/the-600-billion-challenge-2010.md": {
+  "summary": "2010年6月，巴菲特、比尔和梅琳达·盖茨宣布'捐赠誓言'（Giving Pledge）：邀请美国最富有的人承诺在生前或身后捐出至少一半净资产用于慈善，总潜在规模达6000亿美元。这只是道德承诺而非法律合同，旨在鼓励富人尽早思考慈善。此前数次慈善晚宴的情感氛围让发起人看到富人分享捐赠故事的巨大价值，首批已有布罗德、Doerr等四人响应。",
+  "core": [
+    "Giving Pledge是道德承诺而非法律义务——'我不想要28个免责条款的40页文件'",
+    "目标是让富人'现在就开始思考捐赠'而非推迟到晚年",
+    "捐赠哲学因人而异，重要的是'被激励去思考'",
+    "晚宴上的坦诚分享产生'传染性'，让参与者坚定捐赠决心",
+    "巴菲特将捐赠视为'兑现储蓄存单'——那些纸片终将改变他人的生活"
+  ],
+  "phrases": [
+    {"en": "moral obligation, not a legal pledge", "cn": "道德承诺，而非法律契约"},
+    {"en": "get over the hurdle", "cn": "跨过心理障碍（尽早决定捐赠）"},
+    {"en": "claim checks on something in the future", "cn": "未来某物的提货单（指股票将来可兑现为慈善捐款）"},
+    {"en": "they really opened up", "cn": "他们真的敞开心扉了"},
+    {"en": "a mind shift", "cn": "思维转变（从赚钱到捐赠）"},
+    {"en": "double the impact", "cn": "捐赠影响力翻倍"}
+  ]
+},
+"07-charlie-rose-interviews/the-giving-pledge-2015.md": {
+  "summary": "2015年夏威夷Sun Valley对话回顾Giving Pledge五年发展：已达137名承诺者、14个国家，正在扩展到年轻一代和下一代成员。巴菲特坦言最难招募的是'打算把钱带进棺材'的人，但对方给出的是99%捐赠比例。他强调承诺信的重要性——未来的人会像读洛克菲勒传记一样读这些信。他还透露自己在基金会的角色就是'签支票'，真正的工作由比尔、梅琳达和孩子们完成。",
+  "core": [
+    "Giving Pledge已扩展至137人、14国，并专门为年轻成员设'下一代小组'",
+    "招募方式是晚宴分享而非推销；个人化的捐赠哲学信件最有说服力",
+    "年轻一代（31岁等）的加入将对未来捐赠产生巨大影响",
+    "巴菲特认为捐赠比赚钱更难——慈善没有市场反馈机制",
+    "'所有生命价值平等'是巴菲特捐赠的核心信念"
+  ],
+  "phrases": [
+    {"en": "pledge to give away at least 50% of their wealth", "cn": "承诺捐出至少一半财富"},
+    {"en": "peer to peer", "cn": "同辈之间（平等交流而非推销）"},
+    {"en": "no one-upmanship", "cn": "没有攀比心理"},
+    {"en": "putting their money in their coffin with them", "cn": "'把钱带进棺材'——拒绝捐赠的人"},
+    {"en": "hit a chord", "cn": "打动人心（找对理由）"},
+    {"en": "a voluntary thing", "cn": "完全自愿的选择"}
+  ]
+},
+"07-charlie-rose-interviews/warren-buffett-2007.md": {
+  "summary": "2007年对话中，巴菲特回顾了2006年伯克希尔创纪录的净资产增长（美国历史上仅次于埃克森的纪录），并解释了'规模是业绩的锚'——3500亿美元体量下10亿美元也难以'拨动指针'。他谈到巴菲特式慈善午餐已在eBay拍出61万美元，股东信写给'假设一年没接触金融的姐姐们'。谈及《华尔街日报》收购传闻，他分析报纸的核心价值是'B因素'——带来的社会地位和影响力，而非仅现金流。",
+  "core": [
+    "规模越大越难跑赢：100亿美元的收益对3500亿市值只相当于0.25%",
+    "伯克希尔目标是'购买更多一切'——73家企业、持续收购有优秀管理者的好生意",
+    "报纸的特殊价值：不仅是现金流，更是所有权带来的'重要性'（B因素）",
+    "《华尔街日报》成功源于巴尼·基尔戈创造的'全国性城市'概念",
+    "收购标准明确（税前年盈利7500万美元以上），用慈善午餐替代传统推销"
+  ],
+  "phrases": [
+    {"en": "size is the anchor to performance", "cn": "规模是业绩的锚（越大越难增长）"},
+    {"en": "doesn't move the needle", "cn": "不足以产生实质影响"},
+    {"en": "the gift that keeps giving", "cn": "持续产出回报的礼物（好生意）"},
+    {"en": "a lifetime deal", "cn": "终身持有（收购不卖）"},
+    {"en": "instant significance, prominence", "cn": "立即获得的重要性和声望"},
+    {"en": "we have an entrance strategy; we don't have an exit strategy", "cn": "我们只有进入策略，没有退出策略"}
+  ]
+},
+"07-charlie-rose-interviews/warren-buffett-2008.md": {
+  "summary": "2008年10月金融危机最深处，巴菲特在圣地亚哥宣布向GE投资30亿美元，并阐述危机应对逻辑：'别人恐惧时我贪婪'，财政部应以市场价格购买抵押贷款支持证券——因为美国政府借贷成本极低、偿债能力无限，这是一笔'投资'而非'支出'。他将当前局势比作'经济珍珠港'，批评衍生品是'金融大规模杀伤性武器'，并认为救助方案虽不完美但必须尽快通过。",
+  "core": [
+    "危机中现金才是真正的王者——'现金只有闲置时才是王，否则它什么都不买'",
+    "财政部应按市价购买不良资产：政府有廉价无限融资能力，这些资产长期会升值",
+    "救助本质是救美国经济而非华尔街，股东损失远小于'公共品'价值",
+    "衍生品缺乏资本金约束，是金融大规模杀伤性武器",
+    "支持RFC式政府投资实体，但当前首要任务是提供流动性"
+  ],
+  "phrases": [
+    {"en": "be greedy when others are fearful", "cn": "别人恐惧时我贪婪（反向投资名言）"},
+    {"en": "an economic Pearl Harbor", "cn": "经济珍珠港（形容危机严重性）"},
+    {"en": "financial weapons of mass destruction", "cn": "金融大规模杀伤性武器（形容衍生品）"},
+    {"en": "de-leveraging", "cn": "去杠杆化（机构压缩资产负债）"},
+    {"en": "approximately right rather than precisely wrong", "cn": "宁要大致正确，不要精确错误"},
+    {"en": "they're not spending it, they're investing it", "cn": "政府买资产不是花钱，是投资"}
+  ]
+},
+"07-charlie-rose-interviews/warren-buffett-2009.md": {
+  "summary": "2009年11月，巴菲特在哥伦比亚大学演讲后接受采访，宣布以260亿美元收购Burlington Northern Santa Fe铁路——他称之为'对美国经济的全面押注'。他回顾了危机中GE、Goldman Sachs投资的成功，认为恐慌已过但公众心理仍未恢复。关于现金，他强调'现金永远不是好投资'，拥有好生意远胜持有现金。还解释了伯克希尔B股50:1拆股的原因——让小股东与大股东享受同等待遇。",
+  "core": [
+    "收购BNSF铁路：一个100年、400吨货物用1加仑柴油运输470英里的'护城河'生意",
+    "'恐慌已过'——但美国公众的储蓄习惯和消费心理仍在恢复中",
+    "'现金永远是糟糕的投资'——除非作为氧气般的安全储备",
+    "B股拆股是为了让小股东获得与大股东相同的收购对价",
+    "长期看美国经济必然向好，历史证明每次危机后都更强大"
+  ],
+  "phrases": [
+    {"en": "all-in wager on the American economy", "cn": "对美国经济的全押注"},
+    {"en": "a low-level grumble", "cn": "（芒格的）低级别咕哝——对巴菲特而言是最高认可"},
+    {"en": "a reasonable return is good enough", "cn": "合理回报就足够了（不再追求暴利）"},
+    {"en": "cash is always a bad investment", "cn": "现金永远是糟糕的投资"},
+    {"en": "we have used most of our powder", "cn": "我们已用掉大部分'火药'（弹药/资金）"},
+    {"en": "the hangover", "cn": "宿醉（比喻危机后遗症）"}
+  ]
+},
+"07-charlie-rose-interviews/warren-buffett-2011-aug.md": {
+  "summary": "2011年8月，巴菲特在奥马哈就《纽约时报》专栏'别再娇惯超级富人'接受采访。他披露自己和办公室员工的实际税率对比：员工平均36%而他仅17.4%，因为资本利得和股息只征15%且无工资税。他批评国会债务上限之争如同'把方向盘扔掉'，并反对标准普尔下调美国AAA评级——'我们能印钞，真正要担心的是印钞机失灵'。他主张对年收入超100万美元者立即提高税率，包括股息和资本利得。",
+  "core": [
+    "税收不公的具体数据：Top 400收入者1992年来收入增长5倍但税率从29%降至21%",
+    "资本利得税率15%远低于工资税率，且不缴工资税——这是富人税率低的根源",
+    "反对'共享牺牲'的说法：富人并未做出任何牺牲",
+    "债务上限之争是'扔掉方向盘'——两败俱伤，最终美国还是会解决",
+    "美国AAA评级不应下调：美元可无限印制，真正风险在于滥印贬值"
+  ],
+  "phrases": [
+    {"en": "Stop coddling the super rich", "cn": "别再娇惯超级富人（专栏标题）"},
+    {"en": "shared sacrifice", "cn": "共同牺牲"},
+    {"en": "throw out the steering wheel", "cn": "扔掉方向盘（比喻政治极端对抗）"},
+    {"en": "the printing press becoming dysfunctional", "cn": "印钞机失灵（美国真正的风险）"},
+    {"en": "they're not going to commit suicide", "cn": "他们不会自杀（指美国政府终会解决问题）"},
+    {"en": "a lot of mush", "cn": "一堆稀泥（形容国会应对方案）"}
+  ]
+},
+"07-charlie-rose-interviews/warren-buffett-2011-sep.md": {
+  "summary": "2011年9月采访中，巴菲特宣布伯克希尔首次回购股票（此前说'除非低于内在价值否则不回购'），并解释回购逻辑：只有当股票价格低于内在价值时才回购，相当于'为留下的股东做了好事'。他同时投资了美国银行，并拒绝评论具体股票。谈到卖出子公司，他说'如果我有十个孩子一个有点慢我也不会送人'——除非永久亏损或严重劳工问题，否则绝不卖。关于经济，他认为房地产库存尚未出清，失业率要等住房开工回到100万套才会显著下降。",
+  "core": [
+    "首次宣布回购：只有股价低于内在价值才回购，且事先公开告知",
+    "回购的本质是'买自己更便宜的生意'，好处归留守股东",
+    "永不卖出子公司：'十个孩子一个笨我也不会送人'",
+    "美国银行的问题是前任管理层'历史遗留错误'，现任CEO正在解决",
+    "住房库存未出清是复苏最大障碍，住宅开工需回到100万套才能降失业率",
+    "美联储货币政策'弹药已用完'，进一步宽松意义有限"
+  ],
+  "phrases": [
+    {"en": "selling at a discount to their intrinsic value", "cn": "低于内在价值出售"},
+    {"en": "doing the shareholders a favor", "cn": "为股东做了件好事"},
+    {"en": "unwinding some of the sins of a previous management", "cn": "清理前任管理层的'罪孽'（历史包袱）"},
+    {"en": "put his foot to the floor", "cn": "把油门踩到底（形容美联储宽松）"},
+    {"en": "played out about as far as it can", "cn": "（货币政策）已基本用尽"},
+    {"en": "we were in the bar drinking", "cn": "我们在酒吧狂饮（比喻经济泡沫期）"}
+  ]
+},
+"07-charlie-rose-interviews/warren-buffett-pt1-2006.md": {
+  "summary": "2006年7月第一部分，以奥马哈实地采访形式回顾巴菲特生平：出生于1930年大萧条时期、父亲Howard是国会议员、少年时在祖父杂货店赚取第一桶金、在哥伦比亚大学师从本杰明·格雷厄姆学习价值投资。展示了他办公室里的各种珍藏——吉列剃须刀专利、内布拉斯加大学橄榄球战绩、伯克希尔首次买入股票的交易记录。他解释了不拆股的原因是'我们不想吸引被拆股吸引的那种买家'，并详述格雷厄姆三大投资原则：把股票当生意看、市场是仆人而非导师、永远留安全边际。",
+  "core": [
+    "格雷厄姆三原则：股票是生意的一部分、市场为你服务而非指导你、安全边际",
+    "能力圈与专注：'我把心思集中在最重要的事上'",
+    "伯克希尔不拆股是为了吸引长期投资者而非投机者",
+    "吉列剃须刀是'持久竞争优势'的典范——100年占全球70%市场",
+    "父亲Howard是他最大的榜样——'我一辈子没见过他做任何不能上报纸头条的事'"
+  ],
+  "phrases": [
+    {"en": "value investing", "cn": "价值投资"},
+    {"en": "a margin of safety", "cn": "安全边际"},
+    {"en": "the stock market is there to serve you, not to instruct you", "cn": "股市是为你服务的，不是指导你的"},
+    {"en": "durable competitive advantage", "cn": "持久竞争优势（护城河）"},
+    {"en": "wired for it", "cn": "天生适合（某种工作/模式）"},
+    {"en": "we don't want to encourage the kind of buyer who is excited by stock splits", "cn": "我们不想吸引被拆股刺激的那种买家"}
+  ]
+},
+"07-charlie-rose-interviews/warren-buffett-pt2-2006.md": {
+  "summary": "2006年7月第二部分，通过伯克希尔年会问答回顾公司历史：1962年合伙基金起家、1965年接管纺织公司（后悔没及时退出）、1967年收购保险业务、1973年重仓《华盛顿邮报》。巴菲特承认纺织业务是'根本性错误'——如果那些投资不放在伯克希尔而单独持有，财务结果会好得多。他回忆1973年《华盛顿邮报》股价从38美元跌到16美元时买入10%股份的过程——当时整个公司市值仅1亿美元，但其旗下资产分拆价值约5亿美元。",
+  "core": [
+    "伯克希尔起源：1962年1.05万美元合伙基金→1965年纺织→1967年保险→逐步多元化",
+    "纺织业务是最大错误：拖累伯克希尔20年，若独立运营会好得多",
+    "《华盛顿邮报》1973年案例：用1亿美元买下价值5亿美元的资产组合",
+    "保险业务是增长引擎——提供'浮存金'用于投资和收购",
+    "年会问答制体现'无过滤器'的股东沟通文化"
+  ],
+  "phrases": [
+    {"en": "I was like a duck floating on a pond when it was raining", "cn": "我像雨中浮水的鸭子（好运气被误认为能力）"},
+    {"en": "I kind of stick with things", "cn": "我倾向于坚持到底（性格缺陷）"},
+    {"en": "shark-infested waters", "cn": "鲨鱼出没的水域（比喻资产极度低估）"},
+    {"en": "it works out fine", "cn": "结果还不错（自嘲式总结）"},
+    {"en": "a fundamental wrong decision", "cn": "根本性的错误决定"},
+    {"en": "give them the shares at Berkshire", "cn": "把股份换成伯克希尔股票（合伙基金清盘方式）"}
+  ]
+},
+"07-charlie-rose-interviews/warren-buffett-the-gift-2006.md": {
+  "summary": "2006年6月12日，巴菲特与比尔、梅琳达·盖茨共同宣布：将310亿美元捐给比尔和梅琳达·盖茨基金会。巴菲特解释捐赠逻辑——妻子苏茜去世后他重新思考捐赠方式，盖茨基金会是他见过的'同类中最好'的机构。他强调'所有生命价值平等'的原则，并说明自己不擅长慈善（喜欢即时反馈），所以把钱交给比尔和梅琳达打理，自己只担任受托人。盖茨夫妇表示这相当于基金会影响力翻倍。",
+  "core": [
+    "310亿美元捐赠是美国历史上最大单笔慈善捐赠",
+    "捐赠原则：'所有生命价值平等'，关注'抽到最差签的人'",
+    "巴菲特自认不适合做慈善——需要即时反馈、讨厌应付大 constituency",
+    "盖茨基金会的优势：用自己的钱、目标相似、决策卓越、年轻有为",
+    "捐赠不影响伯克希尔股东——因为巴菲特持股会持续产生新收益"
+  ],
+  "phrases": [
+    {"en": "doubling the impact", "cn": "影响力翻倍"},
+    {"en": "the short straws in life", "cn": "人生中抽到最差签的人（命运不济者）"},
+    {"en": "I would be terrible at it", "cn": "我做这事会很糟糕（自谦）"},
+    {"en": "a no-brainer", "cn": "不假思索的决定（显而易见的选择）"},
+    {"en": "the best run philanthropy in the world", "cn": "世界上管理最好的慈善机构"},
+    {"en": "a huge responsibility", "cn": "巨大的责任"}
+  ]
+},
+"07-charlie-rose-interviews/warren-buffett-with-bill-and-melinda-gates-2006.md": {
+  "summary": "2006年6月26日捐赠宣布当天的电视专访，比上一段更详细地讨论了捐赠的实际操作和哲学意义。巴菲特解释捐赠给盖茨基金会而非自建基金会的原因——盖茨夫妇'用自己的钱、把自己投入其中'，目标高度一致。梅琳达·盖茨首次公开露面，描述捐赠对她的意义是'责任加倍'。巴菲特还首次提出'卵巢彩票'（ovarian lottery）概念——出生地和时代决定了人生机会的巨大不平等，这成为他捐赠哲学的核心。",
+  "core": [
+    "'卵巢彩票'：出生在哪个国家、哪个时代决定了人生机会的巨大差异",
+    "捐赠给盖茨而非自建基金会：他们年轻、投入、决策理性、目标一致",
+    "梅琳达·盖茨首次电视露面，捐赠让基金会年支出从15亿增至30亿美元",
+    "'高复利者应负责未来的慈善需求，低复利者应满足当下需求'——巴菲特的捐赠时间哲学",
+    "基金会将增加贫困和农业领域投入，但全球健康和教育仍是核心"
+  ],
+  "phrases": [
+    {"en": "the ovarian lottery", "cn": "卵巢彩票（比喻出生地/时代决定命运的随机性）"},
+    {"en": "gotten the short straws in life", "cn": "抽到人生最差的签"},
+    {"en": "a no-brainer", "cn": "不假思索的决定"},
+    {"en": "take care of the current needs", "cn": "满足当下需求（vs未来需求）"},
+    {"en": "poured themselves into it", "cn": "全身心投入（比尔和梅琳达对基金会）"},
+    {"en": "doubly responsible", "cn": "责任加倍（捐赠他人钱财）"}
+  ]
+},
+"07-charlie-rose-interviews/warren-howard-g-and-howard-w-buffett-2013.md": {
+  "summary": "2013年10月，巴菲特与两个儿子——Howard G. Buffett（农场主、《Forty Chances》作者）和Howard W. Buffett（哥伦比亚大学讲师）——首次同台。老Howard回顾了1969年捷克布拉格之行如何改变了他的人生观，摄影成为他'让人无法转身'的说服工具。巴菲特谈到'卵巢彩票'——他强调没人能独自成功，市场体系奖励他却把很多人抛在后面。三人讨论慈善的本质：没有市场反馈机制，捐钱比赚钱更难，需要比商业更强的能力。",
+  "core": [
+    "《Forty Chances》：老Howard分享40年人生经验，强调失败比成功更有教育意义",
+    "'卵巢彩票'：巴菲特出生在正确的时间地点+正确的大脑构造+好运气",
+    "慈善比赚钱更难——没有市场反馈，错误可以持续很久而无人制止",
+    "老Howard的摄影是'真相之枪'——强有力的照片让人无法否认现实",
+    "消除贫困需要政策改变和商业思维——就业是永久脱贫的关键"
+  ],
+  "phrases": [
+    {"en": "the ovarian lottery", "cn": "卵巢彩票（出生时的随机命运）"},
+    {"en": "Forty Chances", "cn": "《四十次机会》——人生精力巅峰约40年"},
+    {"en": "a truth gun", "cn": "真相之枪（比喻摄影的说服力）"},
+    {"en": "no market system test", "cn": "没有市场检验机制（慈善的缺陷）"},
+    {"en": "requires more ability than business", "cn": "比经商更需要能力（指慈善）"},
+    {"en": "businesses create jobs and jobs are what permanently bring people out of poverty", "cn": "企业创造就业，就业才能永久消除贫困"}
+  ]
+}
+}

@@ -1,0 +1,344 @@
+{
+  "00-front-matter/00-front-matter.md": {
+    "summary": "这是《Warren Buffett Through the Years》一书的卷首部分。巴菲特被称为有史以来最伟大的投资者之一，本书由 Kevin G 汇编，收录了巴菲特的合伙人信函（1957-1970）、未公开的伯克希尔·哈撒韦信函、年度股东大会录音稿、专栏文章、关于投资的书信等各种材料，是系统学习巴菲特思想的索引。",
+    "core": [
+      "巴菲特是公认的历史上最伟大的投资者之一",
+      "本书汇集了其整个投资生涯的原始文献",
+      "涵盖合伙公司时期（1957-1970）和伯克希尔时代（1977-2022）"
+    ],
+    "phrases": [
+      {"en": "greatest investor who ever lived", "cn": "有史以来最伟大的投资者"},
+      {"en": "Through the Years", "cn": "贯穿岁月的历程（书名）"},
+      {"en": "Compilation, Introduction, and Categorization", "cn": "汇编、引言与分类整理"},
+      {"en": "Miscellaneous Op-Eds", "cn": "零散的专栏文章（op-ed）"},
+      {"en": "Annual Meeting Transcripts", "cn": "年度股东大会文字记录"}
+    ]
+  },
+  "01-partnership-letters/1956_Agreement_19560501.md": {
+    "summary": "这是巴菲特合伙公司的正式合伙协议（有限合伙成立证书），日期为1956年5月1日。它列出了合伙企业名为 Buffett Associates, Ltd.，主营股票、债券等证券的买卖，由 Warren E. Buffett 任普通合伙人，陈述了合伙期限（1956-1976年）、各有限合伙人的出资额及利润分成比例。巴菲特自己（妻子 Alice R. Buffett）出资3.5万美元并占7/42的利润份额。",
+    "core": [
+      "巴菲特合伙公司以有限合伙形式成立，总部在内布拉斯加州奥马哈",
+      "巴菲特担任普通合伙人，有七位有限合伙人出资",
+      "合伙利润按固定比例分配，有限合伙人还获得4%年利息",
+      "合伙期限为20年，业务为买卖股票、债券及其他证券"
+    ],
+    "phrases": [
+      {"en": "Certificate of Limited Partnership", "cn": "有限合伙成立证书"},
+      {"en": "character of the business to be carried on", "cn": "所经营业务的性质"},
+      {"en": "contributed capital", "cn": "投入的资本"},
+      {"en": "share in the overall net profits", "cn": "分享整体净利润的份额"},
+      {"en": "no right to substitute an assignee", "cn": "不得转让合伙人身份"}
+    ]
+  },
+  "01-partnership-letters/1957_Letter_195802.md": {
+    "summary": "巴菲特向有限合伙人写的第二封年度信。市场整体在1957年小幅下跌（道指跌8.4%），他认为蓝筹股价格仍高于内在价值，不预测市场走势，但认定寻找大幅低估证券是首要任务。他解释了'work-out'（靠公司行为获利的套利）概念，并报告三个合伙基金分别上涨6.2%、7.8%、25%，同时强调短期业绩受运气影响大。",
+    "core": [
+      "不预测市场，而是专注于发现严重低估的证券",
+      "work-out 概念：利润取决于具体公司行动（并购、清算等），而非股市普涨",
+      "组合配置从70%普通股票/30%work-out转向85%/15%",
+      "短期业绩差异主要源于运气，长期看应稳定跑赢道指约10%"
+    ],
+    "phrases": [
+      {"en": "priced above intrinsic value", "cn": "价格高于内在价值"},
+      {"en": "work-out", "cn": "依赖公司特定行动（并购/清算/要约收购等）获利的投资"},
+      {"en": "upset the applecart", "cn": "打乱计划（破坏方案）"},
+      {"en": "the importance of luck in the short run", "cn": "短期业绩中运气的重要性"},
+      {"en": "sterile stage", "cn": "（买入后）价格停滞不动的阶段"}
+    ]
+  },
+  "01-partnership-letters/1958_Letter_19590211.md": {
+    "summary": "1958年信，市场出现狂热上涨（道指涨38.5%）。巴菲特详细复盘了合伙基金最大持仓 Commonwealth Trust 的案例：以约51美元买入内在价值125美元的银行股票，最终以80美元卖出获得利润。他提出高价市场中低估证券越来越少的困境，并开始主动构建 work-out（通过大举持股制造公司行动机会）。五个合伙基金涨幅36.7%-46.2%，略胜于市场。",
+    "core": [
+      "市场狂热上涨时，人人都在'投资'（投机情绪高涨），巴菲特却坚持寻找低估证券",
+      "Commonwealth Trust 案例：内在价值125美元、价格50美元时大量吸筹",
+      "防止'信息泄露'（leakage）以免股票被炒高",
+      "当低估证券买不到时，通过成为最大股东主动创造 work-out"
+    ],
+    "phrases": [
+      {"en": "exuberant", "cn": "狂热的、亢奋的"},
+      {"en": "intrinsic value", "cn": "内在价值"},
+      {"en": "selling at a large discount from intrinsic value", "cn": "以相对内在价值的大折扣出售"},
+      {"en": "dribs and drabs", "cn": "零零碎碎地、小额地（分批买入）"},
+      {"en": "create my own work-outs", "cn": "主动创造套利机会（成为大股东）"}
+    ]
+  },
+  "01-partnership-letters/1959_Letter_19600220.md": {
+    "summary": "1959年信，市场上涨但多数股票实际下跌。巴菲特警告当前'蓝筹股'价格已含大量投机成分，但表示宁愿因过度保守而受罚，也不愿冒永久资本损失的风险。六个合伙基金全年上涨22.3%-30%，平均25.9%。最大单项投资（占资产约35%）是一家部分持有其他证券的公司，折价明显，合伙基金是其最大股东。",
+    "core": [
+      "蓝筹股价格中已包含大量投机成分（speculative component）",
+      "宁可错过机遇也不愿冒永久性资本损失的风险",
+      "大额投资一家具备投资信托性质的公司，折价于资产价值",
+      "不确定性中仍优先考虑与市场行为隔离的投资"
+    ],
+    "phrases": [
+      {"en": "faulty picture", "cn": "不准确的画面（指数失真）"},
+      {"en": "speculative component", "cn": "投机成分"},
+      {"en": "permanent capital loss", "cn": "永久性资本损失"},
+      {"en": "a 'New Era' philosophy where trees really do grow to the sky", "cn": "'新纪元'论——天真的无限增长幻想"},
+      {"en": "liquidating value", "cn": "清算价值"}
+    ]
+  },
+  "01-partnership-letters/1960_Letter_19610130.md": {
+    "summary": "1960年信，市场下跌6.3%而合伙基金上涨22.8%。巴菲特首次完整披露了Sanborn Map（地图公司）的案例：一家消防保险用地图公司，经营业务几近破产但证券投资组合价值远超股价。合伙基金积累约24%股份后促成拆分交易，让股东以公允价值退出，回收投资。信中还详细介绍了各合伙协议、预付资金6%利息等条款。",
+    "core": [
+      "长期目标是跑赢道指，但要靠熊市跑赢、牛市持平",
+      "Sanborn Map案例：市场低估了其投资组合价值，经营业务被'免费送出'",
+      "通过成为大股东推动公司拆分（分离投资组合与主业）",
+      "强调短期业绩评估没有意义，控制权交易偶尔才出现"
+    ],
+    "phrases": [
+      {"en": "beating par", "cn": "跑赢基准水平（高尔夫术语：低于标准杆）"},
+      {"en": "market to market", "cn": "按市值重估"},
+      {"en": "thrown in for nothing", "cn": "被'免费'送出（白送）"},
+      {"en": "bread-and-butter business", "cn": "日常本行、看家本领"},
+      {"en": "proxy fight", "cn": "委托书争夺战（股东表决权之争）"
+      }
+    ]
+  },
+  "01-partnership-letters/1961_Letter(1)_19610722.md": {
+    "summary": "1961年中期信（7月22日），市场上半年涨13%，合伙基金小幅跑赢。巴菲特首次向合伙人解释合并所有合伙基金的方案，包括利润分成新制（有限合伙人先拿6%，超额1/4归他）、巴菲特个人净资产全部投入新合伙、每月6%提款机制、合伙人可借资20%等条款。他承诺新基金合并后将能考虑更大规模的投资。",
+    "core": [
+      "提出将所有合伙基金合并为一的计划，并详细说明利润分配条款",
+      "巴菲特承诺自己及家人的全部净资产都投入合伙基金",
+      "每月按年初资本6%支付提款，加速资金周转",
+      "他自认在牛市中跑赢道指越来越困难"
+    ],
+    "phrases": [
+      {"en": "a long time between drinks", "cn": "（两封信之间）间隔太久"},
+      {"en": "five year performance", "cn": "五年业绩"},
+      {"en": "short-term performance", "cn": "短期业绩"},
+      {"en": "monthly payments at the rate of 6%", "cn": "按年化6%每月付款"},
+      {"en": "share in the general partner's carry", "cn": "分享普通合伙人超额利润分成"}
+    ]
+  },
+  "01-partnership-letters/1961_Letter(2)_19620124.md": {
+    "summary": "1961年12月信，全面复盘：道指涨22.2%，合伙基金五年累计251%对道指74.3%。巴菲特详细定义了三类投资：generals（低估普通股）、work-outs（套利）、control（控制权投资），并讨论了保守主义、规模效应和未来预测——他预期道指长期每年约5-7%复利增长，合伙基金能年均跑赢约10个百分点。",
+    "core": [
+      "三类投资框架：generals、work-outs、control 各有不同市场行为特征",
+      "保守主义的本质是'知识与理性'而非'传统做法'",
+      "基金规模扩大对被动投资不利、对控制权投资有利",
+      "预测：道指长期年均5-7%，合伙基金目标跑赢约10个百分点"
+    ],
+    "phrases": [
+      {"en": "margin of safety", "cn": "安全边际"},
+      {"en": "generals", "cn": "泛指低估的普通股投资类别"},
+      {"en": "controlling interest", "cn": "控股权益"},
+      {"en": "my own cooking", "cn": "自家做的饭（自己也吃同一套）"},
+      {"en": "no pushover", "cn": "不是好对付的（道指作为基准并不简单）"},
+      {"en": "mathematical expectancy", "cn": "数学期望"}
+    ]
+  },
+  "01-partnership-letters/1962_Letter(1)_19620706.md": {
+    "summary": "1962年中期信，道指上半年暴跌21.7%而合伙基金仅跌7.5%，大幅跑赢。巴菲特重申对比分析：四大基金管理公司对道指的平均业绩不过如此。他解释了半年度净值减少（因市场下跌而非亏损），并重新声明短期业绩不应过度解读的原则。",
+    "core": [
+      "下跌市中合伙基金显著跑赢道指，验证了'熊市跑赢、牛市持平'策略",
+      "重申上半年市场大跌时业绩的相对优势是运气与结构共同作用",
+      "投资基金管理层的平均水平难以跑赢道指",
+      "月度提款在亏损年份会侵蚀本金，按市值重算"
+    ],
+    "phrases": [
+      {"en": "a declining Dow gives us our chance to shine", "cn": "道指下跌给了我们大显身手的机会"},
+      {"en": "pile up the percentage advantages", "cn": "累积百分比优势"},
+      {"en": "short periods of measurement exaggerate chance fluctuations", "cn": "短期测量会夸大运气波动"},
+      {"en": "market value equity", "cn": "按市值计算的权益"},
+      {"en": "growth funds", "cn": "成长股基金"}
+    ]
+  },
+  "01-partnership-letters/1962_Letter(2)_19621101.md": {
+    "summary": "1962年11月信，主要是事务性内容：发放1963年合伙协议修正案、出资承诺函，说明每月6%提款只是提款机制而非保底收益。年初到10月31日，合伙基金收益+5.5%对道指-16.8%的22.3个百分点优势，其中60%来自普通组合、40%来自Dempster控制权投资升值。巴菲特提醒这类异常业绩不会再现。",
+    "core": [
+      "1963年合伙协议无实质变化，只为容纳新合伙人重新措辞",
+      "每月6%提款在任何情况下都不是保底收益",
+      "Dempster公司资产转换成效显著，估值预计从35美元升至50美元",
+      "本年业绩异常亮眼，但警告未来优势会小得多"
+    ],
+    "phrases": [
+      {"en": "annual paper flurry", "cn": "每年的文件繁忙季"},
+      {"en": "advance payments", "cn": "预付资金（按6%计息）"},
+      {"en": "asset conversion", "cn": "资产变现/转换"},
+      {"en": "low man on the totem pole", "cn": "垫底的那个（排名最差）"},
+      {"en": "throw in the towel", "cn": "认输、放弃"}
+    ]
+  },
+  "01-partnership-letters/1962_Letter(3)_19630118.md": {
+    "summary": "1962年12月信（年报），以'七条铁律'开篇强调原则：不保底收益、以市值衡量业绩、以道指为基准、三年为最低评价期等。全年道指-7.6%，合伙基金+13.9%。核心篇幅讲Dempster公司：巴菲特1961年8月取得Dempster控制权，雇用Harry Bottle重振经营，资产大量变现，估值升至51.26美元/股。信中还引入复利计算表和'Harry Bottle'的人才观察。",
+    "core": [
+      "'The Ground Rules'：不预测市场、不承诺收益、按道指衡量、至少三年评价期",
+      "真正的保守主义来自知识、事实与合理推理，而非'蓝筹'标签",
+      "复利的力量：6%利率将哥伦布的30000美元变成2万亿美元",
+      "Dempster控制权投资大获成功，Harry Bottle是关键经营者"
+    ],
+    "phrases": [
+      {"en": "The Ground Rules", "cn": "游戏规则（合伙人须知的基本原则）"},
+      {"en": "backing the voyage of Columbus", "cn": "资助哥伦布航行"},
+      {"en": "compounding", "cn": "复利"},
+      {"en": "margin of safety", "cn": "安全边际"},
+      {"en": "coattail riding", "cn": "搭大股东便车（借助大股东行动获利）"},
+      {"en": "get the last nickel after the other fellow has made the first ninety-five cents", "cn": "别人赚了九毛五后捡最后一分钱（workout利润薄）"}
+    ]
+  },
+  "01-partnership-letters/1963_Letter(1)_19630710.md": {
+    "summary": "1963年中期信，道指上半年+10%，合伙基金+14%（但相对优势小于去年同期的下跌市）。巴菲特重点汇报Dempster的转型：Harry Bottle 19个月间将库存从420万美元降到89万美元，现金及证券从16.6万美元增至243.6万美元，净资产从460万增至485万美元。信中还讨论预付/预支资金机制、税务理念。",
+    "core": [
+      "牛市中跑赢难度大，跌市中跑赢容易——相对优势大小才是重点",
+      "Dempster资产质量大幅改善，经营利润恢复",
+      "预付6%/预支6%的安排让合伙人获得流动性",
+      "主张低税率下多交税，投资决策不应被税务考虑扭曲"
+    ],
+    "phrases": [
+      {"en": "saving this for dessert", "cn": "留到后面当'甜点'（好消息后讲）"},
+      {"en": "sine qua non", "cn": "必要条件、不可或缺的要素"},
+      {"en": "apples be compared to apples", "cn": "同类比较（苹果只能比苹果）"},
+      {"en": "advance withdrawals", "cn": "预支款项"},
+      {"en": "paying large amounts of income taxes -- at low rates", "cn": "按低税率缴纳大量所得税"},
+      {"en": "nullification of investment management", "cn": "使投资管理失去意义"}
+    ]
+  },
+  "01-partnership-letters/1963_Letter(2)_19631106.md": {
+    "summary": "1963年11月信，纯事务性内容：发送1964年合伙协议修订、出资承诺函和'The Ground Rules'。报告到10月底合伙基金整体收益约32%（有限合伙人约25.5%），Dempster经营资产按持续经营原则卖出，Harry Bottle 将成为有限合伙人。巴菲特强调业绩领先道指13.2个百分点属异常年份。",
+    "core": [
+      "每年11月例行发送次年合伙协议、承诺函及'游戏规则'",
+      "Dempster经营资产成功出售，全部资产变现",
+      "Harry Bottle投资成为BPL有限合伙人，'这是开始而非结束'",
+      "领先道指13.2个百分点的年份属异常，长期只需温和优势"
+    ],
+    "phrases": [
+      {"en": "Thanksgiving reading material", "cn": "感恩节'读物'（讽刺语气指文件包裹）"},
+      {"en": "going concern basis", "cn": "持续经营原则"},
+      {"en": "climaxed by some lyrical burst", "cn": "以抒情高潮收尾（调侃）"},
+      {"en": "not in the cards", "cn": "不太可能发生"},
+      {"en": "get it back pronto", "cn": "尽快寄回（俚语）"}
+    ]
+  },
+  "01-partnership-letters/1963_Letter(3)_19640118.md": {
+    "summary": "1963年年报信，年度收益+38.7%（有限合伙人+30.5%），对道指领先17.7个百分点——但巴菲特认为长远看10个百分点已是极限。信中详解 Texas National Petroleum 的 work-out 案例（债券、股票、认股权证三档证券，年化收益约20-22%）和 Dempster 从低估股到控制权的完整历程，总结了'永远不要指望高价卖出'的买入哲学。",
+    "core": [
+      "7年累计：合伙基金+454.5%对道指+95.1%，年化27.7%对10.0%",
+      "工作准则：购买价格要便宜到'平庸的卖出也能获利好结果'",
+      "work-out 案例：案例中 IRS 税收裁决延迟是典型风险",
+      "Dempster从1956年18美元低估股买到1963年按资产出售"
+    ],
+    "phrases": [
+      {"en": "fingers and toes method", "cn": "'手指头加脚趾头'的土办法估值（戏谑）"},
+      {"en": "Never count on making a good sale", "cn": "永远不要指望高价卖出"},
+      {"en": "the frosting on the cake", "cn": "蛋糕上的糖霜（锦上添花）"},
+      {"en": "plead the '5th Amendment'", "cn": "援引第五修正案拒绝回答（暗示保密）"},
+      {"en": "upset the applecart", "cn": "破坏计划的意外因素"}
+    ]
+  },
+  "01-partnership-letters/1964_Letter(1)_19640708.md": {
+    "summary": "1964年中期信，道指上半年+10.9%，合伙基金+12.0%——牛市中只小幅跑赢。巴菲特重点讨论'公共鸭子'比喻：投资基金随市场涨落如鸭随水位起伏。他强调管理者应先自我测量业绩，提出'yardstick（标尺）要事先设定'原则，并说明税务上没有做避税游戏。",
+    "core": [
+      "投资基金业绩'像鸭子坐在池塘上'——水涨鸭涨水落鸭落",
+      "投资管理者也应像评估企业管理层一样客观评估自身业绩",
+      "标尺必须事先设定，不能事后挑选有利标准",
+      "已在三个公司成为最大股东，可能继续耐心买入"
+    ],
+    "phrases": [
+      {"en": "duck sitting on a pond", "cn": "鸭子坐在池塘上（业绩随大盘波动）"},
+      {"en": "yardstick", "cn": "度量标准/标尺"},
+      {"en": "a priori", "cn": "先验的、事先的"},
+      {"en": "retrospectively", "cn": "事后地"},
+      {"en": "two strings to our bow", "cn": "两张弓（双重获利途径）"}
+    ]
+  },
+  "01-partnership-letters/1964_Letter(2)_19650118.md": {
+    "summary": "1964年年报信，合伙基金全年+27.8%对道指+18.7%，但仅领先9.1个百分点为9年来最差。巴菲特把投资分为四类并新增'Generals - Relatively Undervalued'类别，讨论为什么高手管理的基金仍跑不赢道指（群体决策、从众、制度惰性等），用曼哈顿印第安人卖岛给 Peter Minuit 的故事讲复利，并预测未来：道指年均约7%、合伙基金年均领先10点、总计约17%。",
+    "core": [
+      "投资组合分为四类：generals（私人买家价值）、generals（相对低估）、workouts、controls",
+      "投资基金跑不赢道指的原因：群体决策、从众心理、制度奖励平均主义、非理性分散、惰性",
+      "'曼哈顿印第安人'故事：24美元若按6.5%复利338年变420亿美元",
+      "目标：道指年均7%，BPL领先10个百分点，总计约17%"
+    ],
+    "phrases": [
+      {"en": "unloaded their island", "cn": "把岛卖掉（贱卖）"},
+      {"en": "Bigger Fool Theory", "cn": "'更大的傻瓜'理论（指望下家接盘）"},
+      {"en": "swap funds", "cn": "以股票换基金的避税基金"},
+      {"en": "jaundiced view", "cn": "带偏见的看法"},
+      {"en": "sine qua non", "cn": "必要条件"},
+      {"en": "quitclaim", "cn": "放弃索赔/放弃（不参与）"}
+    ]
+  },
+  "01-partnership-letters/1965_Letter(1)_19650709.md": {
+    "summary": "1965年中期信，道指上半年仅+0.8%（先涨后跌），合伙基金+10.4%领先9.6点——但巴菲特承认收益是在上涨期积累的，非按预期模式。合伙基金上半年收购了一个控制权投资（后证实是Berkshire Hathaway）。信中讨论控制权投资以'企业价值'而非'股价'估值，引用学术研究称'没有证据表明共同基金比随机选股更好'。",
+    "core": [
+      "合伙基金领先9.6个百分点远超年度10点目标的半程应有水平",
+      "开始持有Berkshire Hathaway控制权，转为'拥有一家企业'而非'持有股票'",
+      "共同基金业绩'没有证据表明比随机选股好'——随机结果已很好",
+      "预支6%/预付6%的安排继续提供流动性"
+    ],
+    "phrases": [
+      {"en": "decidedly non-Euclidian manner", "cn": "极不'欧几里得'的走势（先涨后跌）"},
+      {"en": "we own a business rather then a stock", "cn": "我们拥有的是企业而非股票"},
+      {"en": "swim strongly, with or against the tide", "cn": "无论顺逆水流都奋力游"},
+      {"en": "no-spread arbitrage", "cn": "无利差的套利（借贷同息）"},
+      {"en": "float on your back", "cn": "仰面漂浮（躺平不动）"}
+    ]
+  },
+  "01-partnership-letters/1965_Letter(2)_19651101.md": {
+    "summary": "1965年11月信，简短事务信：发送1966年出资承诺函、'The Ground Rules'（新增第7条允许单一持仓达净资产40%）。信中说明对 Berkshire Hathaway 控股权益的估值方法：取'净流动资产价值'与'账面价值'的中点，相当于流动资产按100%、固定资产按50%估值，强调控制权估值看资产与盈利能力而非市价。",
+    "core": [
+      "新增 Ground Rule 7：允许在极端把握的情况下单一持仓达40%",
+      "控制权估值方法：流动资产100%+固定资产50%的折中估值",
+      "承诺函12月31日截止，此后不可变更",
+      "年内业绩'相当令人满意'，但仍受年底变动影响"
+    ],
+    "phrases": [
+      {"en": "net current asset value", "cn": "净流动资产价值"},
+      {"en": "book value", "cn": "账面价值"},
+      {"en": "halfway between", "cn": "取……的中间值"},
+      {"en": "cents on the dollar", "cn": "按面值的几折（50 cents on the dollar = 五折）"},
+      {"en": "see eye-to-eye", "cn": "意见一致、看法相同"},
+      {"en": "orbiting in quite satisfactory fashion", "cn": "运行状况相当令人满意（自嘲语气）"}
+    ]
+  },
+  "01-partnership-letters/1965_Letter(3)_19660120.md": {
+    "summary": "1965年年报信，合伙基金全年+47.2%对道指+14.2%，领先33个百分点创历史纪录——巴菲特自嘲这超出了他预测的上限。他宣布因基金规模过大可能开始拒绝新合伙人，并用'诺亚方舟'比喻批评过度分散（持股100只）。详述 Berkshire Hathaway 收购始末（平均成本14.86美元/股，净营运资本已达19美元/股），并讨论四类投资组合的表现。",
+    "core": [
+      "年度收益47.2%创纪录，但巴菲特预言未来会有亏损年和跑输道指的年份",
+      "因规模扩大，计划停止接纳新合伙人（除非对方带来资本以外的资源）",
+      "'诺亚式投资'批判：持有100只股票是非理性的过度分散",
+      "Berkshire Hathaway：纺织业衰落中的公司，靠管理层和资产价值持有"
+    ],
+    "phrases": [
+      {"en": "our War on Poverty was successful", "cn":"我们的'消灭贫困战'成功了（幽默说法）"},
+      {"en": "Halley's Comet Observers Club", "cn": "哈雷彗星观测俱乐部（指不切实际的期望）"},
+      {"en": "Noah School of Investing - two of everything", "cn": "诺亚投资学派：什么都买两份（讽刺过度分散）"},
+      {"en": "mathematical expectation", "cn": "数学期望值"},
+      {"en": "intercorrelated", "cn": "相互关联的"},
+      {"en": "oatmeal as well as cream puffs", "cn": "燕麦粥和奶油泡芙都要有（均衡组合）"}
+    ]
+  },
+  "01-partnership-letters/1966_Letter(1)_19660712.md": {
+    "summary": "1966年中期信，道指上半年跌8.7%，合伙基金却涨8.2%，领先近17点。巴菲特澄清'保守主义'的两种含义：基金业的'保守'只是与大盘同涨同跌（他称之为conventionalism），真正的保守是下跌时缩水更小。他披露首次整购一家私营企业——巴尔的摩百货 Hochschild, Kohn（HK），占合伙基金约10%净资产，并讨论了为何不做市场预测。",
+    "core": [
+      "下跌市中合伙基金+8.2%对道指-8.7%，优势显著",
+      "'保守主义'应指下跌时损失更小，而非与大盘同涨同跌",
+      "首次整购私营企业 Hochschild Kohn 百货公司",
+      "不预测市场，只分析'公司会怎样'而非'何时会怎样'"
+    ],
+    "phrases": [
+      {"en": "Even Samson gets clipped occasionally", "cn": "大力士也偶尔会被剪发（巨头股也会跌）"},
+      {"en": "conventionalism", "cn": "循规蹈矩主义（与大盘同步的'保守'）"},
+      {"en": "the iceberg approach toward investment disclosure", "cn": "冰山式披露（只露一角）"},
+      {"en": "the future has never been clear to me", "cn": "未来对我从来都不明朗"},
+      {"en": "keeping the alumni sullen but not mutinous", "cn": "让校友们闷闷不乐但不造反（引用校长名言自嘲）"}
+    ]
+  },
+  "01-partnership-letters/1966_Letter(2)_19661101.md": {
+    "summary": "1966年11月信，事务性内容为主：发送1967年承诺函和'The Ground Rules'，禁止合伙人代他人出资（涉及税务裁定合规问题）。报告上半年优势可能延续到年底；讨论控制权估值公式（Berkshire 取流动资产与账面价值中点，HK 取成本加留存收益），并提示若证券市场条件恶化可能下调年末估值。",
+    "core": [
+      "禁止代他人出资以符合国税局合伙企业裁定",
+      "控制权估值看盈利能力与资产价值，市场价仅适用于少数股权",
+      "1966年第二半市场更困难，'generals - relatively undervalued'跑输道指",
+      "承诺函12月31日截止后不可变更"
+    ],
+    "phrases": [
+      {"en": "vibrate on the same frequency", "cn": "在同一频率上共振（理念一致）"},
+      {"en": "carry-forward", "cn": "亏损结转（以后年度弥补）"},
+      {"en": "effective control", "cn": "实际控制权"},
+      {"en": "we own a business not a stock", "cn": "我们拥有的是企业而非股票"},
+      {"en": "Beat the Christmas Rush", "cn": "赶在圣诞高峰前（赶紧办）"}
+    ]
+  }
+}
